@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en" data-site="info" data-page="cage-math/rules/" data-fx-arrival="none" data-fx-hover="lift" data-fx-art="still" data-fx-backdrop="grid" data-fx-sparkles="off" data-card-order="flg" data-card-layout="side" data-card-bullets="show" data-hero-align="center" data-hero-eyebrow="show" data-theme-picker="show" data-footer-links="show" data-app-section="show" data-np-header="light" data-np-flg="show" data-info-header="light" data-info-nav="show" data-card-style="glass" data-shadows="soft">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://flg-api.btay74.workers.dev; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cage Math rules and how to play | The Logic Grid</title>
+<meta name="description" content="The rules of Cage Math and how to play it: the levels, tips to get started and a video.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#5B3CC4">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://thelogicgrid.com/terms/">
+<link rel="canonical" href="https://thelogicgrid.com/cage-math/rules/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Logic Grid">
+<meta property="og:title" content="Cage Math rules and how to play | The Logic Grid">
+<meta property="og:description" content="The rules of Cage Math and how to play it: the levels, tips to get started and a video.">
+<meta property="og:url" content="https://thelogicgrid.com/cage-math/rules/">
+<meta property="og:image" content="https://thelogicgrid.com/og-fantastical.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Fantastical Logic Grid: story logic grid puzzles">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cage Math rules and how to play | The Logic Grid">
+<meta name="twitter:description" content="The rules of Cage Math and how to play it: the levels, tips to get started and a video.">
+<meta name="twitter:image" content="https://thelogicgrid.com/og-fantastical.jpg">
+
+<link rel="icon" href="../../icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../icons/icon-192.png">
+<link rel="preload" href="../../fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/cinzel-700.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; font-style: normal; font-display: optional; src: url(../../fonts/atkinson-400.woff2) format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-style: normal; font-display: optional; src: url(../../fonts/atkinson-700.woff2) format("woff2"); }
+@font-face { font-family: "Cinzel"; font-weight: 700; font-style: normal; font-display: optional; src: url(../../fonts/cinzel-700.woff2) format("woff2"); }
+:root {
+color-scheme: light dark;
+--bg: #FFFFFF; --page: #E9EDF7; --text: #121626; --muted: #4A5168; --accent: #5B3CC4; --on-accent: #FFFFFF;
+--edge: rgb(18 22 38 / .14); --focus: #5B3CC4;
+--font: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif;
+--display: "Cinzel", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+}
+@media (prefers-color-scheme: dark) {
+:root { --bg: #121729; --page: #080B16; --text: #EEF0F8; --muted: #AEB5CB; --accent: #F5C451; --on-accent: #1B1400; --edge: rgb(255 255 255 / .14); --focus: #FFD66B; }
+}
+@media (prefers-contrast: more) {
+:root { --muted: var(--text); --edge: var(--text); }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--text); font: 18px/1.6 var(--font); }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--bg); padding: 8px 12px; z-index: 2; }
+.skip:focus { left: 8px; }
+.top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 12px 20px; background: var(--bg); border-bottom: 1px solid var(--edge); }
+.brand { font: 700 1.15rem var(--display); color: var(--text); text-decoration: none; }
+.back { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; min-width: 44px; padding: 8px 16px; border: 1px solid var(--edge); border-radius: 999px; color: var(--text); font-weight: 700; text-decoration: none; }
+.back:hover { border-color: var(--accent); }
+.top nav { flex: 1; }
+.top ul { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; padding: 0; list-style: none; }
+.top nav a { display: inline-block; padding: 10px 2px; min-height: 44px; }
+.top nav a[aria-current="page"] { font-weight: 700; color: var(--text); }
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 18px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-weight: 700; text-decoration: none; }
+.btn.big { min-height: 52px; padding: 12px 26px; font-size: 1.1rem; }
+.crumbs ol { display: flex; flex-wrap: wrap; gap: 6px; max-width: 860px; margin: 16px auto 0; padding: 0 20px; list-style: none; color: var(--muted); font-size: .95rem; }
+.crumbs li + li::before { content: "›"; margin-right: 6px; }
+main { max-width: 860px; margin: 0 auto; padding: 8px 20px 40px; }
+h1, h2 { font-family: var(--display); line-height: 1.25; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 24px 0 12px; }
+h2 { font-size: 1.5rem; margin: 36px 0 10px; }
+h3 { font-size: 1.15rem; margin: 22px 0 6px; }
+.lede { font-size: 1.15rem; }
+.muted, .meta { color: var(--muted); }
+.steps li, .clues li { margin: 6px 0; }
+video { width: 100%; height: auto; border-radius: 12px; background: #000; }
+details { margin: 16px 0; padding: 12px 16px; background: var(--bg); border: 1px solid var(--edge); border-radius: 12px; }
+summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; padding: 0; list-style: none; }
+.cards li { padding: 4px 18px; background: var(--bg); border: 1px solid var(--edge); border-radius: 14px; }
+.cards h2, .cards h3 { font-size: 1.15rem; margin: 14px 0 4px; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; background: var(--bg); }
+caption { text-align: left; font-weight: 700; padding: 8px 0; }
+th, td { border: 1px solid var(--edge); padding: 8px 10px; text-align: left; vertical-align: top; }
+dt { font-weight: 700; margin-top: 10px; }
+dd { margin: 0 0 0 1rem; }
+.archive li { margin: 4px 0; }
+.picks { padding-left: 1.2em; }
+.picks li { margin: 0 0 14px; }
+.foot-social { margin: 12px 0; }
+.foot-social p { margin: 0 0 6px; }
+.social { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.social-link { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid var(--edge); border-radius: 50%; color: var(--text); text-decoration: none; }
+.social-link:hover { border-color: var(--accent); color: var(--accent); }
+.social-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.social-link svg { width: 22px; height: 22px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.report-btn { font: inherit; cursor: pointer; border: 0; }
+.btn.quiet { background: transparent; color: var(--accent); border: 1px solid var(--edge); }
+.report-dlg { max-width: 560px; width: calc(100% - 32px); border: 1px solid var(--edge); border-radius: 12px; padding: 20px; color: var(--text); background: var(--bg); }
+.report-dlg::backdrop { background: rgb(0 0 0 / .45); }
+.report-dlg h2 { margin-top: 0; }
+.report-dlg textarea { width: 100%; font: inherit; padding: 8px; border: 1px solid var(--edge); border-radius: 8px; }
+.report-dlg .report-kind { border: 0; padding: 0; margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.report-dlg .help { color: var(--muted); font-size: .9em; }
+.report-dlg .error { color: #B3261E; }
+.report-dlg .report-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.foot { max-width: 860px; margin: 0 auto; padding: 20px; border-top: 1px solid var(--edge); color: var(--muted); }
+.lgrid { width: auto; border-collapse: collapse; margin: 8px 0 16px; }
+.lgrid th, .lgrid td { padding: 0; text-align: center; vertical-align: middle; }
+.lgrid td { width: 1.9rem; height: 1.9rem; min-width: 1.9rem; border: 1px solid #555; background: #fff; }
+.lgrid .corner { border: 0; background: transparent; }
+.lgrid .cat { padding: 4px 6px; font-weight: 700; background: var(--bg); }
+.lgrid thead .item { height: 7.5rem; vertical-align: bottom; padding: 4px 2px; }
+.lgrid thead .item span { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; font-weight: 400; }
+.lgrid .side span { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; }
+.lgrid tbody .item { text-align: right; padding: 0 8px; white-space: nowrap; font-weight: 400; }
+.lgrid td.l { border-left: 3px solid #222; }
+.lgrid tr.t > * { border-top: 3px solid #222; }
+.name-line { margin: 12px 0 18px; }
+.qs li { margin: 10px 0; }
+.sheet .key { margin-top: 32px; padding-top: 16px; border-top: 2px dashed var(--edge); }
+@media print {
+.top, .foot, .crumbs, .btn, .back, .noprint, .skip { display: none !important; }
+details { border: 0; }
+body { background: #fff; color: #000; font-size: 11pt; }
+.sheet .key { break-before: page; page-break-before: always; border: 0; margin: 0; }
+.lgrid td { width: 0.75cm; height: 0.75cm; }
+}
+@media (max-width: 720px) {
+.top { justify-content: space-between; }
+.top nav { order: 3; flex-basis: 100%; }
+.top nav a { padding: 10px 0; }
+}
+.inline-links { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 0; list-style: none; }
+.inline-links a { display: inline-block; padding: 6px 0; }
+[data-info-header="accent"] .top { background: var(--accent); border-color: transparent; }
+[data-info-header="accent"] .top a, [data-info-header="accent"] .top .brand, [data-info-header="accent"] .top nav a[aria-current="page"] { color: var(--on-accent); }
+[data-info-header="accent"] .top .back, [data-info-header="accent"] .top .btn { border: 2px solid currentColor; background: transparent; color: var(--on-accent); }
+[data-info-nav="hide"] .top nav { display: none; }
+
+.gk-howto-cols { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.gk-howto-ex { position: sticky; top: 16px; padding: 14px 18px; border: 1px solid var(--line, rgb(127 127 127 / .35)); border-radius: 14px; }
+.gk-howto-ex > p { margin: 8px 0; }
+@media (max-width: 760px) { .gk-howto-cols { grid-template-columns: minmax(0, 1fr); } .gk-howto-ex { position: static; } }
+.guide-videos video { display: block; width: 100%; height: auto; border-radius: 12px; background: #000; margin: 0 0 6px; }
+</style>
+<script type="module" src="../../js/page-visit.js"></script>
+<script type="module" src="../../js/site-report.js"></script>
+<script type="module" src="../../js/site-nav.js"></script>
+<script type="module" src="../../js/site-lang.js"></script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thelogicgrid.com/"},{"@type":"ListItem","position":2,"name":"Cage Math","item":"https://thelogicgrid.com/cage-math/"},{"@type":"ListItem","position":3,"name":"Rules and how to play","item":"https://thelogicgrid.com/cage-math/rules/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to play Cage Math","description":"Free Cage Math puzzles: fill each cage so its numbers make the target, with every number once in each row and column. Six levels, 4×4 to 9×9.","step":[{"@type":"HowToStep","position":1,"name":"Pick a level","text":"Choose a difficulty from Basic to Master. Each level picks a grid size to suit it."},{"@type":"HowToStep","position":2,"name":"Read the clues","text":"Every number on the board is a clue about the cells beside it."},{"@type":"HowToStep","position":3,"name":"Fill in what must be true","text":"Start where the clues leave only one choice."},{"@type":"HowToStep","position":4,"name":"Ask for a hint when stuck","text":"A hint gives a nudge, then where to look, then why."},{"@type":"HowToStep","position":5,"name":"Finish the grid","text":"Complete every cell correctly to solve the puzzle."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"How to play Cage Math, in depth","description":"The full walkthrough, narrated, with captions. Free Cage Math puzzles: fill each cage so its numbers make the target, with every number once in each row and column. Six levels, 4×4 to 9×9.","thumbnailUrl":["https://thelogicgrid.com/media/games/cage-math-how-to-play.jpg"],"uploadDate":"2026-12-29T00:00:00Z","contentUrl":"https://thelogicgrid.com/media/games/cage-math-how-to-play.mp4","embedUrl":"https://thelogicgrid.com/cage-math/rules/","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Cage Math in a minute","description":"A quick look at the game. Free Cage Math puzzles: fill each cage so its numbers make the target, with every number once in each row and column. Six levels, 4×4 to 9×9.","thumbnailUrl":["https://thelogicgrid.com/media/games/cage-math.jpg"],"uploadDate":"2026-12-29T00:00:00Z","contentUrl":"https://thelogicgrid.com/media/games/cage-math.mp4","embedUrl":"https://thelogicgrid.com/cage-math/rules/","inLanguage":"en"}</script>
+<style id="site-design"></style>
+<script type="module" src="../../js/design-preview.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="back" href="../../" data-back><span aria-hidden="true">‹</span> Back</a>
+  <a class="brand" href="../../">The Logic Grid</a>
+  <nav aria-label="Site">
+    <ul><li><a href="../../fantastical/">The Fantastical Logic Grid</a></li><li><a href="../../ninetimesnine/">NINETIMESNINE</a></li><li><a href="../../cage-math/">Cage Math</a></li><li><a href="../../sum-cross/">Sum Cross</a></li><li><a href="../../picture-grid/">Picture Grid</a></li><li><a href="../../more-or-less/">More or Less</a></li><li><a href="../../skyline/">Skyline</a></li><li><a href="../../star-field/">Star Field</a></li><li><a href="../../loop-line/">Loop Line</a></li><li><a href="../../island-bridges/">Island Bridges</a></li><li><a href="../../crossword/">Crossword</a></li><li><a href="../../privacy/">Privacy</a></li><li><a href="../../terms/">Terms of use</a></li></ul>
+  </nav>
+  <div data-lang-menu></div>
+  <a class="btn" href="../../">All games</a>
+</header>
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../cage-math/">Cage Math</a></li><li aria-current="page">Rules and how to play</li></ol></nav>
+<main id="main">
+<h1>Cage Math rules and how to play</h1>
+<p class="lede">Fill the grid so every row and column holds each number once, and the numbers in every cage make its target. Every puzzle is new to you, proven to have one answer you can reach by logic alone, and tuned to how you play.</p>
+<p><a class="btn big" href="../../cage-math/">Play Cage Math now</a></p>
+<div class="guide-videos"><h2>Watch: How to play Cage Math, in depth</h2>
+<video controls preload="metadata" playsinline poster="../../media/games/cage-math-how-to-play.jpg" width="1280" height="720" aria-label="How to play Cage Math, in depth">
+<source src="../../media/games/cage-math-how-to-play.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="../../media/games/cage-math-how-to-play.vtt">
+</video>
+<p class="muted">The full walkthrough, narrated, with captions.</p>
+<h2>Cage Math in a minute</h2>
+<video controls preload="none" playsinline poster="../../media/games/cage-math.jpg" width="1280" height="720" aria-label="Cage Math in a minute">
+<source src="../../media/games/cage-math.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="../../media/games/cage-math.vtt">
+</video>
+<p class="muted">A quick look at the game.</p></div>
+
+    <div class="gk-howto-cols"><div>
+    <h2>The goal</h2>
+    <p>Fill every cell with a number from 1 up to the size of the grid (1 to 4 on a 4×4, 1 to 9 on a 9×9). Each row and each column holds every number exactly once.</p>
+    <h2>Cages</h2>
+    <p>Thick lines split the grid into cages. The small label in a cage's corner is its target and sign. The numbers in the cage must make the target:</p>
+    <ul>
+      <li><b>+</b> adds them all: "7+" over two cells could be 3 and 4, or 2 and 5.</li>
+      <li><b>−</b> is the difference of two cells: "2−" could be 1 and 3, or 4 and 2.</li>
+      <li><b>×</b> multiplies them all: "12×" over two cells could be 3 and 4, or 2 and 6.</li>
+      <li><b>÷</b> divides the bigger of two cells by the smaller: "3÷" could be 1 and 3, or 2 and 6.</li>
+      <li>A cage with just a number and one cell is already filled in for you.</li>
+    </ul>
+    <p>A number may appear twice in one cage, as long as the two are not in the same row or column.</p>
+    <h2>Where to start</h2>
+    <ol>
+      <li>Fill in the obvious cages first. "1−" can't tell you much, but "8×" in two cells of a 4×4 can only be 2 and 4.</li>
+      <li>Use notes to list what each cell could be, then cross numbers off as the row and column fill up.</li>
+      <li>Look for a number that has only one place left in a row or column.</li>
+      <li>On harder grids, a cage that must hold a number in one row claims it: no other cell in that row can have it.</li>
+    </ol>
+    <h2>Hints that teach</h2>
+    <p>Hint first gives a nudge, then shows where to look, then explains why, in plain words. Every puzzle can be solved by logic alone, without guessing.</p>
+    </div>
+    <div class="gk-howto-ex"><p><b>A worked example</b></p>
+    <p>On a 4×4, a two-cell cage says <b>12×</b>. The only pairs from 1 to 4 that multiply to 12 are 3 and 4, so those two cells are 3 and 4 in some order.</p>
+    <p>If the row already has a 4 elsewhere, the cage cell in that row must be the 3.</p>
+    <p>Keys: arrows move, 1 to 9 fill in, Shift with a number writes a note, H hints, C checks.</p></div></div>
+<h2>The levels</h2>
+<div class="table-wrap"><table>
+<caption>6 levels, from Basic to Master</caption>
+<thead><tr><th scope="col">Level</th><th scope="col">Grid sizes</th><th scope="col">What it brings</th></tr></thead>
+<tbody><tr><th scope="row">Basic</th><td>4×4</td><td>4×4, adding only</td></tr><tr><th scope="row">Easy</th><td>4×4 or 5×5</td><td>Small cages, three signs</td></tr><tr><th scope="row">Medium</th><td>5×5 or 6×6</td><td>All four signs</td></tr><tr><th scope="row">Hard</th><td>6×6 or 7×7</td><td>Cages that claim a line</td></tr><tr><th scope="row">Expert</th><td>7×7 or 8×8</td><td>Pairs and hidden pairs</td></tr><tr><th scope="row">Master</th><td>8×8 or 9×9</td><td>Big grids, long chains of logic</td></tr></tbody>
+</table></div>
+<p>The game learns from how you play and offers puzzles at the right level for you, and it never gives you the same puzzle twice.</p>
+<h2>Tips to get started</h2>
+<ul><li>Tap a cell, then a number. On a keyboard, use the arrow keys and type the number.</li><li>Start with the small cages: a one-cell cage is already filled in, and &quot;3−&quot; in two cells or &quot;6×&quot; in two cells has only a few ways to be made.</li><li>Not sure yet? Switch on Notes (or hold Shift) to pencil in what a cell could be.</li><li>Stuck? Hint starts with a nudge. Ask again to see where to look, then why it works.</li></ul>
+<h2>Playing with a keyboard</h2>
+<p>Arrow keys move. A number key fills a cell, Shift with a number writes a note. N switches notes on and off, A fills in notes, H gives a hint, C checks, P pauses, Backspace erases, Ctrl+Z undoes.</p>
+<p><a class="btn big" href="../../cage-math/">Play Cage Math</a></p>
+<p class="muted">Rules for the other games: <a href="../../ninetimesnine/rules/">NINETIMESNINE</a> · <a href="../../sum-cross/rules/">Sum Cross</a> · <a href="../../picture-grid/rules/">Picture Grid</a> · <a href="../../more-or-less/rules/">More or Less</a> · <a href="../../skyline/rules/">Skyline</a> · <a href="../../star-field/rules/">Star Field</a> · <a href="../../loop-line/rules/">Loop Line</a> · <a href="../../island-bridges/rules/">Island Bridges</a> · <a href="../../crossword/rules/">Crossword</a> · <a href="../../how-to-play/">The Fantastical Logic Grid</a></p>
+</main>
+<footer class="foot">
+  <p><a class="btn quiet" href="../../" data-back><span aria-hidden="true">‹</span> Back</a> <a class="btn quiet" href="../../">The Logic Grid home</a></p>
+  <p>The Logic Grid: <a href="../../fantastical/">The Fantastical Logic Grid</a>, <a href="../../ninetimesnine/">NINETIMESNINE</a>, <a href="../../cage-math/">Cage Math</a>, <a href="../../sum-cross/">Sum Cross</a>, <a href="../../picture-grid/">Picture Grid</a>, <a href="../../more-or-less/">More or Less</a>, <a href="../../skyline/">Skyline</a>, <a href="../../star-field/">Star Field</a>, <a href="../../loop-line/">Loop Line</a>, <a href="../../island-bridges/">Island Bridges</a>, <a href="../../crossword/">Crossword</a>, free in your browser. Questions? <a class="contact-link" href="#contact" rel="nofollow">Contact us</a></p>
+  <p>Every puzzle has exactly one answer, checked by our solver, and players rate them 4.6 out of 5 stars. <a href="../../picks/">Hand-picked puzzles</a></p>
+  <p><a href="../../how-to-play/">Rules and how to play</a> · <a href="../../daily/">Daily puzzle</a> · <a href="../../printables/">Printables</a> · <a href="../../themes/">Themes</a> · <a href="../../difficulty-levels/">Difficulty levels</a> · <a href="../../educators/">For educators</a> · <a href="../../privacy/">Privacy</a></p>
+  <div class="foot-social"><p>Follow the game</p><ul class="social" aria-label="Follow The Logic Grid"><li><a class="social-link social-facebook" href="https://www.facebook.com/share/19pDDj5Ppf/" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg><span class="sr-only">Facebook (opens in a new tab)</span></a></li><li><a class="social-link social-instagram" href="https://www.instagram.com/fantastical_logic/" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><span class="sr-only">Instagram (opens in a new tab)</span></a></li><li><a class="social-link social-youtube" href="https://www.youtube.com/@thelogicgridpuzzles" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span class="sr-only">YouTube (opens in a new tab)</span></a></li><li><a class="social-link social-tiktok" href="https://www.tiktok.com/@the.logic.grid0" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="TikTok"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><span class="sr-only">TikTok (opens in a new tab)</span></a></li><li><a class="social-link social-pinterest" href="https://www.pinterest.com/thelogicgrid/" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="Pinterest"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg><span class="sr-only">Pinterest (opens in a new tab)</span></a></li><li><a class="social-link social-x" href="https://x.com/the_logic_grid" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="X"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span class="sr-only">X (opens in a new tab)</span></a></li><li><a class="social-link social-threads" href="https://www.threads.com/@fantastical_logic" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="Threads"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg><span class="sr-only">Threads (opens in a new tab)</span></a></li><li><a class="social-link social-bluesky" href="https://bsky.app/profile/did:plc:cmrenn3klt5opylya2pwkly3" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="Bluesky"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg><span class="sr-only">Bluesky (opens in a new tab)</span></a></li><li><a class="social-link social-mastodon" href="https://mastodon.social/@thelogicgrid" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="Mastodon"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"/></svg><span class="sr-only">Mastodon (opens in a new tab)</span></a></li><li><a class="social-link social-reddit" href="https://www.reddit.com/r/TheLogicGrid/" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="Reddit"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z"/></svg><span class="sr-only">Reddit (opens in a new tab)</span></a></li><li><a class="social-link social-discord" href="https://discord.gg/UArSmkpmGy" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="Discord"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg><span class="sr-only">Discord (opens in a new tab)</span></a></li></ul></div>
+  <p><button class="btn quiet report-btn" type="button" data-report-problem hidden>Report a Problem</button></p>
+  <p class="muted">© 2026 Bobby Taylor. All rights reserved. The Logic Grid™ and The Fantastical Logic Grid™, the games NINETIMESNINE™, Cage Math™, Sum Cross™, Picture Grid™, More or Less™, Skyline™, Star Field™, Loop Line™, Island Bridges™ and Crossword, and the technology and features behind them, including the Logic Grid puzzle and story engines, Vox™ voice engine, Book Studio™, Puzzle Wizard™, Puzzle Doctor™ and Daily Case File™, are trademarks and property of Bobby Taylor. <a href="../../terms/">Terms of use</a></p>
+</footer>
+</body>
+</html>
