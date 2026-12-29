@@ -1,0 +1,2 @@
+/*! The Logic Grid. © 2026 Bobby Taylor. All rights reserved. Terms: https://thelogicgrid.com/terms/ */
+import{gameLink as c}from"./engine-links.js";const t=c("np");export async function npEngine(l){return{themes:l,generate:e=>t.call("generate",e),hint:(e,n)=>t.call("hint",{puzzle:e,entries:n}),move:(e,n,a)=>t.call("move",{puzzle:e,grid:n,options:a}),tide:(e,n)=>t.call("tide",{puzzle:e,options:n}),ebb:(e,n,a)=>t.call("ebb",{puzzle:e,grid:n,water:a})}}export const npGenerate=l=>t.call("generate",l),npAnalyze=l=>t.call("check",l);

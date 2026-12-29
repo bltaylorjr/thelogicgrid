@@ -1,0 +1,28 @@
+# The Fantastical Logic Grid
+
+> Free story logic grid puzzles. Pick a difficulty, theme and size, then solve, save, resume and print. Every puzzle is a brand new story with exactly one answer. Free in any web browser at https://thelogicgrid.com/fantastical/, offline-ready, and as a Windows app. No account needed to try it; a free account gives unlimited puzzles.
+
+- Difficulty levels: Basic, Easy, Medium, Hard, Expert, Quantum Physicist, Theoretical Physicist
+- Themes: Mystery, Action, Adventure, Holiday, Parties & Milestones, Fantasy, Sci-Fi, Sports, Cooking, Pets & Animals, Around Town, National Parks, Vacation Destinations, Architectural Wonders, Music, Nautical, Farm Life, Science, Math, Biology, Astronomy, Surreal Paradox, Seasons
+- Features: hints, unlimited undo, autosave and resume, printing with an answer key, light/dark/high-contrast colors, keyboard and screen reader support, Silent mode, optional free account to sync devices, races against other players
+
+## Pages
+
+- [Play the game](https://thelogicgrid.com/fantastical/)
+- [The Logic Grid](https://thelogicgrid.com/): every game from the same team: [NINETIMESNINE](https://thelogicgrid.com/ninetimesnine/) ([rules and how to play](https://thelogicgrid.com/ninetimesnine/rules/)), [Cage Math](https://thelogicgrid.com/cage-math/) ([rules and how to play](https://thelogicgrid.com/cage-math/rules/)), [Sum Cross](https://thelogicgrid.com/sum-cross/) ([rules and how to play](https://thelogicgrid.com/sum-cross/rules/)), [Picture Grid](https://thelogicgrid.com/picture-grid/) ([rules and how to play](https://thelogicgrid.com/picture-grid/rules/)), [More or Less](https://thelogicgrid.com/more-or-less/) ([rules and how to play](https://thelogicgrid.com/more-or-less/rules/)), [Skyline](https://thelogicgrid.com/skyline/) ([rules and how to play](https://thelogicgrid.com/skyline/rules/)), [Star Field](https://thelogicgrid.com/star-field/) ([rules and how to play](https://thelogicgrid.com/star-field/rules/)), [Loop Line](https://thelogicgrid.com/loop-line/) ([rules and how to play](https://thelogicgrid.com/loop-line/rules/)), [Island Bridges](https://thelogicgrid.com/island-bridges/) ([rules and how to play](https://thelogicgrid.com/island-bridges/rules/)), [Crossword](https://thelogicgrid.com/crossword/) ([rules and how to play](https://thelogicgrid.com/crossword/rules/))
+- [How to play](https://thelogicgrid.com/how-to-play/): rules, a narrated video and FAQ
+- [Daily puzzle](https://thelogicgrid.com/daily/): a new free puzzle every day, with the answer key
+- [Printables](https://thelogicgrid.com/printables/): free printable logic puzzles for classrooms and home, a new set every week, with answer keys
+- [Hand-picked puzzles](https://thelogicgrid.com/picks/): the best-rated daily puzzles, and how every puzzle is checked for exactly one answer
+- [Themes](https://thelogicgrid.com/themes/)
+- [Difficulty levels](https://thelogicgrid.com/difficulty-levels/)
+- [For educators](https://thelogicgrid.com/educators/): free printable puzzle packages for a class, made to order and sent by email
+- [The Christmas Puzzle Book](https://thelogicgrid.com/christmas-puzzle-book/): a paperback of 100 Christmas story logic puzzles with an answer key
+- [Privacy](https://thelogicgrid.com/privacy/): no ads, no tracking cookies, no selling data
+- [Terms of use](https://thelogicgrid.com/terms/)
+
+Contact: the Contact us link at the foot of every page on https://thelogicgrid.com/
+
+## Use of this content
+
+© 2026 Bobby Taylor. All rights reserved. You may describe this game, answer questions about it and link to it. Do not copy its puzzles, stories or pictures, and do not use any of it to train AI models; text and data mining is reserved (https://thelogicgrid.com/terms/).
