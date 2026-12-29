@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="fr" data-page-lang="fr" data-site="hub" data-page="" data-fx-arrival="none" data-fx-hover="lift" data-fx-art="still" data-fx-backdrop="grid" data-fx-sparkles="off" data-card-order="flg" data-card-layout="side" data-card-bullets="show" data-hero-align="center" data-hero-eyebrow="show" data-theme-picker="show" data-footer-links="show" data-app-section="show" data-np-header="light" data-np-flg="show" data-info-header="light" data-info-nav="show" data-card-style="glass" data-shadows="soft">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://flg-api.btay74.workers.dev; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; object-src 'none'; frame-src 'self'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeux gratuits de logique et de puzzle de nombres</title>
+<meta name="description" content="The Logic Grid: onze jeux de puzzle gratuits dans votre navigateur, de The Fantastical Logic Grid et NINETIMESNINE à Picture Grid, Loop Line et Crossword.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#1F5FAD">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://thelogicgrid.com/terms/">
+<link rel="canonical" href="https://thelogicgrid.com/fr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Logic Grid">
+<meta property="og:title" content="Le Réseau Logique">
+<meta property="og:description" content="The Logic Grid: onze jeux de puzzle gratuits dans votre navigateur, de The Fantastical Logic Grid et NINETIMESNINE à Picture Grid, Loop Line et Crossword.">
+<meta property="og:url" content="https://thelogicgrid.com/fr/">
+<meta property="og:image" content="https://thelogicgrid.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preload" href="fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cinzel-700.woff2" as="font" type="font/woff2" crossorigin>
+<script src="js/hub.js" data-hub data-cloud="https://flg-api.btay74.workers.dev"></script>
+<script type="module" src="js/page-visit.js"></script>
+<script type="module" src="js/site-lang.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Logic Grid","url":"https://thelogicgrid.com/","description":"The Logic Grid: eleven free puzzle games in your browser, from The Fantastical Logic Grid and NINETIMESNINE to Picture Grid, Loop Line and Crossword.","inLanguage":"en","publisher":{"@type":"Organization","name":"The Logic Grid","url":"https://thelogicgrid.com/","logo":{"@type":"ImageObject","url":"https://thelogicgrid.com/icons/icon-512.png"},"sameAs":["https://www.facebook.com/share/19pDDj5Ppf/","https://www.instagram.com/fantastical_logic/","https://www.youtube.com/@thelogicgridpuzzles","https://www.tiktok.com/@the.logic.grid0","https://www.pinterest.com/thelogicgrid/","https://x.com/the_logic_grid","https://www.threads.com/@fantastical_logic","https://bsky.app/profile/did:plc:cmrenn3klt5opylya2pwkly3","https://mastodon.social/@thelogicgrid","https://www.reddit.com/r/TheLogicGrid/","https://discord.gg/UArSmkpmGy"]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Fantastical Logic Grid","url":"https://thelogicgrid.com/fantastical/"},{"@type":"ListItem","position":2,"name":"NINETIMESNINE","url":"https://thelogicgrid.com/ninetimesnine/"},{"@type":"ListItem","position":3,"name":"Cage Math","url":"https://thelogicgrid.com/cage-math/"},{"@type":"ListItem","position":4,"name":"Sum Cross","url":"https://thelogicgrid.com/sum-cross/"},{"@type":"ListItem","position":5,"name":"Picture Grid","url":"https://thelogicgrid.com/picture-grid/"},{"@type":"ListItem","position":6,"name":"More or Less","url":"https://thelogicgrid.com/more-or-less/"},{"@type":"ListItem","position":7,"name":"Skyline","url":"https://thelogicgrid.com/skyline/"},{"@type":"ListItem","position":8,"name":"Star Field","url":"https://thelogicgrid.com/star-field/"},{"@type":"ListItem","position":9,"name":"Loop Line","url":"https://thelogicgrid.com/loop-line/"},{"@type":"ListItem","position":10,"name":"Island Bridges","url":"https://thelogicgrid.com/island-bridges/"},{"@type":"ListItem","position":11,"name":"Crossword","url":"https://thelogicgrid.com/crossword/"}]}</script>
+<style>
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; font-display: swap; src: url(fonts/atkinson-400.woff2) format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-display: swap; src: url(fonts/atkinson-700.woff2) format("woff2"); }
+@font-face { font-family: "Cinzel"; font-weight: 700; font-display: swap; src: url(fonts/cinzel-700.woff2) format("woff2"); }
+
+:root { --bg: #FFFFFF; --page: #E9EDF7; --text: #121626; --muted: #4A5168; --accent: #5B3CC4; --accent-hi: #7656E0; --on-accent: #FFFFFF;
+  --edge: rgb(18 22 38 / .10); --edge-hi: rgb(18 22 38 / .24); --surface: rgb(255 255 255 / .86); --shadow: 0 22px 50px -30px rgb(30 25 80 / .45);
+  --focus: #5B3CC4; --grid-line: rgb(18 22 38 / .05); --glow-a: .22; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]):not([data-theme="contrast"]) { --bg: #121729; --page: #080B16; --text: #EEF0F8; --muted: #AEB5CB; --accent: #F5C451; --accent-hi: #FFE08A; --on-accent: #1B1400;
+  --edge: rgb(255 255 255 / .10); --edge-hi: rgb(255 255 255 / .24); --surface: rgb(19 24 43 / .80); --shadow: 0 24px 60px -28px rgb(0 0 0 / .85); --focus: #FFD66B; --grid-line: rgb(255 255 255 / .045); --glow-a: .34; color-scheme: dark; } }
+:root[data-theme="dark"] { --bg: #121729; --page: #080B16; --text: #EEF0F8; --muted: #AEB5CB; --accent: #F5C451; --accent-hi: #FFE08A; --on-accent: #1B1400;
+  --edge: rgb(255 255 255 / .10); --edge-hi: rgb(255 255 255 / .24); --surface: rgb(19 24 43 / .80); --shadow: 0 24px 60px -28px rgb(0 0 0 / .85); --focus: #FFD66B; --grid-line: rgb(255 255 255 / .045); --glow-a: .34; color-scheme: dark; }
+:root[data-theme="contrast"] { --bg: #000; --page: #000; --text: #FFF; --muted: #E6E6E6; --accent: #FFD400; --accent-hi: #FFD400; --on-accent: #000;
+  --edge: #FFF; --edge-hi: #FFF; --surface: #000; --shadow: none; --focus: #FFD400; --grid-line: transparent; --glow-a: 0; color-scheme: dark; }
+:root { --font: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif; --display: "Cinzel", "Iowan Old Style", "Palatino Linotype", Georgia, serif; --radius: 18px; --ease: cubic-bezier(.2,.7,.3,1); }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100vh; color: var(--text); font: 17px/1.55 var(--font);
+  background: radial-gradient(900px 500px at 12% -10%, rgb(124 92 255 / var(--glow-a)), transparent 60%), radial-gradient(800px 520px at 100% 10%, rgb(34 184 207 / var(--glow-a)), transparent 60%),
+  linear-gradient(var(--grid-line) 1px, transparent 1px) 0 0 / 32px 32px, linear-gradient(90deg, var(--grid-line) 1px, transparent 1px) 0 0 / 32px 32px, var(--page); }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 6px; }
+.skip { position: absolute; left: 12px; top: -60px; background: var(--accent); color: var(--on-accent); padding: 10px 16px; border-radius: 10px; font-weight: 700; text-decoration: none; z-index: 10; }
+.skip:focus { top: 12px; }
+.wrap { width: min(1080px, 100% - 40px); margin-inline: auto; }
+header.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px; padding-block: 22px; }
+.brand { display: flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
+.brand svg { width: 40px; height: 40px; flex: none; }
+.brand span { font: 700 1.15rem/1 var(--display); letter-spacing: .04em; }
+.theme { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: .9rem; }
+.theme select { min-height: 44px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--edge-hi); background: var(--bg); color: var(--text); font: inherit; }
+.hero { text-align: center; padding: clamp(28px, 7vw, 72px) 0 clamp(28px, 5vw, 48px); }
+.eyebrow { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+.hero h1 { font: 700 clamp(2.3rem, 6.4vw, 4.2rem)/1.05 var(--display); letter-spacing: .02em; margin: 0 0 18px; }
+.hero p { max-width: 36rem; margin: 0 auto; color: var(--muted); font-size: 1.1rem; }
+.promo { display: flex; align-items: center; justify-content: center; gap: 10px 16px; flex-wrap: wrap; margin: 0 auto 28px; max-width: 46rem; padding: 12px 18px; border-radius: var(--radius); background: #8e0b20; color: #fff; text-decoration: none; text-align: center; box-shadow: 0 6px 18px rgb(0 0 0 / .18); }
+.promo b { font-size: 1.05rem; } .promo span { opacity: .92; } .promo i { font-style: normal; background: #d9a521; color: #5a0614; font-weight: 700; border-radius: 999px; padding: 4px 12px; }
+.promo:hover i { background: #f3d27a; }
+.games { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; padding-bottom: 56px; }
+.games:focus { outline: none; }
+.card { position: relative; display: flex; flex-direction: column; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--edge); box-shadow: var(--shadow);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); overflow: hidden; transition: transform .25s var(--ease), border-color .25s var(--ease); }
+.card:hover { transform: translateY(-3px); border-color: var(--edge-hi); }
+.art { aspect-ratio: 16 / 9; display: grid; place-items: center; border-bottom: 1px solid var(--edge); }
+.art svg { width: min(62%, 240px); height: auto; }
+.art.flg { background: linear-gradient(135deg, #2A1B6E, #5B3CC4 55%, #1F5FAD); }
+.art.ntn { background: linear-gradient(135deg, #0B3B4A, #0E7490 55%, #1E40AF); }
+.art.cm { background: linear-gradient(135deg, #4A1235, #B4235A 55%, #7C2D92); }
+.art.sc { background: linear-gradient(135deg, #3B2A06, #B45309 55%, #9A3412); }
+.art.pg { background: linear-gradient(135deg, #0F3D2A, #15803D 55%, #0E7490); }
+.art.ml { background: linear-gradient(135deg, #1E1B4B, #4338CA 55%, #0369A1); }
+.art.sk { background: linear-gradient(135deg, #3B0764, #9333EA 55%, #C2410C); }
+.art.sf { background: linear-gradient(135deg, #0C1445, #1D4ED8 55%, #6D28D9); }
+.art.ll { background: linear-gradient(135deg, #3F1D0B, #C2410C 55%, #A16207); }
+.art.ib { background: linear-gradient(135deg, #083344, #0F766E 55%, #1D4ED8); }
+.art.cw { background: linear-gradient(135deg, #3B0764, #7C3AED 55%, #DB2777); }
+:root[data-theme="contrast"] .art { background: #000; }
+.body { display: flex; flex-direction: column; gap: 12px; padding: 24px 24px 26px; flex: 1; }
+.tag { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.card h2 { font: 700 1.55rem/1.15 var(--display); margin: 0; }
+.card p, .card ul { margin: 0; color: var(--muted); }
+.card ul { padding-left: 1.15em; }
+.card-actions { margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.rules-link { position: relative; z-index: 1; display: inline-flex; align-items: center; min-height: 44px; color: var(--text); font-weight: 700; text-underline-offset: 3px; }
+.watch { padding: 0 0 56px; }
+.watch h2 { font: 700 clamp(1.5rem, 3.6vw, 2rem)/1.15 var(--display); margin: 0 0 8px; }
+.watch-lead { color: var(--muted); margin: 0 0 20px; max-width: 40rem; }
+.watch video { display: block; width: 100%; height: auto; border-radius: calc(var(--radius) * .7); background: #000; }
+.watch-main { margin: 0 0 22px; }
+.watch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px; list-style: none; margin: 0; padding: 0; }
+.watch-grid h3 { font-size: 1.05rem; margin: 10px 0 2px; }
+.watch-grid p { margin: 0; color: var(--muted); font-size: .92rem; }
+.watch-grid a { color: inherit; display: inline-flex; align-items: center; min-height: 44px; }
+[data-watch-section="hide"] .watch { display: none; }
+.play { align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 999px;
+  background: var(--accent); color: var(--on-accent); font-weight: 700; text-decoration: none; transition: background .2s var(--ease); }
+.play:hover { background: var(--accent-hi); }
+.play svg { width: 18px; height: 18px; }
+.play::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
+footer { border-top: 1px solid var(--edge); padding: 26px 0 40px; color: var(--muted); font-size: .9rem; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; }
+footer a { color: inherit; }
+footer .legal { flex-basis: 100%; font-size: .85rem; line-height: 1.5; overflow-wrap: anywhere; }
+[data-hero-align="left"] .hero { text-align: left; } [data-hero-align="left"] .hero p { margin-inline: 0; }
+[data-hero-eyebrow="hide"] .eyebrow, [data-theme-picker="hide"] .theme, [data-footer-links="hide"] .footer-links, [data-card-bullets="hide"] .points { display: none; }
+[data-card-order="ntn"] .card[data-game="ntn"] { order: -1; }
+[data-card-layout="stack"] .games { grid-template-columns: minmax(0, 1fr); max-width: 640px; margin-inline: auto; }
+[data-card-style="solid"] .card { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-card-style="outline"] .card { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; border-color: var(--edge-hi); }
+[data-shadows="none"] .card { box-shadow: none; } [data-shadows="strong"] .card { box-shadow: 0 30px 60px -24px rgb(20 16 60 / .55); }
+.card { border-radius: var(--radius); } .play::after { border-radius: var(--radius); }
+[data-fx-hover="none"] .card:hover, [data-fx-hover="tilt"] .card:hover { transform: none; }
+[data-fx-hover="tilt"] .card { transform: perspective(700px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .15s ease-out, border-color .25s var(--ease); }
+[data-fx-hover="spotlight"] .card::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .2s; background: radial-gradient(220px circle at var(--mx, 50%) var(--my, 50%), rgb(255 212 0 / .28), transparent 60%); }
+[data-fx-hover="spotlight"] .card:hover::after { opacity: 1; }
+[data-fx-arrival="rise"] .hero, [data-fx-arrival="rise"] .card { animation: tlg-rise .7s var(--ease) both; }
+[data-fx-arrival="rise"] .card:nth-child(2) { animation-delay: .1s; } [data-fx-arrival="rise"] .card:nth-child(3) { animation-delay: .2s; } [data-fx-arrival="rise"] .card:nth-child(4) { animation-delay: .3s; } [data-fx-arrival="rise"] .card:nth-child(5) { animation-delay: .4s; } [data-fx-arrival="rise"] .card:nth-child(n+6) { animation-delay: .5s; }
+[data-fx-arrival="fade"] .hero, [data-fx-arrival="fade"] .games { animation: tlg-fade .8s ease-out both; }
+@keyframes tlg-rise { from { opacity: 0; transform: translateY(18px); } }
+@keyframes tlg-fade { from { opacity: 0; } }
+.art .mk { transition: opacity .25s; }
+[data-fx-art="solve"] .art .mk { opacity: 0; }
+[data-fx-art="solve"] .card:hover .art .mk, [data-fx-art="solve"] .card:focus-within .art .mk { opacity: 1; }
+[data-fx-art="solve"] .card .art .mk:nth-child(2) { transition-delay: .1s; } [data-fx-art="solve"] .card .art .mk:nth-child(3) { transition-delay: .2s; } [data-fx-art="solve"] .card .art .mk:nth-child(4) { transition-delay: .3s; }
+[data-fx-backdrop="plain"] body { background: var(--page); }
+[data-fx-backdrop="glow"] body { background: radial-gradient(900px 500px at 12% -10%, rgb(124 92 255 / var(--glow-a)), transparent 60%), radial-gradient(800px 520px at 100% 10%, rgb(34 184 207 / var(--glow-a)), transparent 60%), var(--page); }
+[data-fx-backdrop="drift"] body { animation: tlg-drift 14s linear infinite; }
+@keyframes tlg-drift { to { background-position: 0 0, 0 0, 32px 32px, 32px 32px, 0 0; } }
+.sparkles { display: none; position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+.sparkles svg { position: absolute; width: 12px; height: 12px; opacity: 0; animation: tlg-twinkle 3.4s ease-in-out infinite; }
+[data-fx-sparkles="on"] .sparkles { display: block; }
+@keyframes tlg-twinkle { 0%, 100% { opacity: 0; transform: scale(.4); } 50% { opacity: .9; transform: scale(1); } }
+.wrap, footer { position: relative; z-index: 1; }
+.top-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.hdr-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--edge-hi); background: var(--bg); color: var(--text); font-weight: 700; text-decoration: none; }
+.hdr-btn:hover { border-color: var(--accent); color: var(--accent); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.app { padding: 8px 0 56px; }
+.app h2 { font: 700 clamp(1.5rem, 3.6vw, 2rem)/1.15 var(--display); margin: 0 0 8px; }
+.app-lead { color: var(--muted); margin: 0 0 20px; max-width: 40rem; }
+.app-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+.app-item { display: flex; flex-direction: column; gap: 4px; min-height: 44px; padding: 16px 18px; border-radius: calc(var(--radius) * .7); background: var(--surface); border: 1px solid var(--edge); color: var(--text); text-decoration: none; font: inherit; text-align: left; cursor: pointer;
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); transition: border-color .2s var(--ease); }
+.app-item:hover { border-color: var(--accent); }
+.app-item b { font-size: 1.05rem; }
+.app-item span { color: var(--muted); font-size: .92rem; }
+.app-item[hidden] { display: none; }
+.app-note { color: var(--muted); font-size: .9rem; margin: 14px 0 0; }
+.news { margin-top: 28px; }
+.news h3, .follow h3 { font-size: 1.05rem; margin: 0 0 10px; }
+.news ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.news li { padding: 14px 18px; border-radius: calc(var(--radius) * .7); background: var(--surface); border: 1px solid var(--edge); }
+.news li b { display: block; }
+.news li p { margin: 4px 0 0; color: var(--muted); }
+.follow { margin-top: 28px; }
+.social { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.social-link { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid var(--edge-hi); border-radius: 50%; color: var(--text); background: var(--bg); text-decoration: none; }
+.social-link:hover { border-color: var(--accent); color: var(--accent); }
+[data-app-section="hide"] .app { display: none; }
+dialog.ovl { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; overflow: hidden; }
+dialog.ovl::backdrop { background: rgb(8 10 20 / .45); }
+.ovl iframe { display: block; width: 100%; height: 100%; border: 0; background: transparent; color-scheme: normal; }
+.ovl-x { position: fixed; top: max(12px, env(safe-area-inset-top)); right: max(12px, env(safe-area-inset-right)); z-index: 2; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--edge-hi, #888); background: var(--bg, #fff); color: var(--text, #111); font: inherit; font-weight: 700; cursor: pointer; }
+.ovl-wait { position: fixed; inset: 0; display: grid; place-items: center; margin: 0; color: #fff; font-weight: 700; pointer-events: none; }
+.hub-note { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 5; max-width: min(90vw, 460px); padding: 12px 18px; border-radius: 12px; background: var(--text, #111); color: var(--bg, #fff); font-weight: 700; box-shadow: 0 10px 30px rgb(0 0 0 / .3); }
+.wiz-pick { width: min(560px, calc(100% - 24px)); border: 1px solid var(--edge); border-radius: var(--radius); background: var(--bg); color: var(--text); padding: 22px; }
+.wiz-pick::backdrop { background: rgb(0 0 0 / .55); }
+.wiz-pick h2 { font: 700 1.4rem/1.2 var(--display); margin: 0 0 6px; }
+.wiz-pick p { color: var(--muted); margin: 0 0 14px; }
+.wiz-games { display: grid; gap: 12px; }
+.wiz-game { display: flex; flex-direction: column; gap: 4px; padding: 16px; border: 2px solid var(--edge-hi); border-radius: 14px; color: var(--text); text-decoration: none; }
+.wiz-game:hover, .wiz-game:focus-visible { border-color: var(--accent); }
+.wiz-game span { color: var(--muted); }
+.wiz-close { margin: 14px 0 0; text-align: right; }
+.hub-welcome { width: min(760px, calc(100% - 24px)); max-height: calc(100dvh - 24px); overflow: auto; border: 1px solid var(--edge); border-radius: var(--radius); background: var(--bg); color: var(--text); padding: 22px; }
+.hub-welcome::backdrop { background: rgb(0 0 0 / .55); }
+.hub-welcome h2 { font: 700 1.5rem/1.2 var(--display); margin: 0 44px 8px 0; }
+.hub-welcome p { color: var(--muted); margin: 0 0 14px; }
+.hub-welcome video { display: block; width: 100%; height: auto; border-radius: 12px; background: #000; margin: 0 0 14px; }
+.hub-welcome .hw-x { position: absolute; top: 14px; right: 14px; width: 44px; height: 44px; border-radius: 999px; border: 1px solid var(--edge-hi); background: var(--bg); color: var(--text); font: 700 1.3rem/1 var(--body, inherit); cursor: pointer; }
+.hub-welcome .hw-x:hover, .hub-welcome .hw-x:focus-visible { border-color: var(--accent); color: var(--accent); }
+.hw-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; margin: 6px 0 0; }
+.hub-welcome [hidden] { display: none !important; }
+.hub-welcome .hw-note { margin: 12px 0 0; font-size: .9rem; }
+.hw-go { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 0; background: var(--accent); color: var(--on-accent); font: inherit; font-weight: 700; cursor: pointer; }
+.hw-go:hover { background: var(--accent-hi); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .art .mk { opacity: 1 !important; } [data-fx-hover="tilt"] .card { transform: none; } .sparkles { display: none !important; } }</style>
+<style id="site-design"></style>
+<script type="module" src="js/design-preview.js"></script>
+<link rel="alternate" hreflang="en" href="https://thelogicgrid.com/">
+<link rel="alternate" hreflang="es" href="https://thelogicgrid.com/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://thelogicgrid.com/pt/">
+<link rel="alternate" hreflang="fr" href="https://thelogicgrid.com/fr/">
+<link rel="alternate" hreflang="de" href="https://thelogicgrid.com/de/">
+<link rel="alternate" hreflang="hi" href="https://thelogicgrid.com/hi/">
+<link rel="alternate" hreflang="ar" href="https://thelogicgrid.com/ar/">
+<link rel="alternate" hreflang="zh-Hans" href="https://thelogicgrid.com/zh/">
+<link rel="alternate" hreflang="ja" href="https://thelogicgrid.com/ja/">
+<link rel="alternate" hreflang="id" href="https://thelogicgrid.com/id/">
+<link rel="alternate" hreflang="tr" href="https://thelogicgrid.com/tr/">
+<link rel="alternate" hreflang="ru" href="https://thelogicgrid.com/ru/">
+<link rel="alternate" hreflang="x-default" href="https://thelogicgrid.com/">
+</head>
+<body>
+<a class="skip" href="#games">Skip aux jeux</a>
+<div class="sparkles" aria-hidden="true"><svg style="left:8%;top:14%;animation-delay:0s" viewBox="0 0 10 10"><path d="M5 0l1.2 3.8L10 5 6.2 6.2 5 10 3.8 6.2 0 5l3.8-1.2z" fill="#F2B600"/></svg><svg style="left:88%;top:20%;animation-delay:0.7s" viewBox="0 0 10 10"><path d="M5 0l1.2 3.8L10 5 6.2 6.2 5 10 3.8 6.2 0 5l3.8-1.2z" fill="#7C5CFF"/></svg><svg style="left:52%;top:92%;animation-delay:1.4s" viewBox="0 0 10 10"><path d="M5 0l1.2 3.8L10 5 6.2 6.2 5 10 3.8 6.2 0 5l3.8-1.2z" fill="#22B8CF"/></svg><svg style="left:22%;top:70%;animation-delay:2.0999999999999996s" viewBox="0 0 10 10"><path d="M5 0l1.2 3.8L10 5 6.2 6.2 5 10 3.8 6.2 0 5l3.8-1.2z" fill="#F2B600"/></svg><svg style="left:76%;top:62%;animation-delay:2.8s" viewBox="0 0 10 10"><path d="M5 0l1.2 3.8L10 5 6.2 6.2 5 10 3.8 6.2 0 5l3.8-1.2z" fill="#7C5CFF"/></svg></div>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="./" aria-label="Le logique de la grille à la maison"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false"><rect width="512" height="512" rx="96" fill="#1F5FAD"/><g fill="none" stroke="#FFF" stroke-width="14"><rect x="96" y="96" width="320" height="320" rx="20"/><path d="M202.7 96v320M309.3 96v320M96 202.7h320M96 309.3h320"/></g><circle cx="256" cy="256" r="34" fill="#FFD400" stroke="#FFF" stroke-width="10"/><g stroke="#FFF" stroke-width="16" stroke-linecap="round"><path d="M128 128l42 42M170 128l-42 42M342 342l42 42M384 342l-42 42M342 128l42 42M384 128l-42 42"/></g><path d="M256 22l9 22 22 9-22 9-9 22-9-22-22-9 22-9z" fill="#FFD400"/></svg><span>Le Réseau Logique</span></a>
+<div class="top-actions">
+<div data-lang-menu></div>
+<a class="hdr-btn" href="account/">compte</a>
+<label class="theme">Regardez <select id="theme-pick">
+<option value="system">Dispositif de match</option><option value="light">Lumière</option><option value="dark">sombre</option><option value="contrast">Contraste élevé</option>
+</select></label>
+</div>
+</header>
+<section class="hero" aria-labelledby="hero-title">
+<span class="eyebrow" data-design-text="heroEyebrow">Jeux de puzzle</span>
+<h1 id="hero-title" data-design-text="heroTitle">Choisissez votre puzzle.</h1>
+<p data-design-text="heroText">Onze jeux de puzzle, gratuitement à jouer dans votre navigateur. Aucune deviner nécessaire dans l'un d'eux - chaque puzzle peut être résolu par le raisonnement seul.</p>
+</section>
+<a class="promo" href="christmas-puzzle-book/"><b>Titre : Le livre de puzzle de Noël</b><span>100 puzzles de logique d'histoire de vacances en papier</span><i>Voir à l'intérieur</i></a>
+<dialog class="wiz-pick" id="wizard-pick" aria-labelledby="wizard-pick-h">
+<h2 id="wizard-pick-h">Quel puzzle aimeriez-vous créer ?</h2>
+<p>Le magicien ne demande que ce dont le puzzle a besoin, étape par étape, et vérifie qu'il a exactement une réponse.</p>
+<div class="wiz-games">
+<a class="wiz-game" href="wizard/?game=fantastical"><b>La Grille de logique fantastique</b><span>Un puzzle logique de l'histoire: les joueurs lisent vos indices et marquent une grille pour savoir qui a fait quoi.</span></a>
+<a class="wiz-game" href="wizard/?game=ninetimesnine"><b>Les Ninja</b><span>Un puzzle de nombres : les joueurs remplissent la grille de sorte que chaque rangée, chaque colonne et chaque boîte contiennent chaque nombre une fois.</span></a>
+<a class="wiz-game" href="wizard/?game=cage-math"><b>Cage Math</b><span>Votre histoire autour d’une grille que le magicien fait : les joueurs remplissent la grille de sorte que les numéros de chaque cage fassent leur cible.</span></a>
+<a class="wiz-game" href="wizard/?game=sum-cross"><b>La croix somme</b><span>Votre histoire autour d’une grille faite par le magicien : les joueurs remplissent un mot de croisement de chiffres où chaque course ajoute à son indice.</span></a>
+<a class="wiz-game" href="wizard/?game=picture-grid"><b>Réseau photo</b><span>Votre propre dessin comme un puzzle: les joueurs ombrent les cellules que les numéros appellent jusqu'à ce que votre image apparaisse.</span></a>
+<a class="wiz-game" href="wizard/?game=more-or-less"><b>Plus ou moins</b><span>Votre histoire autour d'une grille que le magicien fait: les joueurs remplissent la grille de sorte que chaque signe entre deux cellules est vrai.</span></a>
+<a class="wiz-game" href="wizard/?game=skyline"><b>Skyline</b><span>Votre histoire autour d’une grille que le magicien crée : les joueurs placent des bâtiments de sorte que les numéros aux bords comptent ceux en vue.</span></a>
+<a class="wiz-game" href="wizard/?game=star-field"><b>Le champ étoilé</b><span>Votre histoire autour d’une grille que le magicien crée : les joueurs placent les étoiles de sorte que chaque ligne, colonne et région ait sa part et aucun toucher.</span></a>
+<a class="wiz-game" href="wizard/?game=loop-line"><b>Ligne de Loop</b><span>Votre histoire autour d'une grille que le magicien fait: les joueurs dessinent une boucle qui court le long de autant de côtés de chaque nombre qu'il le dit.</span></a>
+<a class="wiz-game" href="wizard/?game=island-bridges"><b>L'île des ponts</b><span>Votre histoire autour d’une grille créée par le magicien : les joueurs rejoignent chaque île avec le nombre de ponts qu’elle demande.</span></a>
+</div>
+<p class="wiz-close"><button type="button" class="hdr-btn" id="wizard-cancel">pas maintenant</button></p>
+</dialog>
+<dialog class="hub-welcome" id="hub-welcome" aria-labelledby="hub-welcome-h">
+<button type="button" class="hw-x" id="hub-welcome-x" aria-label="Proche" title="à proximité (esc)">×</button>
+<h2 id="hub-welcome-h">Bienvenue sur le logic grid !</h2>
+<p id="hub-welcome-text">Onze jeux de puzzle, gratuitement à jouer dans votre navigateur. <b>Le puzzle d’aujourd’hui</b>ou <b>Prenez le tour</b>: une courte vidéo racontée, avec des titres, de tout sur le site, de chaque jeu à votre compte et de créer vos propres puzzles.</p>
+<div id="hub-welcome-player" hidden><video controls preload="none" playsinline poster="media/games/the-logic-grid.jpg" width="1280" height="720" aria-label="Un tour du Logic Grid">
+<source src="media/games/the-logic-grid.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="media/games/the-logic-grid.vtt">
+</video></div>
+<p class="hw-actions"><a class="hdr-btn" id="hub-welcome-play" href="fantastical/?play=daily">Le puzzle d’aujourd’hui</a><button type="button" class="hw-go" id="hub-welcome-tour">Prenez le tour</button></p>
+<p class="hw-note">Le tour est toujours sous Voir les jeux sur cette page.</p>
+</dialog>
+<main id="games" class="games" tabindex="-1" aria-label="Jeux">
+<article class="card" data-game="flg" aria-labelledby="g1">
+<div class="art flg"><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false">
+<g fill="none" stroke="rgb(255 255 255 / .9)" stroke-width="2.5"><rect x="60" y="15" width="120" height="120" rx="8"/><path d="M100 15v120M140 15v120M60 55h120M60 95h120"/></g>
+<g stroke="#FFF" stroke-width="5" stroke-linecap="round"><path d="M70 25l20 20M90 25l-20 20"/><path class="mk" d="M150 65l20 20M170 65l-20 20"/><path class="mk" d="M70 105l20 20M90 105l-20 20"/><path class="mk" d="M110 105l20 20M130 105l-20 20"/></g>
+<circle class="mk" cx="120" cy="75" r="11" fill="#FFD400" stroke="#FFF" stroke-width="3"/><circle class="mk" cx="160" cy="35" r="11" fill="#FFD400" stroke="#FFF" stroke-width="3"/>
+<path d="M28 40l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#FFD400"/><path d="M212 96l3.5 8 8 3.5-8 3.5-3.5 8-3.5-8-8-3.5 8-3.5z" fill="#FFF" opacity=".8"/></svg></div>
+<div class="body">
+<span class="tag" data-design-text="flgTag">Logique des puzzles</span>
+<h2 id="g1">La Grille de logique fantastique</h2>
+<p data-design-text="flgText">Lisez les pistes, marquez la grille et découvrez qui a fait quoi.</p>
+<ul class="points"><li>Choisissez une difficulté, un thème et une taille de grille</li><li>Enregistrer, reprendre et imprimer vos puzzles</li><li>Un nouveau puzzle tous les jours</li></ul>
+<div class="card-actions"><a class="play" href="fantastical/"><span data-design-text="flgButton">Jouer à Fantastic Logic Grid</span> <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="rules-link" href="how-to-play/">Règles et comment jouer</a></div>
+</div>
+</article>
+<article class="card" data-game="ntn" aria-labelledby="g2">
+<div class="art ntn"><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><g transform="translate(57 12)">
+<rect width="126" height="126" rx="8" fill="rgb(255 255 255 / .08)" stroke="rgb(255 255 255 / .9)" stroke-width="2.5"/>
+<path d="M14 0v126M0 14h126M28 0v126M0 28h126M56 0v126M0 56h126M70 0v126M0 70h126M98 0v126M0 98h126M112 0v126M0 112h126" stroke="rgb(255 255 255 / .35)" stroke-width="1"/><path d="M42 0v126M84 0v126M0 42h126M0 84h126" stroke="rgb(255 255 255 / .9)" stroke-width="2.5"/>
+<g fill="#FFF" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="10" text-anchor="middle"><text x="7" y="11">5</text><text x="35" y="11">3</text><text x="77" y="11">7</text><text x="21" y="25">6</text><text x="63" y="25">1</text><text x="105" y="25">9</text><text x="49" y="39">9</text><text x="119" y="39">8</text><text x="7" y="53">8</text><text x="91" y="53">6</text><text x="35" y="67">4</text><text x="119" y="67">3</text><text x="77" y="81">2</text><text x="105" y="81">5</text><text x="21" y="95">7</text><text x="63" y="95">8</text><text x="49" y="109">1</text><text x="119" y="109">2</text><text x="7" y="123">3</text><text x="91" y="123">4</text></g>
+<g class="mk"><rect x="56" y="56" width="14" height="14" fill="#FFD400"/><text x="63" y="67" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="10" text-anchor="middle">9</text></g></g></svg></div>
+<div class="body">
+<span class="tag" data-design-text="ntnTag">Nombre de puzzles</span>
+<h2 id="g2">Les Ninja</h2>
+<p data-design-text="ntnText">Remplissez la grille de sorte que chaque rangée, colonne et boîte contiennent chaque nombre une fois.</p>
+<ul class="points"><li>Le jeu classique plus Rival Grid, Chain Reaction, Tidewater et Glyph Quest</li><li>Notes, astuces étape par étape, undo et redo</li><li>Des règles et un exemple de travail pour chaque style</li></ul>
+<div class="card-actions"><a class="play" href="ninetimesnine/"><span data-design-text="ntnButton">Jouer à Ninette</span> <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="rules-link" href="ninetimesnine/rules/">Règles et comment jouer</a></div>
+</div>
+</article>
+<article class="card" data-game="cm" aria-labelledby="g3">
+<div class="art cm"><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><g transform="translate(64 19)">
+<rect width="112" height="112" rx="8" fill="rgb(255 255 255 / .08)" stroke="rgb(255 255 255 / .9)" stroke-width="2.5"/>
+<path d="M28 0v112M56 0v112M84 0v112M0 28h112M0 56h112M0 84h112" stroke="rgb(255 255 255 / .3)" stroke-width="1"/>
+<path d="M56 0v56H0M56 28h56M84 28v84M28 56v56M28 84h56" fill="none" stroke="#FFF" stroke-width="3.5"/>
+<g fill="#FFF" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="11"><text x="4" y="13">7+</text><text x="60" y="13">2÷</text><text x="4" y="69">12×</text><text x="60" y="41">3−</text><text x="88" y="41">9+</text><text x="32" y="69">4</text></g>
+<g class="mk"><rect x="28.5" y="56.5" width="27" height="27" fill="#FFD400"/><text x="42" y="76" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="15" text-anchor="middle">4</text></g></g></svg></div>
+<div class="body">
+<span class="tag" data-design-text="cmTag">Nombre de puzzles</span>
+<h2 id="g3">Cage Math</h2>
+<p data-design-text="cmText">Remplissez chaque cage de sorte que ses numéros fassent la cible, avec chaque nombre une fois dans chaque ligne et colonne.</p>
+<ul class="points"><li>Ajouter, soustraire, multiplier et diviser, de 4×4 à 9×9</li><li>Six niveaux, du Basic au Master</li><li>Les astuces qui expliquent la prochaine étape</li></ul>
+<div class="card-actions"><a class="play" href="cage-math/"><span data-design-text="cmButton">Jouer à Cage Math</span> <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="rules-link" href="cage-math/rules/">Règles et comment jouer</a></div>
+</div>
+</article>
+<article class="card" data-game="sc" aria-labelledby="g4">
+<div class="art sc"><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><g transform="translate(65 20)">
+<rect width="110" height="110" rx="6" fill="rgb(255 255 255 / .08)" stroke="rgb(255 255 255 / .9)" stroke-width="2.5"/><rect x="0" y="0" width="22" height="22" fill="rgb(255 255 255 / .28)"/><rect x="22" y="0" width="22" height="22" fill="rgb(255 255 255 / .28)"/><rect x="88" y="0" width="22" height="22" fill="rgb(255 255 255 / .28)"/><rect x="0" y="22" width="22" height="22" fill="rgb(255 255 255 / .28)"/><rect x="66" y="44" width="22" height="22" fill="rgb(255 255 255 / .28)"/><rect x="0" y="66" width="22" height="22" fill="rgb(255 255 255 / .28)"/><rect x="0" y="88" width="22" height="22" fill="rgb(255 255 255 / .28)"/><rect x="88" y="88" width="22" height="22" fill="rgb(255 255 255 / .28)"/>
+<path d="M22 0v110M0 22h110M44 0v110M0 44h110M66 0v110M0 66h110M88 0v110M0 88h110" stroke="rgb(255 255 255 / .7)" stroke-width="1.2"/>
+<path d="M0 0l22 22M22 0l22 22M0 22l22 22" stroke="rgb(255 255 255 / .7)" stroke-width="1"/>
+<g fill="#FFF" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="7"><text x="28" y="18">16</text><text x="2" y="42">17</text><text x="2" y="64">15</text></g>
+<g fill="#FFF" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="12" text-anchor="middle"><text x="55" y="37">9</text><text x="77" y="37">8</text><text x="33" y="59">6</text><text x="55" y="59">7</text><text x="77" y="81">6</text><text x="55" y="81">4</text></g>
+<g class="mk"><rect x="66" y="44" width="22" height="22" fill="#FFD400"/><text x="77" y="59" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="12" text-anchor="middle">8</text></g></g></svg></div>
+<div class="body">
+<span class="tag" data-design-text="scTag">Nombre de puzzles</span>
+<h2 id="g4">La croix somme</h2>
+<p data-design-text="scText">Un mot de croisement des nombres: chaque course s'ajoute à son indice, sans nombre deux fois.</p>
+<ul class="points"><li>Grilles de 5×5 à 12×12</li><li>Six niveaux, du Basic au Master</li><li>Notes, indices, undo et redo</li></ul>
+<div class="card-actions"><a class="play" href="sum-cross/"><span data-design-text="scButton">Jouer à Sum Cross</span> <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="rules-link" href="sum-cross/rules/">Règles et comment jouer</a></div>
+</div>
+</article>
+<article class="card" data-game="pg" aria-labelledby="g5">
+<div class="art pg"><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><g transform="translate(86 33)">
+<rect width="98" height="84" rx="4" fill="rgb(255 255 255 / .08)" stroke="rgb(255 255 255 / .9)" stroke-width="2"/>
+<path d="M14 0v84M28 0v84M42 0v84M56 0v84M70 0v84M84 0v84M0 14h98M0 28h98M0 42h98M0 56h98M0 70h98" stroke="rgb(255 255 255 / .3)" stroke-width="1"/><rect x="15" y="1" width="12" height="12" rx="2" fill="#FFD400"/><rect x="29" y="1" width="12" height="12" rx="2" fill="#FFD400"/><rect x="57" y="1" width="12" height="12" rx="2" fill="#FFD400"/><rect x="71" y="1" width="12" height="12" rx="2" fill="#FFD400"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#FFD400"/><rect x="15" y="15" width="12" height="12" rx="2" fill="#FFD400"/><rect x="29" y="15" width="12" height="12" rx="2" fill="#FFD400"/><rect x="43" y="15" width="12" height="12" rx="2" fill="#FFD400"/><rect x="57" y="15" width="12" height="12" rx="2" fill="#FFD400"/><rect x="71" y="15" width="12" height="12" rx="2" fill="#FFD400"/><rect x="85" y="15" width="12" height="12" rx="2" fill="#FFD400"/><rect x="1" y="29" width="12" height="12" rx="2" fill="#FFD400"/><rect x="15" y="29" width="12" height="12" rx="2" fill="#FFD400"/><rect x="29" y="29" width="12" height="12" rx="2" fill="#FFD400"/><rect x="43" y="29" width="12" height="12" rx="2" fill="#FFD400"/><rect x="57" y="29" width="12" height="12" rx="2" fill="#FFD400"/><rect x="71" y="29" width="12" height="12" rx="2" fill="#FFD400"/><rect x="85" y="29" width="12" height="12" rx="2" fill="#FFD400"/><rect class="mk" x="15" y="43" width="12" height="12" rx="2" fill="#FFD400"/><rect class="mk" x="29" y="43" width="12" height="12" rx="2" fill="#FFD400"/><rect class="mk" x="43" y="43" width="12" height="12" rx="2" fill="#FFD400"/><rect class="mk" x="57" y="43" width="12" height="12" rx="2" fill="#FFD400"/><rect class="mk" x="71" y="43" width="12" height="12" rx="2" fill="#FFD400"/><rect class="mk" x="29" y="57" width="12" height="12" rx="2" fill="#FFD400"/><rect class="mk" x="43" y="57" width="12" height="12" rx="2" fill="#FFD400"/><rect class="mk" x="57" y="57" width="12" height="12" rx="2" fill="#FFD400"/><rect class="mk" x="43" y="71" width="12" height="12" rx="2" fill="#FFD400"/>
+<g fill="#FFF" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="8" text-anchor="end"><text x="-6" y="10">2 2</text><text x="-6" y="24">7</text><text x="-6" y="38">7</text><text x="-6" y="52">5</text><text x="-6" y="66">3</text><text x="-6" y="80">1</text></g></g></svg></div>
+<div class="body">
+<span class="tag" data-design-text="pgTag">Images de puzzles</span>
+<h2 id="g5">Réseau photo</h2>
+<p data-design-text="pgText">Ombrez les cellules pour lesquelles le nombre de lignes et de colonnes est appelé, et une image cachée apparaît pour votre galerie.</p>
+<ul class="points"><li>Images de 5×5 à 25×25</li><li>Chaque photo que vous découvrez rejoint votre galerie</li><li>Suggestions qui montrent une ligne sur laquelle vous pouvez travailler</li></ul>
+<div class="card-actions"><a class="play" href="picture-grid/"><span data-design-text="pgButton">Jouer à Picture Grid</span> <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="rules-link" href="picture-grid/rules/">Règles et comment jouer</a></div>
+</div>
+</article>
+<article class="card" data-game="ml" aria-labelledby="g6">
+<div class="art ml"><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><g transform="translate(64 19)">
+<rect width="112" height="112" rx="8" fill="rgb(255 255 255 / .08)" stroke="rgb(255 255 255 / .9)" stroke-width="2.5"/>
+<path d="M28 0v112M0 28h112M56 0v112M0 56h112M84 0v112M0 84h112" stroke="rgb(255 255 255 / .45)" stroke-width="1.2"/>
+<g fill="none" stroke="#FFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M59 10l-6 4 6 4"/><path d="M25 66l6 4-6 4"/><path d="M87 94l-6 4 6 4"/><path d="M94 31l4-6 4 6"/><path d="M38 53l4 6 4-6"/><path d="M66 87l4-6 4 6"/></g>
+<g fill="#FFF" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="14" text-anchor="middle"><text x="14" y="19">1</text><text x="70" y="47">4</text><text x="42" y="103">3</text></g>
+<g class="mk"><rect x="59" y="59" width="22" height="22" rx="3" fill="#FFD400"/><text x="70" y="75" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="14" text-anchor="middle">2</text></g></g></svg></div>
+<div class="body">
+<span class="tag" data-design-text="mlTag">Nombre de puzzles</span>
+<h2 id="g6">Plus ou moins</h2>
+<p data-design-text="mlText">Remplissez la grille avec chaque nombre une fois dans chaque ligne et colonne. Les signes entre les cellules indiquent lequel est le plus petit.</p>
+<ul class="points"><li>Grilles de 4×4 à 9×9</li><li>Six niveaux, du Basic au Master</li><li>Notes, indices, undo et redo</li></ul>
+<div class="card-actions"><a class="play" href="more-or-less/"><span data-design-text="mlButton">Jouer plus ou moins</span> <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="rules-link" href="more-or-less/rules/">Règles et comment jouer</a></div>
+</div>
+</article>
+<article class="card" data-game="sk" aria-labelledby="g7">
+<div class="art sk"><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false">
+<path d="M30 128h180" stroke="rgb(255 255 255 / .9)" stroke-width="2.5" stroke-linecap="round"/>
+<g fill="rgb(255 255 255 / .22)" stroke="rgb(255 255 255 / .9)" stroke-width="2"><rect x="58" y="88" width="26" height="40" rx="2"/><rect x="128" y="64" width="26" height="64" rx="2"/><rect x="163" y="100" width="26" height="28" rx="2"/></g>
+<g class="mk"><rect x="93" y="40" width="26" height="88" rx="2" fill="#FFD400" stroke="#FFF" stroke-width="2"/></g>
+<g fill="rgb(255 255 255 / .55)"><rect x="64" y="96" width="5" height="5"/><rect x="73" y="96" width="5" height="5"/><rect x="134" y="74" width="5" height="5"/><rect x="143" y="74" width="5" height="5"/><rect x="134" y="86" width="5" height="5"/><rect x="143" y="86" width="5" height="5"/><rect x="169" y="108" width="5" height="5"/><rect x="178" y="108" width="5" height="5"/></g>
+<g fill="#FFF" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="16" text-anchor="middle"><text x="36" y="120">2</text><text x="206" y="94">3</text></g>
+<path d="M44 114l10-4M196 88l-10 4" stroke="#FFF" stroke-width="2" stroke-linecap="round"/>
+<path d="M200 30l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#FFF" opacity=".8"/></svg></div>
+<div class="body">
+<span class="tag" data-design-text="skTag">Nombre de puzzles</span>
+<h2 id="g7">Skyline</h2>
+<p data-design-text="skText">Les chiffres au bord disent combien vous pouvez voir, parce que les hauts cachent les courts.</p>
+<ul class="points"><li>Villes de 4×4 à 8×8</li><li>Six niveaux, du Basic au Master</li><li>Les astuces qui expliquent la prochaine étape</li></ul>
+<div class="card-actions"><a class="play" href="skyline/"><span data-design-text="skButton">Jouer à Skyline</span> <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="rules-link" href="skyline/rules/">Règles et comment jouer</a></div>
+</div>
+</article>
+<article class="card" data-game="sf" aria-labelledby="g8">
+<div class="art sf"><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><g transform="translate(60 15)">
+<rect width="120" height="120" rx="8" fill="rgb(255 255 255 / .08)" stroke="rgb(255 255 255 / .9)" stroke-width="2.5"/>
+<path d="M20 0v120M0 20h120M40 0v120M0 40h120M60 0v120M0 60h120M80 0v120M0 80h120M100 0v120M0 100h120" stroke="rgb(255 255 255 / .3)" stroke-width="1"/>
+<path d="M40 0v40H0M40 20h40v-20M80 20v60h40M0 80h60v40M60 80v-20h-20v20M100 80v40" fill="none" stroke="#FFF" stroke-width="3"/>
+<g fill="#FFF"><polygon points="30.0,3.0 31.9,7.5 36.7,7.8 33.0,11.0 34.1,15.7 30.0,13.2 25.9,15.7 27.0,11.0 23.3,7.8 28.1,7.5"/><polygon points="70.0,23.0 71.9,27.5 76.7,27.8 73.0,31.0 74.1,35.7 70.0,33.1 65.9,35.7 67.0,31.0 63.3,27.8 68.1,27.5"/><polygon points="110.0,43.0 111.9,47.5 116.7,47.8 113.0,51.0 114.1,55.7 110.0,53.1 105.9,55.7 107.0,51.0 103.3,47.8 108.1,47.5"/><polygon points="10.0,63.0 11.9,67.5 16.7,67.8 13.0,71.0 14.1,75.7 10.0,73.2 5.9,75.7 7.0,71.0 3.3,67.8 8.1,67.5"/></g>
+<g class="mk" fill="#FFD400"><polygon points="50.0,83.0 51.9,87.5 56.7,87.8 53.0,91.0 54.1,95.7 50.0,93.2 45.9,95.7 47.0,91.0 43.3,87.8 48.1,87.5"/></g><g class="mk" fill="#FFD400"><polygon points="90.0,103.0 91.9,107.5 96.7,107.8 93.0,111.0 94.1,115.7 90.0,113.2 85.9,115.7 87.0,111.0 83.3,107.8 88.1,107.5"/></g></g></svg></div>
+<div class="body">
+<span class="tag" data-design-text="sfTag">Localisation des puzzles</span>
+<h2 id="g8">Le champ étoilé</h2>
+<p data-design-text="sfText">Placez les étoiles de manière à ce que chaque rangée, colonne et région aient le même nombre et qu'aucune étoile ne touche.</p>
+<ul class="points"><li>Grilles de 5×5 à 11×11</li><li>Une étoile chacune, puis deux sur les plus grandes grilles</li><li>Les astuces qui expliquent la prochaine étape</li></ul>
+<div class="card-actions"><a class="play" href="star-field/"><span data-design-text="sfButton">Jouer à Star Field</span> <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="rules-link" href="star-field/rules/">Règles et comment jouer</a></div>
+</div>
+</article>
+<article class="card" data-game="ll" aria-labelledby="g9">
+<div class="art ll"><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><g transform="translate(72 27)">
+<path d="M0 0h48v24h24v-24h24v72h-48v24h-48z" fill="none" stroke="#FFF" stroke-width="3.5" stroke-linejoin="round" opacity=".95"/>
+<path class="mk" d="M96 72v24h-48" fill="none" stroke="#FFD400" stroke-width="3.5" stroke-linecap="round"/>
+<g fill="rgb(255 255 255 / .9)"><circle cx="0" cy="0" r="2.6"/><circle cx="24" cy="0" r="2.6"/><circle cx="48" cy="0" r="2.6"/><circle cx="72" cy="0" r="2.6"/><circle cx="96" cy="0" r="2.6"/><circle cx="0" cy="24" r="2.6"/><circle cx="24" cy="24" r="2.6"/><circle cx="48" cy="24" r="2.6"/><circle cx="72" cy="24" r="2.6"/><circle cx="96" cy="24" r="2.6"/><circle cx="0" cy="48" r="2.6"/><circle cx="24" cy="48" r="2.6"/><circle cx="48" cy="48" r="2.6"/><circle cx="72" cy="48" r="2.6"/><circle cx="96" cy="48" r="2.6"/><circle cx="0" cy="72" r="2.6"/><circle cx="24" cy="72" r="2.6"/><circle cx="48" cy="72" r="2.6"/><circle cx="72" cy="72" r="2.6"/><circle cx="96" cy="72" r="2.6"/><circle cx="0" cy="96" r="2.6"/><circle cx="24" cy="96" r="2.6"/><circle cx="48" cy="96" r="2.6"/><circle cx="72" cy="96" r="2.6"/><circle cx="96" cy="96" r="2.6"/></g>
+<g fill="#FFF" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="13" text-anchor="middle"><text x="12" y="17">2</text><text x="60" y="17">3</text><text x="36" y="41">0</text><text x="84" y="65">3</text><text x="12" y="89">2</text><text x="60" y="89">1</text></g></g></svg></div>
+<div class="body">
+<span class="tag" data-design-text="llTag">Les puzzles de ligne</span>
+<h2 id="g9">Ligne de Loop</h2>
+<p data-design-text="llText">Dessinez une boucle fermée autour des points de sorte que chaque nombre montre combien de ses côtés le boucle utilise.</p>
+<ul class="points"><li>Grilles de 5×5 à 12×12</li><li>Six niveaux, du Basic au Master</li><li>Les astuces qui expliquent la prochaine étape</li></ul>
+<div class="card-actions"><a class="play" href="loop-line/"><span data-design-text="llButton">Jouer à Loop Line</span> <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="rules-link" href="loop-line/rules/">Règles et comment jouer</a></div>
+</div>
+</article>
+<article class="card" data-game="ib" aria-labelledby="g10">
+<div class="art ib"><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false">
+<g stroke="rgb(255 255 255 / .9)" stroke-width="3" stroke-linecap="round"><path d="M55 26h50M55 34h50"/><path d="M40 45v58"/><path d="M135 30h50"/><path d="M116 45v58M124 45v58"/><path d="M135 118h50"/></g>
+<g class="mk" stroke="#FFD400" stroke-width="3.5" stroke-linecap="round"><path d="M200 45v58"/></g>
+<g font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="14" fill="#FFF"><circle cx="40" cy="30" r="15" fill="rgb(255 255 255 / .12)" stroke="#FFF" stroke-width="2.5"/><text x="40" y="35" text-anchor="middle">3</text><circle cx="120" cy="30" r="15" fill="rgb(255 255 255 / .12)" stroke="#FFF" stroke-width="2.5"/><text x="120" y="35" text-anchor="middle">5</text><circle cx="200" cy="30" r="15" fill="rgb(255 255 255 / .12)" stroke="#FFF" stroke-width="2.5"/><text x="200" y="35" text-anchor="middle">2</text><circle cx="40" cy="118" r="15" fill="rgb(255 255 255 / .12)" stroke="#FFF" stroke-width="2.5"/><text x="40" y="123" text-anchor="middle">1</text><circle cx="120" cy="118" r="15" fill="rgb(255 255 255 / .12)" stroke="#FFF" stroke-width="2.5"/><text x="120" y="123" text-anchor="middle">3</text><circle cx="200" cy="118" r="15" fill="rgb(255 255 255 / .12)" stroke="#FFF" stroke-width="2.5"/><text x="200" y="123" text-anchor="middle">2</text></g></svg></div>
+<div class="body">
+<span class="tag" data-design-text="ibTag">Les puzzles de ligne</span>
+<h2 id="g10">L'île des ponts</h2>
+<p data-design-text="ibText">Rejoignez chaque île avec des ponts droits afin que chacun ait son numéro et tous les relient.</p>
+<ul class="points"><li>Cartes de 7×7 à 15×15</li><li>Six niveaux, du Basic au Master</li><li>Les astuces qui expliquent la prochaine étape</li></ul>
+<div class="card-actions"><a class="play" href="island-bridges/"><span data-design-text="ibButton">Jouer à Island Bridges</span> <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="rules-link" href="island-bridges/rules/">Règles et comment jouer</a></div>
+</div>
+</article>
+<article class="card" data-game="cw" aria-labelledby="g11">
+<div class="art cw"><svg viewBox="0 0 240 150" aria-hidden="true" focusable="false"><g transform="translate(70 25)">
+<rect width="100" height="100" rx="6" fill="rgb(255 255 255 / .08)" stroke="rgb(255 255 255 / .9)" stroke-width="2.5"/>
+<path d="M20 0v100M0 20h100M40 0v100M0 40h100M60 0v100M0 60h100M80 0v100M0 80h100" stroke="rgb(255 255 255 / .35)" stroke-width="1"/>
+<g fill="#FFF" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="13" text-anchor="middle"><text x="10" y="15">C</text><rect x="60" y="0" width="20" height="20" fill="#FFF"/><text x="10" y="35" class="mk" fill="#FFD400">O</text><text x="30" y="35" class="mk" fill="#FFD400">P</text><text x="50" y="35" class="mk" fill="#FFD400">E</text><text x="70" y="35" class="mk" fill="#FFD400">R</text><text x="90" y="35" class="mk" fill="#FFD400">A</text><text x="10" y="55">D</text><rect x="20" y="40" width="20" height="20" fill="#FFF"/><rect x="60" y="40" width="20" height="20" fill="#FFF"/><text x="10" y="75">E</text><text x="10" y="95">S</text><rect x="20" y="80" width="20" height="20" fill="#FFF"/></g></g></svg></div>
+<div class="body">
+<span class="tag" data-design-text="cwTag">Mots de puzzle</span>
+<h2 id="g11">Croix paroles</h2>
+<p data-design-text="cwText">Remplissez la grille de mots qui correspondent aux indices, Across et Down. Chaque indice vient d'un dictionnaire réel.</p>
+<ul class="points"><li>Grilles à partir d'un mini 5×5 jusqu'à 13×13</li><li>Thèmes avec des astuces étoilées de Medium up</li><li>Suggestions qui indiquent la trace la plus facile</li></ul>
+<div class="card-actions"><a class="play" href="crossword/"><span data-design-text="cwButton">Jouer à Crossword</span> <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="rules-link" href="crossword/rules/">Règles et comment jouer</a></div>
+</div>
+</article>
+</main>
+<section class="watch" id="watch" aria-labelledby="watch-title">
+<h2 id="watch-title" data-design-text="watchTitle">Voir les jeux</h2>
+<p class="watch-lead" data-design-text="watchText">Un coup d'oeil rapide sur The Logic Grid, puis une minute avec chaque jeu.</p>
+<div class="watch-main"><video controls preload="none" playsinline poster="media/games/the-logic-grid.jpg" width="1280" height="720" aria-label="Introduction au logic grid">
+<source src="media/games/the-logic-grid.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="media/games/the-logic-grid.vtt">
+</video></div>
+<ul class="watch-grid"><li><video controls preload="none" playsinline poster="media/games/fantastical-logic-grid.jpg" width="1280" height="720" aria-label="Le fantastique grille logique souligne">
+<source src="media/games/fantastical-logic-grid.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="media/games/fantastical-logic-grid.vtt">
+</video><h3>La Grille de logique fantastique</h3><p><a href="fantastical/">Jouer</a> · <a href="how-to-play/">Règles et comment jouer</a></p></li><li><video controls preload="none" playsinline poster="media/games/ninetimesnine.jpg" width="1280" height="720" aria-label="Nouveau point culminant">
+<source src="media/games/ninetimesnine.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="media/games/ninetimesnine.vtt">
+</video><h3>Les Ninja</h3><p><a href="ninetimesnine/">Jouer</a> · <a href="ninetimesnine/rules/">Règles et comment jouer</a></p></li><li><video controls preload="none" playsinline poster="media/games/cage-math.jpg" width="1280" height="720" aria-label="Cage Math met en évidence">
+<source src="media/games/cage-math.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="media/games/cage-math.vtt">
+</video><h3>Cage Math</h3><p><a href="cage-math/">Jouer</a> · <a href="cage-math/rules/">Règles et comment jouer</a></p></li><li><video controls preload="none" playsinline poster="media/games/sum-cross.jpg" width="1280" height="720" aria-label="Sum Cross met en évidence">
+<source src="media/games/sum-cross.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="media/games/sum-cross.vtt">
+</video><h3>La croix somme</h3><p><a href="sum-cross/">Jouer</a> · <a href="sum-cross/rules/">Règles et comment jouer</a></p></li><li><video controls preload="none" playsinline poster="media/games/picture-grid.jpg" width="1280" height="720" aria-label="Résumé de Grid Highlights">
+<source src="media/games/picture-grid.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="media/games/picture-grid.vtt">
+</video><h3>Réseau photo</h3><p><a href="picture-grid/">Jouer</a> · <a href="picture-grid/rules/">Règles et comment jouer</a></p></li><li><video controls preload="none" playsinline poster="media/games/more-or-less.jpg" width="1280" height="720" aria-label="Plus ou moins de soulignements">
+<source src="media/games/more-or-less.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="media/games/more-or-less.vtt">
+</video><h3>Plus ou moins</h3><p><a href="more-or-less/">Jouer</a> · <a href="more-or-less/rules/">Règles et comment jouer</a></p></li><li><video controls preload="none" playsinline poster="media/games/skyline.jpg" width="1280" height="720" aria-label="Skyline met en évidence">
+<source src="media/games/skyline.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="media/games/skyline.vtt">
+</video><h3>Skyline</h3><p><a href="skyline/">Jouer</a> · <a href="skyline/rules/">Règles et comment jouer</a></p></li><li><video controls preload="none" playsinline poster="media/games/star-field.jpg" width="1280" height="720" aria-label="Les étoiles soulignent">
+<source src="media/games/star-field.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="media/games/star-field.vtt">
+</video><h3>Le champ étoilé</h3><p><a href="star-field/">Jouer</a> · <a href="star-field/rules/">Règles et comment jouer</a></p></li><li><video controls preload="none" playsinline poster="media/games/loop-line.jpg" width="1280" height="720" aria-label="La ligne souligne">
+<source src="media/games/loop-line.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="media/games/loop-line.vtt">
+</video><h3>Ligne de Loop</h3><p><a href="loop-line/">Jouer</a> · <a href="loop-line/rules/">Règles et comment jouer</a></p></li><li><video controls preload="none" playsinline poster="media/games/island-bridges.jpg" width="1280" height="720" aria-label="Les ponts de l'île soulignent">
+<source src="media/games/island-bridges.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="media/games/island-bridges.vtt">
+</video><h3>L'île des ponts</h3><p><a href="island-bridges/">Jouer</a> · <a href="island-bridges/rules/">Règles et comment jouer</a></p></li><li><video controls preload="none" playsinline poster="media/games/crossword.jpg" width="1280" height="720" aria-label="Les mots croisés soulignent">
+<source src="media/games/crossword.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="media/games/crossword.vtt">
+</video><h3>Croix paroles</h3><p><a href="crossword/">Jouer</a> · <a href="crossword/rules/">Règles et comment jouer</a></p></li></ul>
+</section>
+<section class="app" id="app" aria-labelledby="app-title">
+<h2 id="app-title" data-design-text="appTitle">Un compte pour chaque jeu</h2>
+<p class="app-lead" data-design-text="appText">Connectez-vous une fois et vos sauvegardes, vos statistiques et vos paramètres restent à jour dans chaque jeu, sur chaque appareil.</p>
+<div class="app-grid">
+<a class="app-item" href="account/"><b>Compte et synchronisation</b><span>Connectez-vous ou créez un compte gratuit. vos sauvegardes, vos statistiques et vos paramètres vous suivent sur chaque appareil et chaque jeu.</span></a>
+<a class="app-item" href="fantastical/?open=messages" data-overlay aria-haspopup="dialog"><b>Messages et nouvelles</b><span>Notes de l'équipe, et répondre à ce que vous avez envoyé.</span></a>
+<a class="app-item" href="wizard/" data-wizard aria-haspopup="dialog"><b>Des idées de puzzle</b><span>Créez votre propre puzzle pour n'importe quel jeu, étape par étape, et envoyez-le à l'équipe.</span></a>
+<a class="app-item" href="report/" data-overlay aria-haspopup="dialog"><b>signaler un problème</b><span>Dites-nous, avec une capture d'écran si vous le souhaitez.</span></a>
+<button class="app-item" type="button" id="install-app" hidden><b>Installez l’app</b><span>Chaque jeu sur votre écran d'accueil ou sur votre bureau, et ils fonctionnent hors ligne.</span></button>
+<a class="app-item" id="support-app" href="#" target="_blank" rel="noopener noreferrer nofollow" referrerpolicy="no-referrer" hidden><b>Soutenir le logic grid</b><span>Chaque jeu reste gratuit. Une astuce aide à faire plus. (Ouvre dans un nouvel onglet.)</span></a>
+</div>
+<p class="app-note" id="install-ios" hidden>Pour installer sur votre iPhone ou iPad : appuyez sur le bouton Partager dans Safari, puis sur Ajouter à l’écran d’accueil.</p>
+<div class="news" id="hub-news" hidden><h3>Nouvelles de The Logic Grid</h3><ul id="hub-news-list"></ul></div>
+<div class="follow"><h3>Suivez le logic grid</h3><ul class="social" aria-label="Suivez le logic grid"><li><a class="social-link social-facebook" href="https://www.facebook.com/share/19pDDj5Ppf/" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="sur Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg><span class="sr-only">Facebook (s’ouvre dans un nouvel onglet)</span></a></li><li><a class="social-link social-instagram" href="https://www.instagram.com/fantastical_logic/" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="Instagram à"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><span class="sr-only">Instagram (s’ouvre dans un nouvel onglet)</span></a></li><li><a class="social-link social-youtube" href="https://www.youtube.com/@thelogicgridpuzzles" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="sur youtube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span class="sr-only">YouTube (s’ouvre dans un nouvel onglet)</span></a></li><li><a class="social-link social-tiktok" href="https://www.tiktok.com/@the.logic.grid0" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="Tické"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><span class="sr-only">TikTok (s'ouvre dans un nouvel onglet)</span></a></li><li><a class="social-link social-pinterest" href="https://www.pinterest.com/thelogicgrid/" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="par Pinterest"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg><span class="sr-only">Pinterest (s’ouvre dans un nouvel onglet)</span></a></li><li><a class="social-link social-x" href="https://x.com/the_logic_grid" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="X"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span class="sr-only">X (s'ouvre dans un nouvel onglet)</span></a></li><li><a class="social-link social-threads" href="https://www.threads.com/@fantastical_logic" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="Théâtre"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg><span class="sr-only">Threads (s'ouvre dans un nouvel onglet)</span></a></li><li><a class="social-link social-bluesky" href="https://bsky.app/profile/did:plc:cmrenn3klt5opylya2pwkly3" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="Bluesé"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg><span class="sr-only">Bluesky (s'ouvre dans un nouvel onglet)</span></a></li><li><a class="social-link social-mastodon" href="https://mastodon.social/@thelogicgrid" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="Mastodon"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"/></svg><span class="sr-only">Mastodon (s'ouvre dans un nouvel onglet)</span></a></li><li><a class="social-link social-reddit" href="https://www.reddit.com/r/TheLogicGrid/" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="Reddit"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z"/></svg><span class="sr-only">Reddit (s'ouvre dans un nouvel onglet)</span></a></li><li><a class="social-link social-discord" href="https://discord.gg/UArSmkpmGy" rel="me noopener noreferrer" referrerpolicy="no-referrer" target="_blank" title="discorde"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg><span class="sr-only">Discord (s'ouvre dans un nouvel onglet)</span></a></li></ul></div>
+</section>
+</div>
+<footer>
+<div class="wrap">
+<span><span class="footer-links"><a href="privacy/">Privacité</a> · <a href="terms/">Conditions d’utilisation</a> · <a href="report/" data-overlay aria-haspopup="dialog">signaler un problème</a> · </span><span data-design-text="footerNote">Des questions ?</span> <a class="contact-link" href="#contact" rel="nofollow">Contactez nous</a></span>
+<span class="legal">© 2026 Bobby Taylor. Tous droits réservés. The Logic GridTM et The Fantastical Logic GridTM, les jeux NINETIMESNINETM, Cage MathTM, Sum CrossTM, Picture GridTM, More or LessTM, SkylineTM, Star FieldTM, Loop LineTM, Island BridgesTM et Crossword, ainsi que la technologie et les fonctionnalités derrière eux, y compris le puzzle et les moteurs d'histoire Logic Grid, le moteur vocal VoxTM, Book StudioTM, Puzzle WizardTM, Puzzle DoctorTM et Daily Case FileTM, sont des marques déposées et la propriété de Bobby Taylor.</span>
+</div>
+</footer>
+</body>
+</html>
