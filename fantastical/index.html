@@ -1,0 +1,1339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="flg-version" content="1.32.1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2N2aALPH8PKDlC0VEz12u0KpWnB3fK0NbTvzM1TlroI='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob: data: https://flg-api.btay74.workers.dev https://thelogicgrid.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://api.github.com https://api.pwnedpasswords.com ipc: http://ipc.localhost; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Free logic grid puzzles with stories | The Fantastical Logic Grid</title>
+<meta name="description" content="Free story logic grid puzzles. Pick a difficulty, theme and size, then solve, save, resume and print. Every puzzle is a brand new story with exactly one answer.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://thelogicgrid.com/terms/">
+<link rel="canonical" href="https://thelogicgrid.com/fantastical/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Logic Grid">
+<meta property="og:title" content="The Fantastical Logic Grid">
+<meta property="og:description" content="Free story logic grid puzzles. Pick a difficulty, theme and size, then solve, save, resume and print. Every puzzle is a brand new story with exactly one answer.">
+<meta property="og:url" content="https://thelogicgrid.com/fantastical/">
+<meta property="og:image" content="https://thelogicgrid.com/og-fantastical.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Fantastical Logic Grid: story logic grid puzzles">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Fantastical Logic Grid">
+<meta name="twitter:description" content="Free story logic grid puzzles. Pick a difficulty, theme and size, then solve, save, resume and print. Every puzzle is a brand new story with exactly one answer.">
+<meta name="twitter:image" content="https://thelogicgrid.com/og-fantastical.jpg">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["VideoGame","WebApplication"],"name":"The Fantastical Logic Grid","url":"https://thelogicgrid.com/fantastical/","description":"Free story logic grid puzzles. Pick a difficulty, theme and size, then solve, save, resume and print. Every puzzle is a brand new story with exactly one answer.","image":"https://thelogicgrid.com/og-fantastical.jpg","inLanguage":"en","genre":["Puzzle","Logic puzzle","Mystery"],"gamePlatform":["Web browser","Windows"],"applicationCategory":"GameApplication","operatingSystem":"Any (web browser), Windows 10 and 11","browserRequirements":"Requires JavaScript","playMode":["SinglePlayer","MultiPlayer"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"accessibilityFeature":["highContrastDisplay","largePrint","captions","transcript","fullKeyboardControl","screenReaderSupport"],"trailer":{"@type":"VideoObject","@id":"https://thelogicgrid.com/how-to-play/#video","name":"Introduction to The Fantastical Logic Grid","description":"A narrated, captioned walkthrough of a full puzzle, from picking a theme to closing the case.","thumbnailUrl":["https://thelogicgrid.com/og-fantastical.jpg"],"uploadDate":"2026-10-25T00:00:00-04:00","contentUrl":"https://thelogicgrid.com/media/intro.mp4","embedUrl":"https://thelogicgrid.com/how-to-play/","inLanguage":"en"},"copyrightHolder":{"@type":"Person","name":"Bobby Taylor"},"copyrightYear":2026,"publisher":{"@type":"Organization","name":"The Logic Grid","url":"https://thelogicgrid.com/","logo":{"@type":"ImageObject","url":"https://thelogicgrid.com/icons/icon-512.png"},"sameAs":["https://www.facebook.com/share/19pDDj5Ppf/","https://www.instagram.com/fantastical_logic/","https://www.youtube.com/@thelogicgridpuzzles","https://www.tiktok.com/@the.logic.grid0","https://www.pinterest.com/thelogicgrid/","https://x.com/the_logic_grid","https://www.threads.com/@fantastical_logic","https://bsky.app/profile/did:plc:cmrenn3klt5opylya2pwkly3","https://mastodon.social/@thelogicgrid","https://www.reddit.com/r/TheLogicGrid/","https://discord.gg/UArSmkpmGy"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","url":"https://thelogicgrid.com/privacy/","availableLanguage":"en"}}}</script>
+<meta name="flg-daily" content="../daily/">
+<meta name="flg-np-page" content="ninetimesnine/">
+<meta name="flg-hub" content="./">
+<meta name="theme-color" content="#1F5FAD">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<!-- The two text fonts are needed for the first paint; fetch them with the stylesheet. -->
+<link rel="preload" href="fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+<script>
+  // Apply the saved color theme before first paint.
+  try { const s = JSON.parse(localStorage.getItem('flg.settings') || '{}'); if (s.colorTheme && s.colorTheme !== 'system') document.documentElement.dataset.theme = s.colorTheme; } catch (e) {}
+  // The app opens on the game cards unless the player was last in The
+  // Fantastical Logic Grid. On the website this page is The Fantastical Logic
+  // Grid's own (fantastical/; the front page has the cards), so it opens there.
+  try { if (!/\/fantastical\/(index\.html)?$/.test(location.pathname) && localStorage.getItem('flg.game') !== 'logic-grid') document.documentElement.dataset.start = 'games'; } catch (e) {}
+  // Never run inside another site's frame, where clicks could be tricked
+  // (GitHub Pages cannot send X-Frame-Options). The claude.ai preview is framed on purpose,
+  // and this site's own front page shows one window of the game over itself (?embed=1).
+  var embed = false;
+  try { embed = window.top !== window.self && window.parent.location.origin === location.origin && /[?&]embed=1(&|$)/.test(location.search); } catch (e) {}
+  if (embed) document.documentElement.setAttribute('data-embed', '');
+  else if (window.top !== window.self && !document.querySelector('meta[name="flg-mode"]')) { document.documentElement.hidden = true; try { window.top.location = window.location.href; } catch (e) {} }
+</script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<noscript><div class="card" style="margin:1rem"><p><strong>The Fantastical Logic Grid</strong> is a free logic grid puzzle game where every puzzle is a brand new story. Turn on JavaScript to play.</p><p><a href="how-to-play/">Rules and how to play</a> · <a href="daily/">Daily puzzle</a> · <a href="printables/">Printables</a> · <a href="themes/">Themes</a> · <a href="difficulty-levels/">Difficulty levels</a> · <a href="educators/">For educators</a></p></div></noscript>
+<a class="skip" href="fantastical/#grid-region" id="skip-link" hidden>Skip to grid</a>
+
+<header class="appbar">
+  <button class="btn quiet back-btn" type="button" id="back-btn"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg> <span class="back-text">Back</span></button>
+  <button class="brand" type="button" id="home-btn" aria-label="The Logic Grid, home">
+    <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="6" fill="currentColor"/><path d="M11 2v28M21 2v28M2 11h28M2 21h28" stroke="var(--bg)" stroke-width="1.6"/><circle cx="16" cy="16" r="3.4" fill="var(--bg)"/><path d="M4.8 4.8l3.4 3.4M8.2 4.8l-3.4 3.4M23.8 23.8l3.4 3.4M27.2 23.8l-3.4 3.4" stroke="var(--bg)" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <span id="brand-name">The Logic Grid</span>
+  </button>
+  <div class="appbar-actions">
+    <!-- Website only: build.mjs shows it in dist/site (not the desktop app or game portals). -->
+    <a class="btn quiet educators-link" id="educators-link" href="educators/">For educators</a>
+    <button class="btn quiet player-chip" type="button" id="player-chip" hidden><span class="sr-only">Playing as </span><span id="player-chip-name" translate="no">Guest</span></button>
+    <div data-lang-menu="game"></div>
+    <button class="btn quiet" type="button" id="lang-btn" translate="no" aria-pressed="false" hidden>English</button>
+    <!-- Grid or List: in the app bar's one row while a puzzle is open, so it never scrolls away. -->
+    <div class="seg view-seg" id="view-seg" role="radiogroup" aria-label="Show the puzzle as" hidden>
+      <label title="Grid view"><input type="radio" name="view" value="grid" checked><span><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg><span class="seg-text">Grid</span></span></label>
+      <label title="List view"><input type="radio" name="view" value="list"><span><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h.01M3 12h.01M3 19h.01M8 5h13M8 12h13M8 19h13"/></svg><span class="seg-text">List</span></span></label>
+    </div>
+    <button class="btn quiet" type="button" id="help-btn" aria-keyshortcuts="Shift+?">Help</button>
+    <button class="btn quiet" type="button" id="menu-btn" aria-haspopup="menu" aria-expanded="false" aria-controls="app-menu">Menu<span class="count-dot" id="menu-count" aria-hidden="true" hidden></span></button>
+  </div>
+  <div class="menu" id="app-menu" role="menu" hidden>
+    <button role="menuitem" type="button" data-cmd="new">New puzzle</button>
+    <button role="menuitem" type="button" data-cmd="saved">Saved Puzzles</button>
+    <button role="menuitem" type="button" data-cmd="daily">Daily puzzle</button>
+    <button role="menuitem" type="button" data-cmd="mail" hidden>Puzzle emails</button>
+    <button role="menuitem" type="button" data-cmd="stats">My stats and badges</button>
+    <button role="menuitem" type="button" data-cmd="pack" hidden>Printable puzzle pack</button>
+    <button role="menuitem" type="button" data-cmd="suggest" hidden>Suggest a character</button>
+    <button role="menuitem" type="button" data-cmd="storyline" hidden>Suggest a storyline</button>
+    <button role="menuitem" type="button" data-cmd="board" hidden>Scoreboard</button>
+    <button role="menuitem" type="button" data-cmd="settings">Settings</button>
+    <a role="menuitem" href="how-to-play/">Rules and how to play</a>
+    <button role="menuitem" type="button" data-cmd="account" data-site-hidden hidden>Account and sync</button>
+    <button role="menuitem" type="button" data-cmd="messages" data-site-hidden hidden>Messages<span class="count"></span></button>
+    <button role="menuitem" type="button" data-cmd="wizard">Submit Puzzle Ideas</button>
+    <!-- The old ideas box: replaced by Submit Puzzle Ideas (the Puzzle Wizard), kept for links in older pages and emails. -->
+    <button role="menuitem" type="button" data-cmd="feedback" data-site-hidden hidden>Ideas box</button>
+    <button role="menuitem" type="button" data-cmd="install" data-site-hidden hidden>Install the app</button>
+    <a role="menuitem" id="support-link" data-site-hidden href="fantastical/#" target="_blank" rel="noopener" hidden>Support the game</a>
+    <button role="menuitem" type="button" data-cmd="site" data-site-hidden hidden>Play on thelogicgrid.com</button>
+    <!-- The other games of The Logic Grid, each on its own screen. -->
+    <button role="menuitem" type="button" data-cmd="games" data-site-hidden class="menu-small" hidden>All games</button>
+    <a role="menuitem" class="menu-small" href="./">The Logic Grid home</a>
+    <button role="menuitem" type="button" data-cmd="numberplace" data-site-hidden class="menu-small" hidden>Play NINETIMESNINE <span class="menu-tag">New</span></button>
+  </div>
+  <!-- The puzzle's main page only: How to play (the tutorial) and a small scoreboard. The Introduction is under Help. -->
+  <div class="topstrip">
+    <button class="btn quiet small" type="button" id="howto-btn"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg> How to play</button>
+    <section class="miniboard" id="miniboard" aria-labelledby="miniboard-h" hidden>
+      <h2 class="sr-only" id="miniboard-h">Scoreboard this week</h2>
+      <ol id="miniboard-list"></ol>
+      <button class="btn quiet small" type="button" id="miniboard-open">Scoreboard</button>
+    </section>
+  </div>
+</header>
+
+<!-- ============ The Logic Grid: a card for each game (games.js) ============ -->
+<main id="screen-games" class="screen games" tabindex="-1" hidden>
+  <section class="banner games-banner" aria-labelledby="games-h">
+    <div class="hero-text">
+      <p class="eyebrow">Puzzle games</p>
+      <h1 class="hero-title" id="games-h">The Logic Grid</h1>
+      <p class="hero-tag">Every puzzle has exactly one answer you can reach without guessing. Choose a game.</p>
+      <p class="hero-cta"><button class="btn" type="button" id="games-intro-btn" data-video="the-logic-grid"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>Watch the intro</button></p>
+    </div>
+  </section>
+  <h2 class="sr-only" id="games-list-h">Games</h2>
+  <ul class="game-cards" id="game-cards" aria-labelledby="games-list-h"></ul>
+</main>
+
+<!-- ============ The Fantastical Logic Grid: setup + saved puzzles ============ -->
+<main id="screen-home" class="screen" tabindex="-1">
+  <div id="announcements" class="announcements" hidden></div>
+  <section class="banner" aria-labelledby="hero-h">
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 32 32"><rect x="2" y="2" width="28" height="28" rx="6" fill="currentColor"/><path d="M11 2v28M21 2v28M2 11h28M2 21h28" stroke="var(--hero-ink)" stroke-width="1.6"/><circle cx="16" cy="16" r="3.4" fill="var(--hero-ink)"/><path d="M4.8 4.8l3.4 3.4M8.2 4.8l-3.4 3.4M23.8 23.8l3.4 3.4M27.2 23.8l-3.4 3.4" stroke="var(--hero-ink)" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </div>
+    <div class="hero-text">
+      <p class="eyebrow">Story logic puzzles</p>
+      <h1 class="hero-title" id="hero-h">The Fantastical Logic Grid<sup class="tm" aria-hidden="true">™</sup></h1>
+      <p class="hero-tag">Every case is a brand new story. Read the clues, fill the grid, close the case.</p>
+      <div class="hero-case" id="hero-case" role="region" aria-labelledby="hero-case-h" hidden>
+        <p class="hero-case-top"><span class="eyebrow" id="hero-case-h">Today's case</span> <span class="hero-case-streak" id="hero-case-streak" hidden></span></p>
+        <p class="hero-case-title"><b id="hero-case-no"></b> <span id="hero-case-title"></span></p>
+        <p class="hero-case-meta muted" id="hero-case-meta"></p>
+        <button class="btn primary" type="button" id="hero-case-go">Open today's case</button>
+      </div>
+      <div class="hero-actions">
+        <button class="btn primary big" type="button" id="continue-btn" hidden><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg> <span>Continue <small id="continue-name"></small></span></button>
+        <button class="btn big" type="button" id="quick-btn">Play a quick puzzle</button>
+        <button class="btn big" type="button" id="hero-new">Start a new case</button>
+      </div>
+      <p class="help guest-note" id="guest-note" role="status" hidden></p>
+      <p class="gen-status" id="quick-status" role="status" aria-live="polite"></p>
+      <div class="error-box" id="quick-error" role="alert" hidden></div>
+      <p class="hero-learn">New to logic puzzles? <button class="btn quiet small" type="button" id="home-learn">How to play, step by step</button></p>
+    </div>
+  </section>
+  <div class="home">
+    <section class="card setup-card" aria-labelledby="setup-h">
+      <h2 class="h1" id="setup-h">New puzzle</h2>
+      <p class="lede">Choose a difficulty, a theme and a size. Every puzzle has a brand new story and exactly one answer you can reach without guessing.</p>
+      <form id="setup" novalidate>
+        <fieldset>
+          <legend>Difficulty</legend>
+          <div class="choices tiers" id="tier-choices">
+    <label class="choice"><input type="radio" name="tier" value="basic">
+    <span><span class="pips" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></span><b>Basic</b><small>3 categories, 3 to 4 items, direct clues</small></span></label>
+    <label class="choice"><input type="radio" name="tier" value="easy" checked>
+    <span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span><b>Easy</b><small>3 to 4 categories, 4 to 5 items, direct and either/or clues</small></span></label>
+    <label class="choice"><input type="radio" name="tier" value="medium">
+    <span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></span><b>Medium</b><small>4 categories, 4 to 5 items, adds more/less clues</small></span></label>
+    <label class="choice"><input type="radio" name="tier" value="hard">
+    <span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><b>Hard</b><small>4 to 5 categories, 5 items, adds exact gaps and one-of-each clues</small></span></label>
+    <label class="choice"><input type="radio" name="tier" value="expert">
+    <span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><b>Expert</b><small>5 categories, 5 to 6 items, adds if/then clues and longer chains</small></span></label>
+    <label class="choice"><input type="radio" name="tier" value="mensa">
+    <span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><b>Quantum Physicist</b><small>5 to 6 categories, 6 to 7 items, every clue type, what-if chains</small></span></label>
+    <label class="choice"><input type="radio" name="tier" value="theorist">
+    <span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><b>Theoretical Physicist</b><small>For the best of the best: 6 categories, 7 to 8 items, long what-if chains</small></span></label></div>
+        </fieldset>
+        <fieldset>
+          <legend>Theme</legend>
+          <div class="theme-groups" id="theme-choices"><div class="choices chips theme-row">
+    <label class="choice" title="Any theme"><input type="radio" name="theme" value="random" checked aria-describedby="theme-d-random">
+    <span class="tile" data-world="random"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 14 4 4-4 4" /><path d="m18 2 4 4-4 4" /><path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22" /><path d="M2 6h1.972a4 4 0 0 1 3.6 2.2" /><path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45" /></svg><b>Surprise me</b></span><span class="sr-only" id="theme-d-random">Any theme</span></label></div>
+    <div class="theme-group" role="group" aria-labelledby="tg-mystery"><p class="theme-group-name" id="tg-mystery">Mystery &amp; Action</p>
+    <div class="choices chips theme-row">
+    <label class="choice" title="Suspects, secrets and a missing treasure at an old manor."><input type="radio" name="theme" value="mystery" aria-describedby="theme-d-mystery">
+    <span class="tile" data-world="mystery"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34" /><circle cx="11" cy="11" r="8" /></svg><b>Mystery</b></span><span class="sr-only" id="theme-d-mystery">Suspects, secrets and a missing treasure at an old manor.</span></label>
+    <label class="choice" title="Secret agents racing against the clock on daring missions."><input type="radio" name="theme" value="action" aria-describedby="theme-d-action">
+    <span class="tile" data-world="action"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z" /></svg><b>Action</b></span><span class="sr-only" id="theme-d-action">Secret agents racing against the clock on daring missions.</span></label>
+    <label class="choice" title="Explorers, lost maps and treasure in far-off lands."><input type="radio" name="theme" value="adventure" aria-describedby="theme-d-adventure">
+    <span class="tile" data-world="adventure"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /></svg><b>Adventure</b></span><span class="sr-only" id="theme-d-adventure">Explorers, lost maps and treasure in far-off lands.</span></label></div></div>
+    <div class="theme-group" role="group" aria-labelledby="tg-imagination"><p class="theme-group-name" id="tg-imagination">Imagination</p>
+    <div class="choices chips theme-row">
+    <label class="choice" title="Wizards, dragons and magic in an enchanted kingdom."><input type="radio" name="theme" value="fantasy" aria-describedby="theme-d-fantasy">
+    <span class="tile" data-world="fantasy"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72" /><path d="m14 7 3 3" /><path d="M5 6v4" /><path d="M19 14v4" /><path d="M10 2v2" /><path d="M7 8H3" /><path d="M21 16h-4" /><path d="M11 3H9" /></svg><b>Fantasy</b></span><span class="sr-only" id="theme-d-fantasy">Wizards, dragons and magic in an enchanted kingdom.</span></label>
+    <label class="choice" title="Starships, aliens and missions across the galaxy."><input type="radio" name="theme" value="scifi" aria-describedby="theme-d-scifi">
+    <span class="tile" data-world="scifi"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></svg><b>Sci-Fi</b></span><span class="sr-only" id="theme-d-scifi">Starships, aliens and missions across the galaxy.</span></label>
+    <label class="choice" title="Impossible stairs, melting clocks and dreamers in a world that bends."><input type="radio" name="theme" value="paradox" aria-describedby="theme-d-paradox">
+    <span class="tile" data-world="paradox"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z" /></svg><b>Surreal Paradox</b></span><span class="sr-only" id="theme-d-paradox">Impossible stairs, melting clocks and dreamers in a world that bends.</span></label></div></div>
+    <div class="theme-group" role="group" aria-labelledby="tg-science"><p class="theme-group-name" id="tg-science">Science &amp; Learning</p>
+    <div class="choices chips theme-row">
+    <label class="choice" title="Science fairs, weather watching, rock shows and how-things-move experiments with curious scientists."><input type="radio" name="theme" value="science" aria-describedby="theme-d-science">
+    <span class="tile" data-world="science"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6" /><path d="M10 3v6L4.5 18.5A1.6 1.6 0 0 0 5.9 21h12.2a1.6 1.6 0 0 0 1.4-2.5L14 9V3" /><path d="M7 15h10" /></svg><b>Science</b></span><span class="sr-only" id="theme-d-science">Science fairs, weather watching, rock shows and how-things-move experiments with curious scientists.</span></label>
+    <label class="choice" title="Math contests, number puzzles and clever mathematicians."><input type="radio" name="theme" value="math" aria-describedby="theme-d-math">
+    <span class="tile" data-world="math"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 7V5a1 1 0 0 0-1-1H6.5a.5.5 0 0 0-.4.8l4.5 6a2 2 0 0 1 0 2.4l-4.5 6a.5.5 0 0 0 .4.8H17a1 1 0 0 0 1-1v-2" /></svg><b>Math</b></span><span class="sr-only" id="theme-d-math">Math contests, number puzzles and clever mathematicians.</span></label>
+    <label class="choice" title="Creatures, habitats and field trips with curious biologists."><input type="radio" name="theme" value="biology" aria-describedby="theme-d-biology">
+    <span class="tile" data-world="biology"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></svg><b>Biology</b></span><span class="sr-only" id="theme-d-biology">Creatures, habitats and field trips with curious biologists.</span></label>
+    <label class="choice" title="Telescopes, planets and a night under the stars with keen stargazers."><input type="radio" name="theme" value="astronomy" aria-describedby="theme-d-astronomy">
+    <span class="tile" data-world="astronomy"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.07 7.4 2.42 6.32" /><path d="M7.5 9.6 4.2 11a1 1 0 0 0-.5 1.3l.8 1.8a1 1 0 0 0 1.3.5l3.3-1.4" /><path d="m8.7 6.8 9.6-4.1a1 1 0 0 1 1.3.5l2 4.6a1 1 0 0 1-.5 1.3l-9.6 4.1a1 1 0 0 1-1.3-.5l-2-4.6a1 1 0 0 1 .5-1.3Z" /><path d="m12 15 -3 7" /><path d="m13 15 3 7" /></svg><b>Astronomy</b></span><span class="sr-only" id="theme-d-astronomy">Telescopes, planets and a night under the stars with keen stargazers.</span></label></div></div>
+    <div class="theme-group" role="group" aria-labelledby="tg-fun"><p class="theme-group-name" id="tg-fun">Celebrations &amp; Fun</p>
+    <div class="choices chips theme-row">
+    <label class="choice" title="Gifts, decorations and festive fun with family and friends."><input type="radio" name="theme" value="holiday" aria-describedby="theme-d-holiday">
+    <span class="tile" data-world="holiday"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14" /><path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" /><path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5" /><rect x="3" y="7" width="18" height="4" rx="1" /></svg><b>Holiday</b></span><span class="sr-only" id="theme-d-holiday">Gifts, decorations and festive fun with family and friends.</span></label>
+    <label class="choice" title="Birthdays, weddings and parties where everything must go just right."><input type="radio" name="theme" value="occasion" aria-describedby="theme-d-occasion">
+    <span class="tile" data-world="occasion"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.8 11.3 2 22l10.7-3.79" /><path d="M4 3h.01" /><path d="M22 8h.01" /><path d="M15 2h.01" /><path d="M22 20h.01" /><path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10" /><path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17" /><path d="m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7" /><path d="M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z" /></svg><b>Parties &amp; Milestones</b></span><span class="sr-only" id="theme-d-occasion">Birthdays, weddings and parties where everything must go just right.</span></label>
+    <label class="choice" title="Musicians, instruments and big shows where every note counts."><input type="radio" name="theme" value="music" aria-describedby="theme-d-music">
+    <span class="tile" data-world="music"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13" /><circle cx="6" cy="18" r="3" /><circle cx="18" cy="16" r="3" /></svg><b>Music</b></span><span class="sr-only" id="theme-d-music">Musicians, instruments and big shows where every note counts.</span></label>
+    <label class="choice" title="Athletes, medals and big wins on game day."><input type="radio" name="theme" value="sports" aria-describedby="theme-d-sports">
+    <span class="tile" data-world="sports"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /><path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /><path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /><path d="M4 22h16" /><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /><path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></svg><b>Sports</b></span><span class="sr-only" id="theme-d-sports">Athletes, medals and big wins on game day.</span></label></div></div>
+    <div class="theme-group" role="group" aria-labelledby="tg-places"><p class="theme-group-name" id="tg-places">Places &amp; Everyday Life</p>
+    <div class="choices chips theme-row">
+    <label class="choice" title="Errands, neighbors and busy days at the shops and public places in town."><input type="radio" name="theme" value="town" aria-describedby="theme-d-town">
+    <span class="tile" data-world="town"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7" /><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" /><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4" /><path d="M2 7h20" /><path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7" /></svg><b>Around Town</b></span><span class="sr-only" id="theme-d-town">Errands, neighbors and busy days at the shops and public places in town.</span></label>
+    <label class="choice" title="Hikers, wildlife and wild wonders in the great national parks."><input type="radio" name="theme" value="parks" aria-describedby="theme-d-parks">
+    <span class="tile" data-world="parks"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z" /><path d="M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19" /></svg><b>National Parks</b></span><span class="sr-only" id="theme-d-parks">Hikers, wildlife and wild wonders in the great national parks.</span></label>
+    <label class="choice" title="Tourists, sights and souvenirs at the best vacation spots on Earth."><input type="radio" name="theme" value="travel" aria-describedby="theme-d-travel">
+    <span class="tile" data-world="travel"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" /></svg><b>Vacation Destinations</b></span><span class="sr-only" id="theme-d-travel">Tourists, sights and souvenirs at the best vacation spots on Earth.</span></label>
+    <label class="choice" title="Famous towers, bridges, temples and palaces, and the people who build models of them."><input type="radio" name="theme" value="wonders" aria-describedby="theme-d-wonders">
+    <span class="tile" data-world="wonders"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="22" y2="22" /><line x1="6" x2="6" y1="18" y2="11" /><line x1="10" x2="10" y1="18" y2="11" /><line x1="14" x2="14" y1="18" y2="11" /><line x1="18" x2="18" y1="18" y2="11" /><polygon points="12 2 20 7 4 7" /></svg><b>Architectural Wonders</b></span><span class="sr-only" id="theme-d-wonders">Famous towers, bridges, temples and palaces, and the people who build models of them.</span></label>
+    <label class="choice" title="Sailors, boats and salty adventures on the open sea."><input type="radio" name="theme" value="nautical" aria-describedby="theme-d-nautical">
+    <span class="tile" data-world="nautical"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 18H2a4 4 0 0 0 4 4h12a4 4 0 0 0 4-4Z" /><path d="M21 14 10 2 3 14h18Z" /><path d="M10 2v16" /></svg><b>Nautical</b></span><span class="sr-only" id="theme-d-nautical">Sailors, boats and salty adventures on the open sea.</span></label>
+    <label class="choice" title="Barns, crops and critters, and the farmers who keep it all running."><input type="radio" name="theme" value="farm" aria-describedby="theme-d-farm">
+    <span class="tile" data-world="farm"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l9-6 9 6v11" /><path d="M3 21h18" /><path d="M8 21v-8h8v8" /><path d="m8 13 8 8" /><path d="m16 13-8 8" /></svg><b>Farm Life</b></span><span class="sr-only" id="theme-d-farm">Barns, crops and critters, and the farmers who keep it all running.</span></label>
+    <label class="choice" title="Pets, owners, keepers and animals of every kind, from the show ring to the zoo."><input type="radio" name="theme" value="pets" aria-describedby="theme-d-pets">
+    <span class="tile" data-world="pets"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2" /><circle cx="18" cy="8" r="2" /><circle cx="20" cy="16" r="2" /><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z" /></svg><b>Pets &amp; Animals</b></span><span class="sr-only" id="theme-d-pets">Pets, owners, keepers and animals of every kind, from the show ring to the zoo.</span></label>
+    <label class="choice" title="Chefs, recipes and a kitchen contest with a tasty prize."><input type="radio" name="theme" value="cooking" aria-describedby="theme-d-cooking">
+    <span class="tile" data-world="cooking"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z" /><path d="M6 17h12" /></svg><b>Cooking</b></span><span class="sr-only" id="theme-d-cooking">Chefs, recipes and a kitchen contest with a tasty prize.</span></label>
+    <label class="choice" title="Falling leaves, deep snow, spring gardens and long summer days."><input type="radio" name="theme" value="seasons" aria-describedby="theme-d-seasons">
+    <span class="tile" data-world="seasons"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20" /><path d="M12 7a5 5 0 0 0 0 10" /><path d="M2 12h2" /><path d="m4.9 4.9 1.4 1.4" /><path d="m4.9 19.1 1.4-1.4" /><path d="M12 12h9" /><path d="m12 12 6.4-6.4" /><path d="m12 12 6.4 6.4" /><path d="M17.5 10v4" /><path d="m14 7.6 2.4 2.4" /><path d="m14 16.4 2.4-2.4" /></svg><b>Seasons</b></span><span class="sr-only" id="theme-d-seasons">Falling leaves, deep snow, spring gardens and long summer days.</span></label></div></div>
+    <div class="theme-group" role="group" aria-labelledby="tg-stories"><p class="theme-group-name" id="tg-stories">Written by Players</p>
+    <div class="choices chips theme-row">
+    <label class="choice" title="Puzzles written by players, with their own scene, cast and lists."><input type="radio" name="theme" value="stories" aria-describedby="theme-d-stories">
+    <span class="tile" data-world="stories"><svg class="glyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg><b>Player Stories</b></span><span class="sr-only" id="theme-d-stories">Puzzles written by players, with their own scene, cast and lists.</span></label></div></div></div>
+          <p class="extras-note" id="extras-note" hidden>Themes marked <b>Supporter extra</b> open for premium supporters. Everything else stays free. <a class="btn small" id="extras-link" href="fantastical/#" target="_blank" rel="noopener" hidden>Get the extras</a></p>
+        </fieldset>
+        <fieldset id="topic-field" hidden>
+          <legend id="topic-legend">Topic</legend>
+          <div class="choices tiers topics" id="topic-choices"></div>
+        </fieldset>
+        <fieldset id="mode-field">
+          <legend>Puzzle style</legend>
+          <div class="choices chips" id="mode-choices">
+            <label class="choice"><input type="radio" name="puzzle-mode" value="classic" checked><span><b>Classic</b><small>The usual story puzzle</small></span></label>
+            <label class="choice"><input type="radio" name="puzzle-mode" value="timeline"><span><b>Timeline Case</b><small>A whodunit told by the clock</small></span></label>
+            <label class="choice"><input type="radio" name="puzzle-mode" value="seating"><span><b>Seating Plan</b><small>Guests around one table</small></span></label>
+          </div>
+          <p class="help" id="mode-help" hidden>Set in the theme you pick ("Surprise me" picks one). The style sets the grid size and the kinds of clues for each difficulty, so Size and Topic are hidden.</p>
+        </fieldset>
+        <fieldset>
+          <legend>Size</legend>
+          <div class="choices chips" id="size-choices"><label class="choice"><input type="radio" name="size" value="3x4" checked><span><b>3 × 4</b><small>3 categories, 4 items</small></span></label><label class="choice"><input type="radio" name="size" value="3x5"><span><b>3 × 5</b><small>3 categories, 5 items</small></span></label><label class="choice"><input type="radio" name="size" value="4x4"><span><b>4 × 4</b><small>4 categories, 4 items</small></span></label><label class="choice"><input type="radio" name="size" value="4x5"><span><b>4 × 5</b><small>4 categories, 5 items</small></span></label><label class="choice"><input type="radio" name="size" value="custom"><span><b>Custom</b><small>Any size</small></span></label></div>
+          <div class="custom-size" id="custom-size" hidden>
+            <div class="field"><label for="cats">Categories (3 to 6)</label><input id="cats" type="number" min="3" max="6" inputmode="numeric"></div>
+            <div class="field"><label for="items">Items in each (3 to 8)</label><input id="items" type="number" min="3" max="8" inputmode="numeric"></div>
+          </div>
+        </fieldset>
+        <details class="more" id="more-options">
+          <summary>More options</summary>
+          <p class="help">Optional. Every choice here has a sensible default.</p>
+          <div class="more-body">
+            <fieldset id="style-field">
+              <legend>Play style</legend>
+              <div class="choices chips" id="style-choices">
+                <label class="choice"><input type="radio" name="playstyle" value="full"><span><b>Full experience</b><small>Scenes, characters, sound</small></span></label>
+                <label class="choice"><input type="radio" name="playstyle" value="silent"><span><b>Silent mode</b><small>Story, grid and answer key only</small></span></label>
+              </div>
+            </fieldset>
+            <div class="field"><label for="clue-count">Number of clues</label><input id="clue-count" type="number" min="1" max="80" inputmode="numeric" placeholder="Fewest that work" aria-describedby="clue-help"><p class="help" id="clue-help">More clues make a puzzle easier, fewer make it harder.</p></div>
+            <div class="field"><label for="questions">Story questions</label><input id="questions" type="number" min="1" max="6" inputmode="numeric" value="3"></div>
+            <div class="field"><label for="cast">Cast names (optional, separated by commas)</label><input id="cast" type="text" autocomplete="off" placeholder="For example: Mia, Leo, Grandpa Joe"></div>
+            <div class="field"><label for="custom-title">Puzzle title (optional)</label><input id="custom-title" type="text" autocomplete="off" placeholder="Taken from the story"></div>
+            <fieldset class="clue-types">
+              <legend>Clue types</legend>
+              <div id="clue-type-choices" class="checks">
+    <label class="check"><input type="checkbox" value="is" checked> Direct match</label>
+    <label class="check"><input type="checkbox" value="not" checked> Not a match</label>
+    <label class="check"><input type="checkbox" value="neither" checked> Neither / nor</label>
+    <label class="check"><input type="checkbox" value="either" checked> Either / or</label>
+    <label class="check"><input type="checkbox" value="pairs"> One of each</label>
+    <label class="check"><input type="checkbox" value="allDiff"> All different</label>
+    <label class="check"><input type="checkbox" value="less"> More / less</label>
+    <label class="check"><input type="checkbox" value="diff"> Exact gap</label>
+    <label class="check"><input type="checkbox" value="ifthen"> If / then</label></div>
+            </fieldset>
+          </div>
+        </details>
+        <p class="preview" id="preview" aria-live="polite"></p>
+        <p class="warn" id="size-warning" hidden></p>
+        <p class="calm-pick" id="calm-pick-row"><label class="check"><input type="checkbox" id="calm-pick"> <span><b>Calm mode</b> <small class="help">No clock, no races, softer sound and gentle hints. Streaks and badges still count.</small></span></label></p>
+        <div class="gen-row">
+          <button class="btn primary big" type="submit" id="gen-btn">Generate puzzle</button>
+          <p class="gen-status" id="gen-status" role="status" aria-live="polite"></p>
+        </div>
+        <div class="error-box" id="gen-error" role="alert" hidden></div>
+      </form>
+    </section>
+
+    <div class="home-side">
+    <section class="card daily-card" id="daily-section" aria-labelledby="daily-h">
+      <div class="daily-head">
+        <h2 id="daily-h">Daily puzzle</h2>
+        <p class="streak" id="daily-streak" hidden></p>
+      </div>
+      <p class="lede" id="daily-intro">A new puzzle every day, the same for everyone. Solve it each day to build a streak.</p>
+      <div class="daily-today" id="daily-today" aria-live="polite"><p class="muted">Looking for today's puzzle…</p></div>
+      <div class="weekly-box special-new" id="special-new" hidden></div>
+      <div class="weekly-box" id="weekly-box" hidden></div>
+      <details class="daily-earlier" id="specials-box" hidden>
+        <summary>Special editions</summary>
+        <p class="help">One-off puzzles from the team, each with a story nobody has played before.</p>
+        <ul class="daily-list" id="specials-list"></ul>
+      </details>
+      <p class="mail-invite" id="mail-invite" hidden><button class="btn quiet small" type="button" id="mail-invite-btn">Get the weekly puzzle by email</button> <span class="help">Free, no account needed.</span></p>
+      <details class="daily-earlier" id="daily-earlier" hidden>
+        <summary>Earlier days</summary>
+        <p class="help">Earlier puzzles are fun to play, but only today's puzzle adds to your streak.</p>
+        <ul class="daily-list" id="daily-list"></ul>
+      </details>
+      <details class="daily-earlier" id="daily-picks" hidden>
+        <summary>Hand-picked puzzles</summary>
+        <p class="help">The daily puzzles players rated best, ones the team picked, and puzzles the team fixed after players had trouble with them. Every puzzle has exactly one answer, checked by our solver.</p>
+        <ul class="daily-list" id="daily-picks-list"></ul>
+      </details>
+    </section>
+
+    <section class="card compete-card" id="compete-section" aria-labelledby="compete-h" hidden>
+      <h2 id="compete-h">Play against others</h2>
+      <p class="lede" id="compete-intro">Race other detectives on the very same puzzle and climb the scoreboard. Guests can play one new puzzle a day without an account.</p>
+      <p class="compete-me" id="compete-me" hidden></p>
+      <div class="compete-actions" id="compete-actions"></div>
+      <div class="invites" id="compete-invites" hidden></div>
+      <p class="gen-status" id="compete-status" role="status" aria-live="polite"></p>
+      <div class="error-box" id="compete-error" role="alert" hidden></div>
+    </section>
+
+    <section class="card saved-card" id="saved-section" aria-labelledby="saved-h">
+      <div class="saved-head">
+        <h2 id="saved-h">Saved Puzzles <span class="new-count" id="saved-new" hidden></span></h2>
+        <button class="btn small" type="button" id="saved-toggle" aria-expanded="false" aria-controls="saved-body" data-disclosure>Open</button>
+      </div>
+      <p class="saved-summary muted" id="saved-summary"></p>
+      <div id="saved-body" hidden>
+        <div class="saved-tools">
+          <button class="btn quiet small" type="button" id="import-btn">Open a puzzle file</button>
+          <input type="file" id="import-file" accept=".json,.flg.json,application/json" hidden>
+        </div>
+        <div class="sync-line" id="sync-line" hidden>
+          <p id="sync-text" role="status"></p>
+          <button class="btn small" type="button" id="sync-btn">Sign in to sync</button>
+        </div>
+        <p class="muted" id="saved-empty">Your puzzles save automatically on this device. Start one and it will appear here.</p>
+        <ul class="saved-list" id="saved-list"></ul>
+        <details class="saved-done" id="saved-done" hidden>
+          <summary><span>Completed puzzles (<span id="saved-done-count">0</span>)</span></summary>
+          <ul class="saved-list" id="saved-done-list"></ul>
+        </details>
+      </div>
+    </section>
+
+    </div>
+  </div>
+  <footer class="home-foot" id="home-social" hidden></footer>
+<nav class="site-links" aria-label="More about the game"><ul><li><a href="how-to-play/">Rules and how to play</a></li><li><a href="daily/">Daily puzzle</a></li><li><a href="printables/">Printables</a></li><li><a href="themes/">Themes</a></li><li><a href="difficulty-levels/">Difficulty levels</a></li><li><a href="educators/">For educators</a></li></ul></nav>
+</main>
+
+<!-- ============ Play ============ -->
+<main id="screen-play" class="screen" tabindex="-1" hidden>
+  <div class="play-head">
+    <div class="title-row">
+      <h1 id="p-title"></h1>
+      <div class="meta" id="p-meta"></div>
+    </div>
+    <div class="toolbar" role="toolbar" aria-label="Play actions" id="toolbar">
+      <button class="btn" type="button" data-act="undo" aria-keyshortcuts="Control+Z Meta+Z"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/></svg> Undo</button>
+      <button class="btn" type="button" data-act="redo" aria-keyshortcuts="Control+Shift+Z Meta+Shift+Z"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13"/></svg> Redo</button>
+      <button class="btn" type="button" data-act="hint" aria-keyshortcuts="H"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg> Hint <span class="count" id="hint-count"></span></button>
+      <button class="btn" type="button" data-act="check" aria-keyshortcuts="C"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 7 17l-5-5"/><path d="m22 10-7.5 7.5L13 16"/></svg> Check</button>
+      <button class="btn" type="button" data-act="clear"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 21H8a2 2 0 0 1-1.42-.587l-3.994-3.999a2 2 0 0 1 0-2.828l10-10a2 2 0 0 1 2.829 0l5.999 6a2 2 0 0 1 0 2.828L12.834 21"/><path d="m5.082 11.09 8.828 8.828"/></svg> Clear grid</button>
+      <button class="btn" type="button" data-act="restart"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg> Start over</button>
+      <button class="btn" type="button" data-act="reveal"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg> Reveal solution</button>
+      <button class="btn" type="button" data-act="notes" id="notes-btn" aria-keyshortcuts="N"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></svg> My notes<span class="notes-dot" id="notes-dot" hidden aria-hidden="true"></span><span class="sr-only" id="notes-has"></span></button>
+      <button class="btn" type="button" data-act="save" aria-keyshortcuts="Control+S Meta+S"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"/><path d="M7 3v4a1 1 0 0 0 1 1h7"/></svg> Save</button>
+      <button class="btn" type="button" data-act="print" aria-keyshortcuts="Control+P Meta+P"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg> Print</button>
+    </div>
+    <div class="statusline">
+      <span id="status" role="status" aria-live="polite" translate="no"></span>
+      <span class="progress" id="progress"></span>
+      <span class="timer" id="timer" aria-hidden="true"></span>
+      <span class="saveind" id="saveind"></span>
+      <span class="hud-bar" aria-hidden="true"><i id="progress-fill"></i></span>
+      <button class="btn quiet small media" type="button" id="sound-btn" aria-pressed="false">Sound off</button>
+    </div>
+  </div>
+
+  <div class="race-bar" id="race-bar" hidden>
+    <p id="race-bar-text"></p>
+    <div class="cpu-meter" id="race-cpu" hidden><span class="cpu-label" id="race-cpu-label">Computer</span><progress id="race-cpu-bar" max="100" value="0" aria-labelledby="race-cpu-label"></progress><span id="race-cpu-pct" aria-hidden="true">0%</span></div>
+    <button class="btn small" type="button" id="race-share">Share the race</button>
+    <button class="btn small" type="button" id="race-standings">Standings</button>
+  </div>
+
+  <div class="scene media" id="scene" aria-hidden="true"></div>
+  <details class="card story" id="story" open>
+    <summary><h2>The story</h2></summary>
+    <div class="story-body" id="p-story"></div>
+    <p class="told-by media" id="told-by" hidden></p>
+    <button class="btn small media" type="button" id="read-story">Read the story aloud</button>
+    <section class="cast media" id="cast" aria-labelledby="cast-h">
+      <h3 id="cast-h">Talk to the cast</h3>
+      <p class="help">Each character remembers one or more clues. Select a portrait to hear what they saw.</p>
+      <div class="cast-row" id="cast-row"></div>
+      <div class="bubble" id="bubble" aria-live="polite" hidden></div>
+    </section>
+  </details>
+
+  <div class="notes" id="p-notes" hidden></div>
+
+  <div class="play">
+    <section class="card grid-card" id="grid-region" tabindex="-1" aria-labelledby="grid-h">
+      <div class="grid-head">
+        <h2 id="grid-h">The grid</h2>
+      </div>
+      <div class="coach" id="coach" hidden>
+        <p id="coach-text"></p>
+        <button class="btn quiet small" type="button" id="coach-skip">Skip tips</button>
+      </div>
+      <div class="hintbox" id="hintbox" hidden></div>
+      <div class="gridframe" id="gridframe"></div>
+      <p class="help grid-tip" id="grid-tip">The squares are small on this screen. For bigger squares, turn your device sideways, pinch to zoom, or switch to List at the top.</p>
+      <div class="listview" id="listview" hidden></div>
+      <p class="help legend"><span class="sym-x" aria-hidden="true"></span> ruled out &nbsp; <span class="sym-o" aria-hidden="true"></span> confirmed &nbsp;·&nbsp; Click or tap a cell to cycle X, O, <span class="sym-q">?</span> (a reminder to come back to it) and blank. Right-click or long-press to choose. Press ? for keys.</p>
+    </section>
+
+    <aside class="side">
+      <section class="card clues" aria-labelledby="clues-h">
+        <h2 id="clues-h">Clues</h2>
+        <p class="clue-rules" id="clue-rules" hidden></p>
+        <div id="line-board" hidden></div>
+        <button class="btn small media" type="button" id="read-clues" aria-pressed="false">Read the clues aloud</button>
+        <ol class="clue-list" id="clue-list"></ol>
+      </section>
+      <section class="card questions" aria-labelledby="q-h">
+        <h2 id="q-h">Questions</h2>
+        <ol class="q-list" id="q-list"></ol>
+        <button class="btn" type="button" id="check-answers">Check answers</button>
+        <p id="answer-result" role="status" aria-live="polite"></p>
+      </section>
+    </aside>
+  </div>
+
+  <section class="card solved" id="solved" hidden tabindex="-1" aria-labelledby="solved-h">
+    <div class="resolution media" id="resolution" aria-hidden="true"></div>
+    <h2 id="solved-h">Case closed!</h2>
+    <p class="char-line cheer media" id="solved-cheer" hidden></p>
+    <p class="ending" id="ending"></p>
+    <dl class="solved-stats" id="solved-stats"></dl>
+    <div class="row-inline share-row"><button class="btn primary" type="button" id="share-result"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98"/><path d="m15.41 6.51-6.82 3.98"/></svg> Share my result</button><button class="btn" type="button" id="challenge-btn" hidden>Challenge a friend</button><span class="help" id="share-note" role="status"></span></div>
+    <p class="streak-line" id="solved-streak" hidden></p>
+    <p class="streak-line" id="solved-daily-numbers" hidden></p>
+    <div class="new-badges" id="solved-badges" hidden></div>
+    <div class="reminder-ask" id="reminder-ask" role="region" aria-labelledby="reminder-ask-h" hidden>
+      <h3 id="reminder-ask-h">Want a daily reminder?</h3>
+      <p id="reminder-ask-text">We'll let you know when each new case is ready, once a day at the time you pick. Free, and off again in one tap.</p>
+      <div class="row-inline" id="reminder-ask-controls"><label for="reminder-ask-hour" class="sr-only">Time</label><select id="reminder-ask-hour"></select><button class="btn primary" type="button" id="reminder-ask-go">Remind me</button><button class="btn quiet" type="button" id="reminder-ask-no">No thanks</button></div>
+      <p class="help" id="reminder-ask-note" role="status"></p>
+    </div>
+    <div class="quick-next" id="quick-next" role="region" aria-labelledby="quick-next-h" hidden>
+      <h3 id="quick-next-h">One more quick puzzle?</h3>
+      <p><b id="quick-next-name"></b> <span id="quick-next-blurb"></span></p>
+      <button class="btn" type="button" id="quick-next-go">Play it</button>
+    </div>
+    <div class="support-ask" id="support-ask" role="region" aria-label="Support the game" hidden>
+      <p id="support-ask-text"></p>
+      <div class="row-inline"><a class="btn primary" id="support-ask-go" href="fantastical/#" target="_blank" rel="noopener">Support the game</a><button class="btn primary" type="button" id="support-ask-how" hidden>See how</button><button class="btn" type="button" id="support-ask-later">Maybe later</button><button class="btn quiet" type="button" id="support-ask-never">Don't ask again</button></div>
+    </div>
+    <div class="compete-result" id="challenge-result" hidden></div>
+    <div class="compete-result" id="compete-result" hidden></div>
+    <div class="feedback" id="feedback">
+      <fieldset class="stars" aria-describedby="rate-help"><legend>Rate this puzzle <span class="optional">(optional)</span></legend>
+        <label><input type="radio" name="rating" value="1"><span aria-hidden="true">★</span><span class="sr-only">1 star, poor</span></label>
+        <label><input type="radio" name="rating" value="2"><span aria-hidden="true">★</span><span class="sr-only">2 stars, fair</span></label>
+        <label><input type="radio" name="rating" value="3"><span aria-hidden="true">★</span><span class="sr-only">3 stars, good</span></label>
+        <label><input type="radio" name="rating" value="4"><span aria-hidden="true">★</span><span class="sr-only">4 stars, very good</span></label>
+        <label><input type="radio" name="rating" value="5"><span aria-hidden="true">★</span><span class="sr-only">5 stars, excellent</span></label>
+      </fieldset>
+      <p class="help rate-help" id="rate-help">1 star is poor, 5 stars is excellent. Skip it if you like. Your first answer is the one that counts.</p>
+      <fieldset class="feel"><legend>How did the difficulty feel?</legend>
+        <label class="chip"><input type="radio" name="feel" value="easy"> Too easy</label>
+        <label class="chip"><input type="radio" name="feel" value="right"> Just right</label>
+        <label class="chip"><input type="radio" name="feel" value="hard"> Too hard</label>
+      </fieldset>
+      <p class="help"><span id="feedback-thanks" role="status"></span> <button class="btn quiet small" type="button" id="feedback-idea">Submit Puzzle Ideas</button></p>
+    </div>
+    <p id="next-tip"></p>
+    <div class="solved-actions">
+      <button class="btn primary" type="button" id="next-btn">New puzzle</button>
+      <button class="btn" type="button" data-act="print"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg> Print</button>
+      <button class="btn" type="button" id="back-saved">Saved Puzzles</button>
+    </div>
+  </section>
+</main>
+
+<p class="speech-caption" id="speech-caption" aria-hidden="true" hidden></p>
+
+<!-- ============ NINETIMESNINE: the numbers game (modules/number-place) ============ -->
+<main id="screen-np" class="screen" tabindex="-1" hidden>
+  <p class="np-back"><button class="btn quiet small" type="button" id="np-back">All games</button></p>
+  <div id="np-root"><p class="muted" id="np-loading">Loading NINETIMESNINE…</p></div>
+</main>
+
+<!-- ============ The grid-kit games: Cage Math, Sum Cross, Picture Grid, More or Less, Skyline, Star Field, Loop Line, Island Bridges (modules/grid-kit and each game's folder) ============ -->
+<main id="screen-cm" class="screen" tabindex="-1" hidden>
+  <p class="np-back"><button class="btn quiet small" type="button" id="cm-back">All games</button></p>
+  <div id="cm-root"><p class="muted">Loading Cage Math…</p></div>
+</main>
+<main id="screen-sc" class="screen" tabindex="-1" hidden>
+  <p class="np-back"><button class="btn quiet small" type="button" id="sc-back">All games</button></p>
+  <div id="sc-root"><p class="muted">Loading Sum Cross…</p></div>
+</main>
+<main id="screen-pg" class="screen" tabindex="-1" hidden>
+  <p class="np-back"><button class="btn quiet small" type="button" id="pg-back">All games</button></p>
+  <div id="pg-root"><p class="muted">Loading Picture Grid…</p></div>
+</main>
+<main id="screen-ml" class="screen" tabindex="-1" hidden>
+  <p class="np-back"><button class="btn quiet small" type="button" id="ml-back">All games</button></p>
+  <div id="ml-root"><p class="muted">Loading More or Less…</p></div>
+</main>
+<main id="screen-sk" class="screen" tabindex="-1" hidden>
+  <p class="np-back"><button class="btn quiet small" type="button" id="sk-back">All games</button></p>
+  <div id="sk-root"><p class="muted">Loading Skyline…</p></div>
+</main>
+<main id="screen-sf" class="screen" tabindex="-1" hidden>
+  <p class="np-back"><button class="btn quiet small" type="button" id="sf-back">All games</button></p>
+  <div id="sf-root"><p class="muted">Loading Star Field…</p></div>
+</main>
+<main id="screen-ll" class="screen" tabindex="-1" hidden>
+  <p class="np-back"><button class="btn quiet small" type="button" id="ll-back">All games</button></p>
+  <div id="ll-root"><p class="muted">Loading Loop Line…</p></div>
+</main>
+<main id="screen-ib" class="screen" tabindex="-1" hidden>
+  <p class="np-back"><button class="btn quiet small" type="button" id="ib-back">All games</button></p>
+  <div id="ib-root"><p class="muted">Loading Island Bridges…</p></div>
+</main>
+<main id="screen-cw" class="screen" tabindex="-1" hidden>
+  <p class="np-back"><button class="btn quiet small" type="button" id="cw-back">All games</button></p>
+  <div id="cw-root"><p class="muted">Loading Crossword…</p></div>
+</main>
+
+<!-- ============ How to play: the tutorial and tips ============ -->
+<main id="screen-learn" class="screen learn" tabindex="-1" hidden>
+  <section id="learn-overview" aria-labelledby="learn-h">
+    <div class="learn-top">
+      <div>
+        <p class="eyebrow">How to play</p>
+        <h1 id="learn-h">Learn to solve logic puzzles</h1>
+        <p class="lede">Never solved a logic grid puzzle before? These lessons teach you step by step, on real grids, from your very first mark to solving a whole puzzle on your own. Nothing here is saved or scored, so take your time.</p>
+        <p class="muted" id="learn-summary"></p>
+      </div>
+      <div class="row-inline"><button class="btn" type="button" id="learn-intro">Watch the introduction</button><button class="btn" type="button" id="learn-exit">Back to the game</button></div>
+    </div>
+    <ol class="lesson-list" id="lesson-list"></ol>
+    <div class="card tips-card">
+      <h2>Tips and tricks</h2>
+      <p>A one-page guide to the moves that solve most puzzles, how to read every kind of clue, and what to do when you are stuck.</p>
+      <button class="btn" type="button" id="learn-tips-btn">Read the tips and tricks</button>
+    </div>
+  </section>
+
+  <section id="learn-lesson" aria-labelledby="lesson-h" hidden>
+    <div class="learn-top">
+      <div>
+        <p class="eyebrow" id="step-count"></p>
+        <h1 id="lesson-h"></h1>
+        <progress id="step-progress" max="1" value="0" aria-label="Lesson progress"></progress>
+      </div>
+      <button class="btn" type="button" id="learn-back">All lessons</button>
+    </div>
+    <div class="play learn-play">
+      <div class="learn-main">
+        <section class="card step-card" aria-labelledby="step-h">
+          <h2 id="step-h"></h2>
+          <div class="step-text" id="step-text"></div>
+          <p class="step-task" id="step-task" hidden></p>
+          <p class="step-feedback" id="step-feedback" role="status" aria-live="polite"></p>
+          <div class="step-actions">
+            <button class="btn" type="button" id="step-prev">Back</button>
+            <button class="btn" type="button" id="step-show">Show me</button>
+            <button class="btn primary" type="button" id="step-next">Next</button>
+          </div>
+        </section>
+        <section class="card grid-card" aria-labelledby="learn-grid-h">
+          <div class="grid-head">
+            <h2 id="learn-grid-h">The grid</h2>
+            <div class="learn-tools" role="toolbar" aria-label="Grid tools">
+              <button class="btn small" type="button" id="learn-hint-btn" hidden>Hint</button>
+              <button class="btn small" type="button" id="learn-check" hidden>Check</button>
+              <button class="btn small" type="button" id="learn-undo" aria-keyshortcuts="Control+Z">Undo</button>
+              <button class="btn small" type="button" id="learn-redo" aria-keyshortcuts="Control+Shift+Z">Redo</button>
+              <button class="btn small quiet" type="button" id="learn-restart">Start this step again</button>
+            </div>
+          </div>
+          <div class="hintbox" id="learn-hint" hidden></div>
+          <div class="gridframe" id="learn-grid"></div>
+          <p class="help legend"><span class="sym-x" aria-hidden="true"></span> X: no, ruled out &nbsp; <span class="sym-o" aria-hidden="true"></span> O: yes, a match &nbsp;·&nbsp; Tap a square to cycle blank, X, O. Right-click or long-press to choose. Keys: arrows move, X or Space rules out, O or Enter confirms.</p>
+        </section>
+      </div>
+      <aside class="side">
+        <section class="card clues" aria-labelledby="learn-clues-h">
+          <h2 id="learn-clues-h">Clues</h2>
+          <ol class="clue-list learn-clues" id="learn-clues"></ol>
+        </section>
+      </aside>
+    </div>
+  </section>
+
+  <section id="learn-tips" aria-labelledby="tips-h" hidden>
+    <div class="learn-top">
+      <div>
+        <p class="eyebrow">How to play</p>
+        <h1 id="tips-h">Tips and tricks</h1>
+      </div>
+      <button class="btn" type="button" id="tips-back">All lessons</button>
+    </div>
+    <div class="card tips-body" id="tips-body"></div>
+    <p><button class="btn primary" type="button" id="tips-start">Try a lesson</button></p>
+  </section>
+</main>
+
+<!-- The page footer under every screen: Report a Problem (puzzle-report.js) opens the report page (report/). -->
+<footer class="app-foot needs-cloud" data-feature="feedback" id="app-foot" hidden>
+  <button class="btn quiet small" type="button" id="report-problem">Report a Problem</button>
+</footer>
+
+<!-- ============ Dialogs ============ -->
+<dialog id="dlg-confirm" aria-labelledby="confirm-h">
+  <h2 id="confirm-h"></h2>
+  <p id="confirm-text"></p>
+  <label class="check" id="confirm-check-row" hidden><input type="checkbox" id="confirm-check"> <span id="confirm-check-label"></span></label>
+  <div class="dlg-actions"><button class="btn" type="button" id="confirm-no"></button><button class="btn primary" type="button" id="confirm-yes"></button></div>
+</dialog>
+
+<dialog id="dlg-supporters" aria-labelledby="supporters-h">
+  <h2 id="supporters-h">Supporters</h2>
+  <p id="supporters-text"></p>
+  <p class="muted small" id="supporters-terms">Tips are a voluntary gift, and nothing in the game is locked. Changed your mind? Email us within 30 days for a full refund. <a href="https://thelogicgrid.com/terms/#tips" target="_blank" rel="noopener">Tips and refunds</a></p>
+  <div class="dlg-actions"><button class="btn" type="button" id="supporters-close">Close</button><a class="btn primary" id="supporters-go" href="fantastical/#" target="_blank" rel="noopener">Support the game</a></div>
+</dialog>
+
+<dialog id="dlg-stats" class="wide" aria-labelledby="stats-h">
+  <h2 id="stats-h">My stats and badges</h2>
+  <div id="stats-body"><p class="muted">Loading…</p></div>
+  <div class="dlg-actions"><button class="btn" type="button" id="stats-close">Close</button></div>
+</dialog>
+
+<dialog id="dlg-share" aria-labelledby="share-h">
+  <h2 id="share-h">Share my result</h2>
+  <p class="help">No answers are included, so it's safe to share.</p>
+  <img id="share-img" class="share-img" alt="A card showing the puzzle's title, level, theme, your time and hints" hidden>
+  <div class="field"><label for="share-text">Message</label><textarea id="share-text" rows="4" readonly></textarea></div>
+  <p class="help" id="share-status" role="status"></p>
+  <div class="dlg-actions">
+    <button class="btn" type="button" id="share-close">Close</button>
+    <a class="btn" id="share-download" download="my-logic-grid-result.png" hidden>Save the picture</a>
+    <button class="btn primary" type="button" id="share-copy">Copy the message</button>
+  </div>
+</dialog>
+
+<dialog id="dlg-notes" class="mynotes" aria-labelledby="mynotes-h">
+  <h2 id="mynotes-h">My notes</h2>
+  <label class="sr-only" for="my-notes">My notes for this puzzle</label>
+  <textarea id="my-notes" rows="10" maxlength="5000" spellcheck="true" aria-describedby="my-notes-help" placeholder="Type your own notes here"></textarea>
+  <p class="help" id="my-notes-help">Your notes save with this puzzle as you type. Only you can see them, even in a race.</p>
+  <p class="help" id="my-notes-count" role="status"></p>
+  <div class="dlg-actions">
+    <button class="btn" type="button" id="notes-close">Close</button>
+    <button class="btn primary" type="button" id="notes-save">Save</button>
+  </div>
+</dialog>
+
+<dialog id="dlg-pack" aria-labelledby="pack-h">
+  <h2 id="pack-h">Printable puzzle pack</h2>
+  <p>Print a few brand-new puzzles at once, each with a story you have never had, and answer keys for checking.</p>
+  <div id="pack-out" hidden>
+    <p>Packs are free with a game account. Sign in or make one to print them.</p>
+    <div class="dlg-actions"><button class="btn primary" type="button" id="pack-signin">Sign in</button></div>
+  </div>
+  <form method="dialog" id="pack-form">
+    <p class="help" id="pack-intro" aria-live="polite"></p>
+    <p><label for="pack-count">How many puzzles</label> <select id="pack-count"></select></p>
+    <p><label for="pack-tier">Difficulty</label> <select id="pack-tier"></select></p>
+    <p><label for="pack-theme">Theme</label> <select id="pack-theme"></select></p>
+    <fieldset><legend>Answer keys</legend>
+      <label class="radio"><input type="radio" name="pkkeys" value="end" checked> All together at the back</label>
+      <label class="radio"><input type="radio" name="pkkeys" value="each"> Right after each puzzle</label>
+      <label class="radio"><input type="radio" name="pkkeys" value="none"> No answer keys</label>
+    </fieldset>
+    <fieldset><legend>Paper size</legend>
+      <label class="radio"><input type="radio" name="pkpaper" value="letter"> Letter</label>
+      <label class="radio"><input type="radio" name="pkpaper" value="A4"> A4</label>
+    </fieldset>
+    <label class="check"><input type="checkbox" id="pack-save" checked> Also add them to Saved puzzles, to play or check in the game</label>
+    <p class="help" id="pack-status" role="status"></p>
+    <div class="dlg-actions">
+      <button class="btn" type="button" id="pack-cancel">Close</button>
+      <button class="btn" type="button" id="pack-pdf" hidden>Save as PDF</button>
+      <button class="btn primary" type="button" id="pack-go">Make and print</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-print" aria-labelledby="print-h">
+  <form method="dialog" id="print-form">
+    <h2 id="print-h">Print</h2>
+    <fieldset><legend>What to print</legend>
+      <label class="radio"><input type="radio" name="pwhat" value="blank" checked> A blank puzzle</label>
+      <label class="radio"><input type="radio" name="pwhat" value="progress"> The puzzle with my marks</label>
+    </fieldset>
+    <label class="check" id="p-notes-row"><input type="checkbox" id="p-mynotes"> Include my notes</label>
+    <label class="check"><input type="checkbox" id="p-key"> Include the answer key (on its own page)</label>
+    <label class="check" id="p-steps-row"><input type="checkbox" id="p-steps"> Add the step-by-step solution to the answer key</label>
+    <fieldset><legend>Paper size</legend>
+      <label class="radio"><input type="radio" name="ppaper" value="letter"> Letter</label>
+      <label class="radio"><input type="radio" name="ppaper" value="A4"> A4</label>
+    </fieldset>
+    <div class="dlg-actions">
+      <button class="btn" type="button" id="print-cancel">Close</button>
+      <button class="btn" type="button" id="print-pdf" hidden>Save as PDF</button>
+      <button class="btn primary" type="button" id="print-go">Print</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-settings" aria-labelledby="settings-h">
+  <form method="dialog" id="settings-form">
+    <h2 id="settings-h">Settings</h2>
+    <fieldset id="sound-settings"><legend>Sound</legend>
+      <label class="check"><input type="checkbox" name="sound"> All sound</label>
+      <div class="sound-places" id="sound-places">
+        <fieldset class="sub"><legend>Sound effects</legend>
+          <label class="check"><input type="checkbox" name="sfxPlay"> While solving <small class="help">marks, ticks, hints, finished sections</small></label>
+          <label class="check"><input type="checkbox" name="sfxFinish"> At the finish <small class="help">the solve fanfare, answers, badges</small></label>
+        </fieldset>
+        <fieldset class="sub"><legend>Voices</legend>
+          <label class="check"><input type="checkbox" name="speechStory"> The story <small class="help">Read the story aloud</small></label>
+          <label class="check"><input type="checkbox" name="speechPlay"> While solving <small class="help">only when you tap a character or Read the clues aloud</small></label>
+          <label class="check"><input type="checkbox" name="speechFinish"> At the finish <small class="help">the cheer and a "Great job!"</small></label>
+        </fieldset>
+      </div>
+      <div class="field"><label for="volume">Volume</label><input type="range" id="volume" name="volume" min="0" max="100" step="5"></div>
+      <div id="music-settings">
+        <label class="check"><input type="checkbox" name="music"> Theme music</label>
+        <div class="field"><label for="musicVolume">Music volume</label><input type="range" id="musicVolume" name="musicVolume" min="0" max="100" step="5"></div>
+      </div>
+      <p class="help">The Sound button at the top of a puzzle turns all sound off and on in one tap.</p>
+    </fieldset>
+    <fieldset id="reminder-settings" hidden><legend>Daily case reminder</legend>
+      <p class="help" id="reminder-set-text">A free reminder once a day, at the time you pick, when the new case is ready.</p>
+      <div class="row-inline" id="reminder-set-controls"><label for="reminder-set-hour">Time</label><select id="reminder-set-hour"></select><button class="btn" type="button" id="reminder-set-toggle">Turn on</button></div>
+      <p class="help" id="reminder-set-note" role="status"></p>
+    </fieldset>
+    <fieldset id="access-settings"><legend>Accessibility: easier to see and hear</legend>
+      <label class="check"><input type="checkbox" name="showCaptions"> Captions: show the words on screen while voices speak <small class="help">off unless you turn it on</small></label>
+      <label class="check"><input type="checkbox" name="stillMotion"> Reduce motion: no animations or solve effects</label>
+      <p class="help">For the clearest screen, pick High contrast under Colors. Marks are always shapes (X, O and ?), never color alone.</p>
+    </fieldset>
+    <fieldset><legend>Colors</legend>
+      <label class="radio"><input type="radio" name="colorTheme" value="system"> Match my device</label>
+      <label class="radio"><input type="radio" name="colorTheme" value="light"> Light</label>
+      <label class="radio"><input type="radio" name="colorTheme" value="dark"> Dark</label>
+      <label class="radio"><input type="radio" name="colorTheme" value="contrast"> High contrast</label>
+    </fieldset>
+    <fieldset><legend>Mode</legend>
+      <label class="check"><input type="checkbox" name="silent"> Silent mode: only the story, grid, clues and answer key. No pictures, sound, music or animation.</label>
+      <label class="check" id="calm-setting"><input type="checkbox" name="calm"> Calm mode: no clock, no races or scoreboard, softer sound and gentle hints. Streaks and badges still count.</label>
+    </fieldset>
+    <fieldset id="language-settings"><legend>Language</legend>
+      <div class="field"><label for="language">Game language</label><select id="language" name="language" translate="no" aria-describedby="language-help"></select></div>
+      <p class="help" id="language-help">US English is the game's own language. In any other language the game translates itself automatically as you play, so a few words may read oddly: the English button at the top shows the original at any time. Names and your own notes are never translated. In Español, Português, Français, Deutsch, हिन्दी, العربية, 简体中文, 日本語, Bahasa Indonesia, Türkçe and Русский each clue is rebuilt and checked so its meaning stays exact; a clue that can't be checked yet shows in English, marked EN.</p>
+      <p class="help" id="language-note" role="status"></p>
+    </fieldset>
+    <fieldset id="story-settings"><legend>Stories</legend>
+      <label class="check"><input type="checkbox" name="neutralStories"> Keep stories neutral: no alcohol, gambling or pork in new puzzles. The daily puzzle always keeps to this.</label>
+      <p class="help" id="holiday-help">Holiday bonus puzzles are for every player, whatever they celebrate. Tap "Hide this holiday" on one to stop seeing it, in every game, on this device.</p>
+      <ul class="daily-list" id="hidden-holidays" hidden></ul>
+    </fieldset>
+    <fieldset class="learning"><legend>Learning</legend>
+      <label class="check"><input type="checkbox" name="learn"> Learn from how I play: tune how tough puzzles are within each level, the mix of clues, and which themes and story parts come up.</label>
+      <p class="help needs-cloud" data-feature="learning" hidden>While this is on, the game also shares an anonymous summary of each finished puzzle so it can learn from everyone's games: level, theme, topic, size, clue types, which story and characters it used, time, hints, mistakes, your rating and the app version. A puzzle you gave up on, rated low, or found far too hard or too easy is also sent whole (never a story you wrote yourself), so the team can fix it. Never shared: your name, your saved puzzles list or anything that identifies you.</p>
+      <p class="help">Every puzzle is still checked to have exactly one solution with no guessing, and no story is ever used twice.</p>
+    </fieldset>
+    <details class="more" id="more-settings">
+      <summary>More play settings</summary>
+      <fieldset><legend class="sr-only">Play</legend>
+        <label class="check"><input type="checkbox" name="autoX" aria-describedby="autox-help"> Auto-X: when I place an O, rule out the rest of its row and column</label>
+        <p class="help" id="autox-help">Automatic Xs are drawn smaller. Clearing or changing the O removes them again, Undo takes back the O and its Xs together, and tapping an automatic X clears it. Xs you placed yourself always stay.</p>
+        <label class="check"><input type="checkbox" name="singleKeys"> Single-key shortcuts (X, O, H, C, R)</label>
+        <label class="check"><input type="checkbox" name="showTimer"> Show the timer</label>
+        <label class="check"><input type="checkbox" name="coach"> Coach tips on my next Easy puzzle</label>
+        <label class="check"><input type="checkbox" name="instant"> Show mistakes as I play (a wrong mark gets a warning right away)</label>
+      </fieldset>
+    </details>
+    <div class="dlg-actions"><button class="btn primary" value="close">Done</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-suggest" class="wide" aria-labelledby="suggest-h">
+  <h2 id="suggest-h">Suggest a character</h2>
+  <p class="help">Dream up someone for the game's puzzles. A few questions, then your idea goes to the game's team. They check every suggestion first, so it may change a little, and only some join the game. Please don't use real people or anything personal.</p>
+  <form class="feedback-box" id="suggest-form" novalidate>
+    <div class="field"><label for="suggest-name">1. What is their name? <span class="help">(one or two words, like Zara or Captain Mo)</span></label><input type="text" id="suggest-name" name="name" maxlength="16" autocomplete="off"></div>
+    <fieldset><legend>2. Are they a woman or a man? <span class="help">Their face and voice will match.</span></legend>
+      <label class="radio"><input type="radio" name="gender" value="f"> A woman</label>
+      <label class="radio"><input type="radio" name="gender" value="m"> A man</label>
+    </fieldset>
+    <div class="field"><label for="suggest-look">3. What do they look like?</label><input type="text" id="suggest-look" name="look" maxlength="200" autocomplete="off" placeholder="Curly red hair, round glasses and a green scarf"></div>
+    <div class="field"><label for="suggest-personality">4. What are they like?</label><textarea id="suggest-personality" name="personality" rows="2" maxlength="240" placeholder="Brave, curious and always cracking jokes"></textarea></div>
+    <div class="field"><label for="suggest-voice">5. How should they sound?</label><select id="suggest-voice" name="voiceStyle">
+      <option value="warm">Warm and friendly</option><option value="calm">Calm and gentle</option><option value="lively">Bright and lively</option>
+      <option value="deep">Deep and steady</option><option value="mysterious">Mysterious</option></select></div>
+    <fieldset><legend>6. Which puzzles would they fit? <span class="help">Choose none for any theme.</span></legend><div class="check-grid" id="suggest-themes"></div></fieldset>
+    <div class="error-box" role="alert" hidden></div>
+    <p class="acct-done" role="status"></p>
+    <div class="row-inline"><button class="btn primary" type="submit">Send my character</button></div>
+  </form>
+  <div class="dlg-actions"><button class="btn" type="button" data-close>Close</button></div>
+</dialog>
+
+<dialog id="dlg-feedback" class="wide" aria-labelledby="feedback-h">
+  <h2 id="feedback-h">Share an idea</h2>
+  <p class="help">Ideas for storylines, themes and features go to the game's team. Something not working? Use <b>Report a Problem</b> at the bottom of the page instead, so it reaches the right place. Don't include your name, email or anything personal: ideas are anonymous. Signed in with a confirmed email? Tick "Email me an update" and we'll email you about your idea. Signed in and want an answer? Tick "Let the team reply to me" and the reply shows in Menu &gt; Messages.</p>
+  <p class="note" id="feedback-game" hidden>This idea is for <b>NINETIMESNINE</b>.</p>
+  <form class="feedback-box" id="idea-form" data-kind="idea" novalidate>
+    <h3>Share an idea</h3>
+    <fieldset><legend>What is it about?</legend>
+      <label class="radio"><input type="radio" name="idea-topic" value="story" checked> A storyline idea</label>
+      <label class="radio"><input type="radio" name="idea-topic" value="theme"> A new theme or topic</label>
+      <label class="radio"><input type="radio" name="idea-topic" value="feature"> A new game feature</label>
+      <label class="radio"><input type="radio" name="idea-topic" value="other"> Something else</label>
+    </fieldset>
+    <div class="field" id="idea-theme-field"><label for="idea-theme">Which theme is it for?</label><select id="idea-theme"></select><p class="help">Have a whole story in mind, with characters and clues? <a href="storyline/">Use the Suggest a storyline form</a>, and an approved storyline comes back to you as a finished puzzle.</p></div>
+    <div class="field"><label for="idea-text">Your idea</label><textarea id="idea-text" rows="4" maxlength="1000" placeholder="A pirate ship lost in the fog, where the crew mixed up the treasure maps…"></textarea></div>
+    <label class="check fb-reply" hidden><input type="checkbox" data-reply checked> <span>Email me an update<span class="fb-reply-to"></span></span></label>
+    <label class="check fb-talk" hidden><input type="checkbox" data-talk> <span>Let the team reply to me in Messages</span></label>
+    <div class="error-box" role="alert" hidden></div>
+    <p class="acct-done" role="status"></p>
+    <div class="row-inline"><button class="btn primary" type="submit">Send idea</button></div>
+  </form>
+  <div class="dlg-actions"><button class="btn" type="button" data-close>Close</button></div>
+</dialog>
+
+
+<dialog id="dlg-mail" aria-labelledby="mail-h">
+  <h2 id="mail-h">Puzzle emails</h2>
+  <p class="help">Free puzzles in your inbox. You don't need an account. Every email has a one-click unsubscribe link, and we never share your address.</p>
+  <form id="mail-form" novalidate>
+    <fieldset><legend>Send me</legend>
+      <label class="check" id="mail-weekly-row"><input type="checkbox" name="weekly" checked> <span>The puzzle of the week, every Monday: a bigger Expert puzzle with a brand-new story</span></label>
+      <label class="check" id="mail-special-row"><input type="checkbox" name="special" checked> <span>Special edition puzzles, a few times a year</span></label>
+    </fieldset>
+    <div class="field" id="mail-email-row"><label for="mail-email">Your email address</label><input id="mail-email" name="email" type="email" autocomplete="email" maxlength="254" spellcheck="false" placeholder="name@example.com"><span class="help">We'll email you a link to confirm. Nothing else comes until you press Confirm in that email.</span></div>
+    <p class="help" id="mail-to" hidden>They go to your account's address, <b id="mail-to-addr"></b>.</p>
+    <div class="error-box" id="mail-error" role="alert" hidden></div>
+    <p class="acct-done" id="mail-done" role="status"></p>
+    <div class="dlg-actions"><button class="btn" type="button" id="mail-close">Close</button><button class="btn primary" type="submit" id="mail-submit">Sign up</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-messages" class="wide" aria-labelledby="messages-h">
+  <h2 id="messages-h">Messages</h2>
+  <section id="msg-news-box" aria-labelledby="msg-news-h" hidden>
+    <h3 id="msg-news-h">News from the team</h3>
+    <ul class="msg-news" id="msg-news"></ul>
+  </section>
+  <section id="msg-puzzles-box" aria-labelledby="msg-puzzles-h" hidden>
+    <h3 id="msg-puzzles-h">Puzzles for you</h3>
+    <p class="help">Made by the team, often from your suggestions. Each is kept here for 30 days; play it to keep it in your saved puzzles, or download the file.</p>
+    <ul class="msg-news" id="msg-puzzles"></ul>
+  </section>
+  <section aria-labelledby="msg-convs-h">
+    <h3 id="msg-convs-h">You and the team</h3>
+    <div id="msg-signed-out" hidden>
+      <p class="help">Sign in to write to the game's team and read their replies here. Guests can play one new puzzle a day without an account.</p>
+      <div class="row-inline"><button class="btn primary" type="button" id="msg-signin">Sign in</button></div>
+    </div>
+    <div id="msg-signed-in" hidden>
+      <p class="help" id="msg-loading" role="status" hidden>Loading your messages…</p>
+      <div class="error-box" id="msg-load-error" role="alert" hidden></div>
+      <p class="help" id="msg-banned" hidden>Your account cannot send messages right now.</p>
+      <ul class="msg-convs" id="msg-convs"></ul>
+      <form class="msg-box" id="msg-new" novalidate>
+        <h3>Write to the team</h3>
+        <div class="field"><label for="msg-new-topic">What is it?</label><select id="msg-new-topic">
+          <option value="question">A question</option><option value="idea">An idea</option><option value="problem">A problem</option></select></div>
+        <div class="field"><label for="msg-new-text">Your message</label><textarea id="msg-new-text" rows="4" maxlength="1000"></textarea></div>
+        <p class="help">Don't include passwords or anything private. Email and web addresses are removed.</p>
+        <div class="error-box" role="alert" hidden></div>
+        <p class="acct-done" id="msg-new-done" role="status"></p>
+        <div class="row-inline"><button class="btn primary" type="submit">Send to the team</button></div>
+      </form>
+      <label class="check"><input type="checkbox" id="msg-email-on"> <span>Email me<span id="msg-email-to"></span> when the team writes (a short notice; the message stays here)</span></label>
+      <div class="error-box" id="msg-email-error" role="alert" hidden></div>
+    </div>
+  </section>
+  <div class="dlg-actions"><button class="btn" type="button" data-close>Close</button></div>
+</dialog>
+
+<dialog id="dlg-account" aria-labelledby="account-h">
+  <h2 id="account-h">Sign in</h2>
+
+  <form class="acct-view" data-view="signin" novalidate>
+    <p class="acct-done" id="si-idle" role="status"></p>
+    <div class="acct-bio-signin" id="si-bio-box" hidden>
+      <button class="btn primary" type="button" id="si-bio">Sign in with fingerprint or face</button>
+      <p class="help" id="si-bio-who"></p>
+      <div class="bio-error" id="si-bio-error" role="alert" hidden></div>
+    </div>
+    <p class="help">Sign in for unlimited puzzles, and to keep your saved puzzles, progress and settings on every device: the website, the desktop app and your phone. Guests can play one new puzzle a day without an account.</p>
+    <div class="field"><label for="si-email">Email or screen name</label><input type="text" id="si-email" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required aria-describedby="si-email-help"><p class="help" id="si-email-help">A screen name works once you have chosen one for the scoreboard.</p></div>
+    <div class="field"><label for="si-pass">Password</label><input type="password" id="si-pass" name="password" autocomplete="current-password" required></div>
+    <label class="check"><input type="checkbox" data-show-pass> Show password</label>
+    <label class="check"><input type="checkbox" data-remember checked> Keep me signed in on this device</label>
+    <p class="help">Untick this on a shared or public device: you are signed out when you close the game.</p>
+    <div class="error-box" role="alert" hidden></div>
+    <div class="dlg-actions acct-actions">
+      <button class="btn primary" type="submit">Sign in</button>
+      <button class="btn quiet" type="button" data-go="reset">Forgot your password?</button>
+    </div>
+    <p class="acct-switch">New here? <button class="btn small" type="button" data-go="signup">Create an account</button></p>
+    <p class="acct-switch"><button class="btn quiet small" type="button" data-close>Keep playing without an account</button></p>
+  </form>
+
+  <form class="acct-view" data-view="signup" novalidate hidden>
+    <p class="help">An account keeps your puzzles in step on all your devices. Puzzles already on this device are added to it.</p>
+    <div class="field"><label for="su-email">Email</label><input type="email" id="su-email" name="email" autocomplete="username email" inputmode="email" spellcheck="false" required></div>
+    <div class="field"><label for="su-pass">Password</label><input type="password" id="su-pass" name="password" autocomplete="new-password" minlength="8" required aria-describedby="su-pass-help"><p class="help" id="su-pass-help">At least 8 characters. A short phrase is easy to remember.</p></div>
+    <div class="field" id="su-name-box"><label for="su-name">Screen name</label>
+      <div class="name-row"><input type="text" id="su-name" name="nickname" maxlength="20" autocomplete="nickname" spellcheck="false" required aria-describedby="su-name-help"><button class="btn" type="button" id="su-name-suggest">Suggest another</button></div>
+      <p class="help" id="su-name-help">Every account has a screen name: the only name other players see, on the scoreboard and in races, never your email. We made one up for you. Keep it, press Suggest another, or type your own (3 to 20 letters or numbers).</p>
+      <p class="sr-only" id="su-name-said" aria-live="polite"></p></div>
+    <label class="check"><input type="checkbox" data-show-pass> Show password</label>
+    <label class="check"><input type="checkbox" data-remember checked> Keep me signed in on this device</label>
+    <p class="help">We keep only your email and your game data (saved puzzles, progress, used stories and settings, but never your API keys). You can delete your account and all of it at any time from this window.</p>
+    <div class="error-box" role="alert" hidden></div>
+    <div class="dlg-actions acct-actions">
+      <button class="btn primary" type="submit">Create account</button>
+      <button class="btn quiet" type="button" data-go="signin">I already have an account</button>
+    </div>
+  </form>
+
+  <form class="acct-view" data-view="reset" novalidate hidden>
+    <p class="help">Enter the email you signed up with. We'll send a link that lets you choose a new password.</p>
+    <div class="field"><label for="rs-email">Email</label><input type="email" id="rs-email" name="email" autocomplete="username email" inputmode="email" spellcheck="false" required></div>
+    <div class="error-box" role="alert" hidden></div>
+    <p class="acct-done" role="status"></p>
+    <div class="dlg-actions acct-actions">
+      <button class="btn primary" type="submit">Send reset link</button>
+      <button class="btn quiet" type="button" data-go="signin">Back to sign in</button>
+    </div>
+  </form>
+
+  <div class="acct-view" data-view="account" hidden>
+    <p>Signed in as <b id="acct-email"></b></p>
+    <p class="help" id="acct-verify" hidden>Check your inbox for a link to confirm this email. It makes sure a password reset can reach you.</p>
+    <div class="acct-sync">
+      <p id="acct-sync-text" role="status"></p>
+      <button class="btn small" type="button" id="acct-sync-now">Sync now</button>
+    </div>
+    <p class="help">Your puzzles always save on this device first, so you can play offline. They sync the next time you're connected.</p>
+    <div class="acct-bio" id="acct-bio" hidden>
+      <label class="check"><input type="checkbox" id="acct-bio-on"> Sign in with fingerprint or face on this device</label>
+      <p class="help">Uses this device's fingerprint reader, face unlock, Windows Hello or screen-lock PIN instead of typing your password. Your fingerprint or face never leaves this device, and the game never sees it. Your password still works too.</p>
+      <p class="acct-done" id="acct-bio-msg" role="status"></p>
+    </div>
+    <p class="help" id="acct-idle" hidden></p>
+    <div class="dlg-actions acct-actions">
+      <button class="btn" type="button" id="acct-change-pass">Change password</button>
+      <button class="btn" type="button" data-go="signout">Sign out</button>
+    </div>
+    <p class="acct-done" id="acct-msg" role="status"></p>
+    <details class="acct-danger">
+      <summary>Delete my account</summary>
+      <form id="acct-delete-form" novalidate>
+        <p class="help">This permanently deletes your account and every puzzle, setting and used-story list stored in it. Puzzles on this device stay here, so you can keep playing without an account. This cannot be undone.</p>
+        <div class="field"><label for="del-pass">Enter your password to confirm</label><input type="password" id="del-pass" autocomplete="current-password" required></div>
+        <div class="error-box" role="alert" hidden></div>
+        <button class="btn danger" type="submit">Delete account permanently</button>
+      </form>
+    </details>
+  </div>
+
+  <form class="acct-view" data-view="signout" novalidate hidden>
+    <p class="help">Your puzzles stay in your account. Sign in again on any device to get them back.</p>
+    <label class="check"><input type="checkbox" id="so-clear"> Also remove my saved puzzles from this device (for shared computers)</label>
+    <div class="error-box" role="alert" hidden></div>
+    <div class="dlg-actions acct-actions">
+      <button class="btn primary" type="submit">Sign out</button>
+      <button class="btn quiet" type="button" data-go="account">Stay signed in</button>
+    </div>
+  </form>
+
+  <div class="dlg-actions"><button class="btn" type="button" data-close>Close</button></div>
+</dialog>
+
+<dialog id="dlg-idle" role="alertdialog" aria-labelledby="idle-h" aria-describedby="idle-p">
+  <h2 id="idle-h">Still playing?</h2>
+  <p id="idle-p">To keep your account safe, you will be signed out in <b id="idle-left">2 minutes</b> because nothing has happened for a while. Your progress is saved, and you can pick up where you left off when you sign back in.</p>
+  <div class="dlg-actions">
+    <button class="btn primary" type="button" id="idle-stay">Keep playing</button>
+    <button class="btn" type="button" id="idle-out">Sign out now</button>
+  </div>
+</dialog>
+
+<!-- One player for the game cards' videos (games.js) and the welcome's tour of The Logic Grid. -->
+<dialog id="dlg-game-video" class="wide" aria-labelledby="game-video-h" data-light-dismiss>
+  <h2 id="game-video-h">Video</h2>
+  <video id="game-video" controls preload="none" playsinline aria-describedby="game-video-note"></video>
+  <p class="muted" id="game-video-note">The words on screen are part of the video, so it works with the sound off.</p>
+  <div class="dlg-actions"><button class="btn primary" type="button" id="game-video-close">Close</button></div>
+</dialog>
+
+<dialog id="dlg-video" class="wide" aria-labelledby="video-h" data-light-dismiss>
+  <button class="dlg-x" type="button" aria-label="Close" title="Close (Esc)"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <h2 id="video-h">Introduction to The Fantastical Logic Grid</h2>
+  <video id="intro-video" controls preload="metadata" playsinline aria-describedby="video-note">
+    <source src="media/intro.mp4" type="video/mp4">
+    <track kind="captions" srclang="en" label="English" src="media/intro.en.vtt" default>
+  </video>
+  <p class="muted" id="video-note">Captions are on. Use the CC button in the player to turn them off.</p>
+  <details class="transcript">
+    <summary>Read the transcript</summary>
+      <p>Welcome to The Fantastical Logic Grid. Every case is a brand new story, and you are the detective. Each puzzle is a logic grid wrapped in a story. The story sets up a mystery, the clues give you the facts, and the grid is where you work out the answer. Every story is written fresh for you and never repeated. And every puzzle has exactly one answer you can reach without guessing.</p>
+      <p>New to logic puzzles? Press How to play, at the top of every page. It teaches you to solve them step by step, on real grids. Five short lessons take you from your very first mark to solving a whole puzzle on your own. They cover every kind of clue, carrying facts across the grid, what-if thinking, and hints. Each step explains one idea, then you make the marks yourself. The game tells you when a mark does not fit, and Show me makes the marks for you if you are stuck.</p>
+      <p>Tips and tricks puts the moves that solve most puzzles on one page. At the top is Today&#x27;s case: a new numbered mystery every day, the same one for everyone. Solve one each day to build a streak. Seven days in a row earns a streak freeze, which covers a day you miss. In a hurry? Play a quick puzzle starts a small Easy case straight away, with no choices to make. Every day there is also a new Daily puzzle, the same one for everyone. Solve it each day to build a streak.</p>
+      <p>With a free sign-in, you can get each day&#x27;s puzzle by email. Every Monday there is also a Puzzle of the week: a bigger Expert puzzle with a brand-new story. Anyone can get the puzzle of the week and special edition puzzles by email, with no account. Choose Puzzle emails in the Menu, type your address, then press Confirm in the email we send you. Here&#x27;s how to play. Start on the New puzzle screen and pick a difficulty. Basic and Easy are perfect for beginners. Quantum Physicist is for true masterminds. And Theoretical Physicist is for the best of the best.</p>
+      <p>Next, choose a theme. Themes are grouped, like Mystery and Action, Imagination, or Science and Learning. Or pick Surprise me. Most themes also open a list of topics right under them, like which holiday or which kind of mystery. Pick one, or leave it on Any. Then pick a size. More categories and more items make a bigger, harder grid.</p>
+      <p>Under More options, Full experience adds scenes, characters and sound. Silent mode keeps only the story, the grid, the clues and the answer key. Prefer to relax? Tick the box for Calm mode. There is no clock and no racing, the sound is softer, and hints are gentle. Your streaks and badges still count. Press Generate puzzle, and your story is written in a moment. Here&#x27;s our case: The Whispering Keys. The buttons along the top help you as you play.</p>
+      <p>Read the story first. It tells you who is involved, and it ends with the question you need to answer. Here, it&#x27;s: Who was hiding the Forged Will? You can also press Read the story aloud to hear it. Every character has a personality, shown under their name, and a voice of their own. Select a character&#x27;s portrait to hear the clues they remember, in their own words. Every clue is also in the clue list.</p>
+      <p>To hear every clue in order, press Read the clues aloud. Each character tells their own clue, and the clue being read lights up. On your first Easy puzzle, coach tips appear above the grid to guide your first moves. Now the grid. Each square is where two things meet, like a ghost hunter and an arrival time. Your job is to decide whether they go together.</p>
+      <p>Click or tap a square once to mark an X. X means ruled out: these two don&#x27;t go together. Tap again for an O. O means confirmed: these two are a match. Tap a third time to clear the square. Let&#x27;s solve it together, starting with the simplest clues. Clue 1 says Jasper was not hiding the Forged Will, and Jasper was not hiding the Stolen Ring. Mark an X there.</p>
+      <p>Clue 2 says Felix was hiding the False Passport. Mark an O there. In the full experience, each finished section also reveals more of the scene. Stuck? Press Hint. The first hint shows you which clue to use, and names the trick that cracks it. Press Which cell? for the exact square, then Explain why for the full reasoning. It ends with a short lesson on how that trick works, so you can spot it yourself next time. You can even let it mark the square for you.</p>
+      <p>Press Check at any time to see whether any of your marks are wrong. Made a mistake? Undo and Redo take back any move, as many times as you like. Want a fresh start? Press Start over. It clears your marks and resets the timer, hints and checks. Your notes stay unless you choose to clear them, and Undo can bring everything back. Prefer words to grids? List view lets you choose each match from a menu. The game also works fully by keyboard and with a screen reader.</p>
+      <p>When you think you know, answer the questions under the clues, and press Check answers. Want to jot something down? Press My notes and type. Press Save to keep them, or Close to get back to the puzzle. Only you can see your notes, even in a race. Keep going the same way, clue by clue, until the whole grid is filled in. Case closed! Greta was hiding the Forged Will, so Greta was behind the ring of keys all along! It was a prank with a bedsheet and a fan. You also see your time and a suggestion for your next puzzle.</p>
+      <p>Every solve ends with a celebration, like confetti, fireworks, ribbons, balloons or shooting stars. Silent mode and your device&#x27;s reduce motion setting turn it off. Solving puzzles earns badges, like First case closed. Press Share my result to send friends your score and a picture of your win. It never gives the answers away. Want one more? The game suggests a quick puzzle from its other games, a different one each day. Challenge a friend makes a link to this very puzzle, with your time to beat. Your friend needs no account, and you both see who was quicker.</p>
+      <p>If you like, rate the puzzle from 1 to 5 stars, where 5 is excellent, and say whether it felt too easy, just right or too hard. It is optional. The game learns from your answers and tunes your next puzzle to suit you. You can print any puzzle, blank or with your marks, with the answer key on its own page. Your progress saves automatically. Come back any time and pick up where you left off, from Saved puzzles. My stats and badges, in the Menu, shows your totals, best times, favorite themes, your daily streak and every badge to earn.</p>
+      <p>Press Help to see every keyboard shortcut. And Introduction, at the top of every page, plays this video again. Play in light or dark colors, or in high contrast. And Silent mode is always there when you just want the puzzle. To play without opening a browser, choose Install the app on The Logic Grid home page. Download the Windows desktop app, which keeps itself up to date. Or add the game&#x27;s icon to your phone&#x27;s home screen. On your phone, the same button shows you how. On a phone, pull down from the top of the page to refresh. Your progress is saved first.</p>
+      <p>You can also play with other detectives. You can play as a guest, with one new puzzle a day across every game, plus the daily puzzle, saved puzzles and How to play. A free account gives you unlimited puzzles, and keeps your puzzles, progress and settings in step on the website, the desktop app and your phone. The name at the top shows who you are playing as. Until you sign in, you play as Guest. Race the computer pits you against a computer player on a brand new puzzle. Pick how fast it plays, and the race bar shows how far along it is. Solve it first to win.</p>
+      <p>Create one with your email and a password. Keep me signed in is ticked, so you stay signed in on this device. Untick the box on a shared computer. If you ever forget your password, Forgot password sends you a reset link. Once you are signed in, your puzzles sync on their own. Sign in on another device and they are waiting for you. Signed in, Printable puzzle pack in the Menu prints a few brand-new puzzles at once, with their answer keys. Pick how many, the difficulty and the theme. Each player gets a set number of packs a week.</p>
+      <p>Once you are signed in, you pick a screen name. Type your own, or press Suggest a name and the game makes one up for you. It is the only thing other players see, and rude names are turned away. Don&#x27;t want one? Sign out instead, and you play as Guest. Your screen name now shows at the top. Play against others lets you race other players on the very same puzzle, and climb the scoreboard.</p>
+      <p>To race, press Start a race. It uses the difficulty, theme and size you picked on the New puzzle screen. Share the race code or link with a friend. Or anyone can press Find a race to join an open race. Everyone gets the very same puzzle. The race bar shows the code, and Standings shows who is still solving.</p>
+      <p>When you finish, you see your place. Fastest solve wins, and each hint adds time. The scoreboard ranks players this week and of all time. Every solve earns points, even when you play on your own. Press Scoring and race rules to see exactly how points are awarded. This week&#x27;s leaders are always in view at the top of the page. Select Scoreboard there to see the full board.</p>
+      <p>To race one particular player, press Challenge a player and type their screen name. They see your challenge under Play against others, the next time they open the game. Accept starts the race on the very same puzzle. No thanks turns it down. Finally, make the game your own. In Settings, sound effects and theme music start on, and you can turn either one off. The narrator reads the opening story and cheers when you solve. While you play, voices speak only when you select a character or press Read the clues aloud. Learn from how I play tunes your next puzzles to suit you.</p>
+      <p>Under Accessibility, you can turn on captions to show the words on screen whenever a voice speaks. Reduce motion turns off animations, and High contrast under Colors makes everything easier to see. And a free daily reminder lets you know when each new case is ready, at the time you pick. And play in your own language. US English is the default, and you can choose any of 100 languages under Language. The game translates itself as you play, and the English button at the top shows the original at any time.</p>
+      <p>When the team writes to you, or posts news, you see a number on the Menu button in the desktop and phone apps. Messages and news, on The Logic Grid home page, has news from the game&#x27;s team for everyone. Signed in, you can write to the team with a question, an idea or a problem, and read their replies right here. Tick Email me, and you get a short email when the team writes back. Dream up a character of your own with Suggest a character, in the menu. Answer a few questions about their name, look, personality and voice. The game&#x27;s team reviews every suggestion, and you might meet yours in a puzzle.</p>
+      <p>Want to write a whole puzzle of your own? Submit Puzzle Ideas, in the menu, walks you through your story, your characters, the lists to match and the answer. It checks that your puzzle has exactly one answer, gives you a PDF to download or print, and saves it to your Saved puzzles. That&#x27;s all you need: read the story, follow the clues, and mark your X&#x27;s and O&#x27;s. Welcome to The Fantastical Logic Grid. Happy sleuthing!</p>
+  </details>
+  <div class="dlg-actions"><button class="btn" type="button" id="video-learn">How to play, step by step</button><button class="btn primary" type="button" id="video-close">Close</button></div>
+</dialog>
+
+<dialog id="dlg-update" aria-labelledby="update-h">
+  <h2 id="update-h">A new version is ready</h2>
+  <p id="update-text"></p>
+  <p class="muted">Your saved puzzles and settings are kept. The game restarts when the update is installed.</p>
+  <progress id="update-progress" max="1" hidden aria-label="Update download progress"></progress>
+  <p id="update-status" role="status"></p>
+  <div class="dlg-actions"><button class="btn" type="button" id="update-later">Later</button><button class="btn primary" type="button" id="update-install">Install and restart</button></div>
+</dialog>
+
+<dialog id="dlg-welcome" aria-labelledby="welcome-h" data-light-dismiss>
+  <button class="dlg-x" type="button" aria-label="Close" title="Close (Esc)"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <h2 id="welcome-h">Welcome, detective!</h2>
+  <p>Never solved a logic grid puzzle? <b>How to play</b> teaches you step by step on real grids, with tips and tricks, in about 15 minutes.</p>
+  <p>New here? <b>Take the tour</b>: a short narrated video, with captions, of everything on The Logic Grid, from every game to your account and making your own puzzles.</p>
+  <p class="muted">How to play is at the top of the game's main page, and the game's own Introduction is under Help.</p>
+  <div class="dlg-actions"><button class="btn" type="button" id="welcome-skip">Play a quick puzzle</button><button class="btn primary" type="button" id="welcome-learn">How to play</button><button class="btn" type="button" id="welcome-watch"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg> Take the tour</button></div>
+</dialog>
+
+<dialog id="dlg-name" aria-labelledby="name-h">
+  <form id="name-form" novalidate>
+    <h2 id="name-h">Your screen name</h2>
+    <p class="help" id="name-required" hidden>You are signed in, so choose a screen name to play under. Players who are not signed in show as Guest.</p>
+    <p class="help">Other players see only this name, on the scoreboard and in races. Never your email.</p>
+    <div class="field"><label for="name-input">Screen name</label>
+      <div class="name-row"><input type="text" id="name-input" maxlength="20" autocomplete="nickname" spellcheck="false" aria-describedby="name-rules" required><button class="btn" type="button" id="name-suggest">Suggest a name</button></div></div>
+    <p class="help" id="name-rules">Type your own, or press Suggest a name for one made up for you (press again for another). 3 to 20 letters or numbers. Spaces, dots, dashes and underscores are fine. Names must be friendly and not already taken. The game's team checks every name you type and may change one that breaks the rules. <span id="name-approval">A name you type yourself is checked by the game's team first, and until then other players see you as "New player". A suggested name shows straight away.</span></p>
+    <p class="sr-only" id="name-suggested" aria-live="polite"></p>
+    <label class="check"><input type="checkbox" id="name-post"> Put my solved puzzles on the scoreboard</label>
+    <label class="check"><input type="checkbox" id="name-invites"> Let other players challenge me by my screen name</label>
+    <div class="error-box" role="alert" hidden></div>
+    <div class="dlg-actions"><button class="btn" type="button" data-close id="name-cancel">Cancel</button><button class="btn" type="button" id="name-signout" hidden>Sign out instead</button><button class="btn primary" type="submit">Save name</button></div>
+    <details class="acct-danger" id="name-leave">
+      <summary>Leave the scoreboard</summary>
+      <p class="help">Removes your screen name, your points and your race results. Your account and puzzles stay.</p>
+      <button class="btn" type="button" id="name-leave-btn">Remove my name and scores</button>
+    </details>
+  </form>
+</dialog>
+
+<dialog id="dlg-race" aria-labelledby="race-h">
+  <h2 id="race-h">Start a race</h2>
+  <form class="race-view" data-view="start" novalidate>
+    <p class="help">You and everyone who joins get the same puzzle. The fastest solve wins; each hint adds 1 minute and each check 15 seconds to your race time. Others can join for 7 days. <button class="btn quiet small" type="button" data-rules>Scoring and race rules</button></p>
+    <p id="race-choice"></p>
+    <label class="check"><input type="checkbox" id="race-public" checked> Let anyone join with Find a race, not only people I give the code to</label>
+    <div class="error-box" role="alert" hidden></div>
+    <div class="dlg-actions"><button class="btn" type="button" data-close>Cancel</button><button class="btn primary" type="submit">Start the race</button></div>
+  </form>
+  <form class="race-view" data-view="join" novalidate hidden>
+    <p class="help">Enter the 6-character race code a friend gave you.</p>
+    <div class="field"><label for="race-code">Race code</label><input type="text" id="race-code" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" class="code-input" required></div>
+    <div class="error-box" role="alert" hidden></div>
+    <div class="dlg-actions"><button class="btn" type="button" data-close>Cancel</button><button class="btn primary" type="submit">Join the race</button></div>
+  </form>
+  <form class="race-view" data-view="challenge" novalidate hidden>
+    <p class="help">Challenge one player to race you on the same puzzle. They see your challenge in the game the next time they open it, and the race stays open for 7 days.</p>
+    <div class="field"><label for="challenge-name">Their screen name</label><input type="text" id="challenge-name" maxlength="20" autocomplete="off" spellcheck="false" required></div>
+    <p id="challenge-choice"></p>
+    <div class="error-box" role="alert" hidden></div>
+    <div class="dlg-actions"><button class="btn" type="button" data-close>Cancel</button><button class="btn primary" type="submit">Send the challenge</button></div>
+  </form>
+  <form class="race-view" data-view="computer" novalidate hidden>
+    <p class="help">Race a computer opponent on a new puzzle. It works through the same puzzle as you, and the race bar shows how far along it is. Solve it before the computer finishes to win. Each hint adds 1 minute and each check 15 seconds to your race time, and revealing the answer counts as giving up. No account needed.</p>
+    <p id="cpu-choice"></p>
+    <fieldset class="cpu-skills"><legend>How fast is the computer?</legend><div id="cpu-skills"></div></fieldset>
+    <p class="help" id="cpu-record"></p>
+    <div class="error-box" role="alert" hidden></div>
+    <div class="dlg-actions"><button class="btn" type="button" data-close>Cancel</button><button class="btn primary" type="submit">Start the race</button></div>
+  </form>
+  <div class="race-view" data-view="share" hidden>
+    <p class="help">Give this code or link to the people you want to race. Your clock is already running in the game, so start whenever you are ready.</p>
+    <p class="race-code-big" id="race-code-big"></p>
+    <p class="race-link"><a id="race-link" href="fantastical/#" target="_blank" rel="noopener"></a></p>
+    <p class="acct-done" id="race-copied" role="status"></p>
+    <form class="invite-row" id="race-invite-form" novalidate>
+      <div class="field"><label for="race-invite-name">Challenge a player by screen name</label><input type="text" id="race-invite-name" maxlength="20" autocomplete="off" spellcheck="false"></div>
+      <button class="btn" type="submit">Send challenge</button>
+    </form>
+    <p class="acct-done" id="race-invite-msg" role="status"></p>
+    <div class="dlg-actions"><button class="btn" type="button" id="race-copy">Copy the link</button><button class="btn primary" type="button" data-close>Start solving</button></div>
+  </div>
+  <div class="race-view" data-view="standings" hidden>
+    <p class="help" id="race-standings-head"></p>
+    <div id="race-standings-body"></div>
+    <div class="dlg-actions"><button class="btn" type="button" id="race-refresh">Refresh</button><button class="btn primary" type="button" data-close>Close</button></div>
+  </div>
+</dialog>
+
+<dialog id="dlg-board" class="wide" aria-labelledby="board-h">
+  <h2 id="board-h">Scoreboard</h2>
+  <fieldset class="board-tabs"><legend class="sr-only">Show</legend>
+    <div class="choices chips">
+      <label class="choice"><input type="radio" name="board-period" value="week" checked><span>This week</span></label>
+      <label class="choice"><input type="radio" name="board-period" value="all"><span>All time</span></label>
+    </div>
+  </fieldset>
+  <p class="help">Points come from solved puzzles: harder, bigger and faster solves earn more, and hints and checks earn less. Race wins count races you won against at least one other player. The week starts on Monday.</p>
+  <p id="board-me" class="board-me"></p>
+  <div id="board-body" aria-live="polite"></div>
+  <div class="dlg-actions"><button class="btn" type="button" data-rules>Scoring and race rules</button><button class="btn" type="button" id="board-name" hidden>Choose a screen name</button><button class="btn primary" type="button" data-close>Close</button></div>
+</dialog>
+
+<dialog id="dlg-rules" class="wide rules" aria-labelledby="rules-h">
+  <h2 id="rules-h" tabindex="-1">Scoring and race rules</h2>
+  <p>Every puzzle you solve earns points, alone or in a race. In a race everyone gets the same puzzle, and the lowest race time wins. You need an account and a screen name to earn points or race. Playing alone never needs one.</p>
+  <p>Once you sign in, the game asks you to choose a screen name (or uses the one your account already has), and it shows at the top of the screen. If you are not signed in, you play as <b>Guest</b>.</p>
+
+  <h3>How points are awarded</h3>
+  <p>Points = <b>difficulty base</b> × <b>size</b> × <b>speed</b> × <b>help</b>, rounded, and at least 1.</p>
+  <ul>
+    <li><b>Difficulty base:</b> Basic 10, Easy 20, Medium 35, Hard 55, Expert 80, Quantum Physicist 110, Theoretical Physicist 165.</li>
+    <li><b>Size:</b> bigger grids are worth more. A 3 × 4 grid counts as 1, a 4 × 4 grid as 1.4, a 6 × 7 grid as 3.9.</li>
+    <li><b>Speed:</b> matching the usual time for the puzzle (shown on the New puzzle screen) counts as 1. Solving in under about half the usual time earns up to 1.5. Very slow solves still get at least 0.6.</li>
+    <li><b>Help:</b> each hint takes away 15% and each check 5%, but you always keep at least a quarter of the points. Each step of a hint (the nudge, the clue, the cell) counts as one hint.</li>
+    <li>A revealed solution earns nothing, and neither does a puzzle you started over. In a race, Start over clears your marks but the race clock, hints and checks keep counting. Each puzzle counts once, and up to 40 solo puzzles a day count.</li>
+  </ul>
+  <div class="table-wrap"><table class="board"><caption>Points for a puzzle solved without help</caption>
+    <thead><tr><th scope="col">Puzzle</th><th scope="col">Usual time</th><th scope="col">At the usual time</th><th scope="col">Twice as fast</th><th scope="col">Three times slower</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Basic 3 × 4</th><td>6 min</td><td>10</td><td>14</td><td>6</td></tr>
+      <tr><th scope="row">Easy 4 × 4</th><td>15 min</td><td>28</td><td>40</td><td>17</td></tr>
+      <tr><th scope="row">Medium 4 × 5</th><td>33 min</td><td>62</td><td>88</td><td>37</td></tr>
+      <tr><th scope="row">Hard 5 × 5</th><td>75 min</td><td>126</td><td>178</td><td>75</td></tr>
+      <tr><th scope="row">Expert 5 × 6</th><td>2 h 10 min</td><td>219</td><td>310</td><td>131</td></tr>
+      <tr><th scope="row">Quantum Physicist 6 × 7</th><td>5 h 9 min</td><td>430</td><td>609</td><td>258</td></tr>
+      <tr><th scope="row">Theoretical Physicist 6 × 7</th><td>7 h 43 min</td><td>646</td><td>913</td><td>387</td></tr>
+    </tbody></table></div>
+
+  <h3>Race rules</h3>
+  <ol>
+    <li><b>Start:</b> a race uses your New puzzle choices. Share the 6-character code or link. You choose whether strangers can join through Find a race.</li>
+    <li><b>Join:</b> with the code, the link, or Find a race. A race is open to new players for 7 days and takes up to 20 players.</li>
+    <li><b>Challenges:</b> anyone in a race can challenge a player by screen name. The challenge waits in the game under Play against others until they accept (and join the race) or say no thanks. Each player can be challenged once per race, and you can send up to 30 challenges a day. Players can turn challenges off in their screen name window.</li>
+    <li><b>Race time</b> = solve time + 1 minute per hint + 15 seconds per check. The clock runs while the puzzle is on screen.</li>
+    <li><b>Places</b> go from the lowest race time. Equal times share a place.</li>
+    <li><b>Finishing:</b> your answers are checked, and a result is sent once and cannot be changed. Results count for 14 days after the race starts.</li>
+    <li><b>Giving up:</b> revealing the solution counts as giving up and earns no points. You have 10 seconds to undo it.</li>
+    <li><b>Points:</b> a solved race earns points the same way as a solo puzzle.</li>
+    <li><b>Race wins:</b> you have a win while you are in first place and at least one other player has solved the race. Someone who finishes later with a lower time can take the win.</li>
+  </ol>
+
+  <h3>The scoreboard</h3>
+  <ul>
+    <li><b>This week</b> starts on Monday at 00:00 UTC. <b>All time</b> never resets.</li>
+    <li>Players are ranked by points. A tie goes to more race wins, then to whoever scored first.</li>
+    <li>Every player with points is shown, ranked from first place down, 50 to a page, and your own place is always shown. The board can be up to 30 seconds behind.</li>
+    <li><b>Leave the scoreboard</b> (in the screen name window) removes your name, points and race results. To stay signed in you then choose a new name, or you can sign out and play as Guest.</li>
+  </ul>
+  <div class="dlg-actions"><button class="btn primary" type="button" data-close>Close</button></div>
+</dialog>
+
+<dialog id="dlg-license" class="dlg-license" aria-labelledby="license-h" aria-describedby="license-intro">
+  <h2 id="license-h">Enter your app key</h2>
+  <p id="license-intro">This app needs an app key the first time it opens. You only need to be online for this once; after that the game works offline. Each key installs on one computer or phone.</p>
+  <form id="license-form" novalidate>
+    <div class="field"><label for="license-key">App key</label><input id="license-key" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="FLG-ABCDE-FGHJK-LMNPQ-RSTUV" maxlength="40" required></div>
+    <div class="error-box" id="license-error" role="alert" hidden></div>
+    <p class="muted" id="license-busy" role="status" hidden>Checking your key…</p>
+    <div class="dlg-actions"><button class="btn primary" type="submit" id="license-go">Use this key</button></div>
+  </form>
+  <p class="muted">No key yet? Sign in at <a href="https://thelogicgrid.com/" target="_blank" rel="noopener">thelogicgrid.com</a> and open <b>Menu</b> &gt; <b>Install the app</b>, or write to <a href="mailto:fantasticallogicgrid@gmail.com">fantasticallogicgrid@gmail.com</a>. You can always play free in your browser at thelogicgrid.com.</p>
+</dialog>
+
+<dialog id="dlg-install" aria-labelledby="install-h">
+  <h2 id="install-h" tabindex="-1">Install the app</h2>
+  <p>Play without opening a browser first. Your saved puzzles come with you when you sign in.</p>
+  <section class="install-opt" id="install-phone" aria-labelledby="install-phone-h">
+    <h3 id="install-phone-h">Add an icon to your phone's home screen</h3>
+    <p class="muted" id="install-phone-done" hidden>You are already playing from the home screen icon.</p>
+    <p id="install-other" hidden>On your phone, open <b>thelogicgrid.com</b>, then choose <b>Install the app</b> from the Menu for the steps.</p>
+    <p class="muted" id="install-here-note" hidden>Or add the game to this computer as an app, straight from this browser:</p>
+    <p id="install-phone-btn-row" hidden><button class="btn primary" type="button" id="install-phone-btn">Add to home screen</button></p>
+    <div id="install-ios" hidden>
+      <p>On an iPhone or iPad, in Safari:</p>
+      <ol class="install-steps">
+        <li>Tap the <b>Share</b> button (the square with an arrow pointing up) at the bottom or top of the screen.</li>
+        <li>Scroll down and tap <b>Add to Home Screen</b>.</li>
+        <li>Tap <b>Add</b>. The game's icon appears on your home screen.</li>
+      </ol>
+    </div>
+    <div id="install-android" hidden>
+      <p>On an Android phone or tablet, in Chrome:</p>
+      <ol class="install-steps">
+        <li>Tap the <b>menu</b> button (three dots) at the top right.</li>
+        <li>Tap <b>Add to Home screen</b> or <b>Install app</b>.</li>
+        <li>Tap <b>Install</b> or <b>Add</b>. The game's icon appears on your home screen.</li>
+      </ol>
+    </div>
+  </section>
+  <section class="install-opt" id="install-key" aria-labelledby="install-key-h" hidden>
+    <h3 id="install-key-h">Your app key</h3>
+    <p>The Windows and Android apps need an app key. Each key installs on one computer or phone and can be used for 2 downloads. Playing here in the browser never needs one.</p>
+    <p id="install-key-get-row" hidden><button class="btn primary" type="button" id="install-key-get">Ask for a free key</button> <span class="muted">The team approves each free key, usually within a day.</span></p>
+    <p id="install-key-waiting" hidden>You asked for a free key. It shows here as soon as the team approves it.</p>
+    <p id="install-key-declined" class="muted" hidden>Your free key request was not approved. Write to fantasticallogicgrid@gmail.com if you have a question.</p>
+    <p id="install-key-signin" hidden>Sign in to ask for a free key. <button class="btn small" type="button" id="install-key-signin-btn">Sign in</button></p>
+    <p id="install-key-confirm" class="muted" hidden>Confirm your email (Menu &gt; Account) to ask for a free key.</p>
+    <p id="install-key-supporters" class="muted" hidden>Free keys are for Supporters right now. Write to fantasticallogicgrid@gmail.com for a key.</p>
+    <p id="install-key-mine" hidden>Your key: <code id="install-key-code" class="license-code"></code> <button class="btn small" type="button" id="install-key-copy">Copy</button><br><span class="muted" id="install-key-left"></span></p>
+    <div class="field"><label for="install-key-input">App key for the download</label><input id="install-key-input" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="FLG-ABCDE-FGHJK-LMNPQ-RSTUV" maxlength="40"></div>
+    <div class="error-box" id="install-key-error" role="alert" hidden></div>
+  </section>
+  <section class="install-opt" id="install-desktop" aria-labelledby="install-desktop-h">
+    <h3 id="install-desktop-h">Download the Windows desktop app</h3>
+    <p>A free app for Windows 10 and 11 computers. It works offline and keeps itself up to date.</p>
+    <p><a class="btn" id="install-desktop-btn" href="https://github.com/bltaylorjr/thelogicgrid/releases/latest" target="_blank" rel="noopener">Download for Windows</a> <span class="muted" id="install-desktop-size"></span></p>
+    <p class="muted">Windows may say it protected your PC because the app is new. Choose <b>More info</b>, then <b>Run anyway</b>.</p>
+  </section>
+  <section class="install-opt" id="install-apk" aria-labelledby="install-apk-h" hidden>
+    <h3 id="install-apk-h">Download the Android app</h3>
+    <p>A free app for Android phones and tablets. It works offline.</p>
+    <p><a class="btn" id="install-apk-btn" href="https://github.com/bltaylorjr/thelogicgrid/releases/latest" target="_blank" rel="noopener">Download for Android</a> <span class="muted" id="install-apk-size"></span></p>
+    <p class="muted">Open the downloaded file on your phone. Android may ask you to allow installs from your browser first.</p>
+  </section>
+  <div class="dlg-actions"><button class="btn primary" type="button" id="install-close">Close</button></div>
+</dialog>
+
+<dialog id="dlg-help" aria-labelledby="help-h">
+  <h2 id="help-h">Help</h2>
+  <div class="help-learn">
+    <p><b>New to logic puzzles?</b> How to play teaches you step by step on real grids: X and O, every kind of clue, carrying facts across the grid, what-if thinking, hints and notes. For a narrated tour of the whole game, watch the Introduction. How to play is also at the top of the game's main page.</p>
+    <p class="row-inline"><button class="btn primary small" type="button" id="help-tutorial">How to play</button> <button class="btn small" type="button" id="help-tips">Tips and tricks</button> <button class="btn small" type="button" id="help-intro">Introduction video</button></p>
+  </div>
+  <p>Read a clue, then mark the grid. <b>X</b> means two things do not go together. <b>O</b> means they do. Each row in a sub-grid has exactly one O. When the grid is full, answer the story questions. To begin a puzzle again, press <b>Start over</b>: it clears your marks, clue ticks and answers and resets the timer, hints and checks (in a race the race clock keeps running). Your notes stay unless you choose to clear them, and Undo brings it all back.</p>
+  <p>Select a character's portrait to hear the clues they remember. Each finished section of the grid reveals more of the scene. Want fewer distractions? Choose <b>Silent mode</b> under More options on the New puzzle screen, or in Settings, to see only the story, the grid, the clues and the answer key.</p>
+  <p id="help-compete" hidden>Want company? Under <b>Play against others</b> on the home screen, sign in and choose a screen name (until you sign in you play as Guest), then start a race (everyone gets the same puzzle, fastest solve wins), challenge a player by screen name, join one with a code, or find an open race. Your solved puzzles earn points on the <b>Scoreboard</b>. <button class="btn quiet small" type="button" data-rules>Scoring and race rules</button></p>
+  <h3>Keys</h3>
+  <table class="keys">
+    <tbody>
+      <tr><th scope="row">Tab, Shift+Tab</th><td>Move between story, grid, clues and toolbar</td></tr>
+      <tr><th scope="row">Arrow keys</th><td>Move one cell</td></tr>
+      <tr><th scope="row">Home, End</th><td>First or last cell in the row</td></tr>
+      <tr><th scope="row">Ctrl+Home, Ctrl+End</th><td>First or last cell in the grid</td></tr>
+      <tr><th scope="row">X or Space</th><td>Rule out</td></tr>
+      <tr><th scope="row">O or Enter</th><td>Confirm</td></tr>
+      <tr><th scope="row">Delete, Backspace</th><td>Clear the cell</td></tr>
+      <tr><th scope="row">Q</th><td>Put a red ? in an empty cell as a reminder to come back to it (press again to remove it)</td></tr>
+      <tr><th scope="row">R</th><td>Describe the row</td></tr>
+      <tr><th scope="row">Ctrl+Z, Ctrl+Shift+Z</th><td>Undo, redo</td></tr>
+      <tr><th scope="row">H, C</th><td>Hint, check</td></tr>
+      <tr><th scope="row">N</th><td>Open my notes</td></tr>
+      <tr><th scope="row">Ctrl+S, Ctrl+P</th><td>Save, print</td></tr>
+      <tr><th scope="row">?</th><td>This help</td></tr>
+      <tr><th scope="row">Esc</th><td>Close a dialog or menu</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">Single keys (X, O, H, C, R) can be turned off in Settings, under More play settings. On a Mac, use Cmd instead of Ctrl.</p>
+  <p class="muted small" id="help-license" hidden>This app uses the app key <bdi id="help-license-key"></bdi>.</p>
+  <p class="muted small" id="help-legal"><span id="help-legal-marks" translate="no">© 2026 Bobby Taylor. All rights reserved. The Logic Grid™ and The Fantastical Logic Grid™, the games NINETIMESNINE™, Cage Math™, Sum Cross™, Picture Grid™, More or Less™, Skyline™, Star Field™, Loop Line™, Island Bridges™ and Crossword, and the technology and features behind them, including the Logic Grid puzzle and story engines, Vox™ voice engine, Book Studio™, Puzzle Wizard™, Puzzle Doctor™ and Daily Case File™, are trademarks and property of Bobby Taylor.</span> Free to play, and to print for personal or classroom use. Copying, scraping or using the puzzles, stories or art to train AI is not allowed. <a href="https://thelogicgrid.com/terms/" target="_blank" rel="noopener">Terms of use</a></p>
+  <div class="dlg-actions"><button class="btn primary" type="button" id="help-close">Close</button></div>
+</dialog>
+
+<div class="cellmenu" id="cellmenu" role="menu" aria-label="Mark this cell" hidden>
+  <button role="menuitem" type="button" data-mark="X">Rule out (X)</button>
+  <button role="menuitem" type="button" data-mark="O">Confirm (O)</button>
+  <button role="menuitem" type="button" data-mark="?">Come back to this (?)</button>
+  <button role="menuitem" type="button" data-mark="">Clear</button>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div class="sr-only" id="announcer" aria-live="polite" translate="no"></div>
+<div id="print-root" class="print-root"></div>
+<noscript><p style="padding:16px">The Fantastical Logic Grid needs JavaScript turned on.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,2 @@
+/*! The Logic Grid. © 2026 Bobby Taylor. All rights reserved. Terms: https://thelogicgrid.com/terms/ */
+import{isKind as o}from"./kind-words.js";export function characterOf(n,r){return(n&&n.characters||[]).find(t=>t.name===r&&t.inCast)||null}export function narratorOf(n){const r=n&&n.characters||[];return n&&n.narrator&&r.find(i=>i.id===n.narrator)||null}export function lineOf(n,r,i=0){const t=(n&&n.lines&&n.lines[r]||[]).filter(a=>r!=="solve"||o(a));return t.length?t[Math.abs(i)%t.length]:null}
