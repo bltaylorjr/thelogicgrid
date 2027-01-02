@@ -1,0 +1,5 @@
+Contact: mailto:support@thelogicgrid.com
+Expires: 2028-01-02T11:32:02Z
+Preferred-Languages: en
+Canonical: https://thelogicgrid.com/.well-known/security.txt
+Policy: https://thelogicgrid.com/security-policy.txt

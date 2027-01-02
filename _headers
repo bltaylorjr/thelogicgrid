@@ -1,0 +1,75 @@
+# Netlify and Cloudflare Pages read this file. Other hosts: see DEPLOY.md.
+# GitHub Pages ignores it; there the pages carry their own <meta> security
+# policy (scripts/build.mjs and scripts/seo.mjs).
+# Framing: only this site may frame its own pages (the front page opens Account,
+# Messages and Report a Problem in a window over itself); every other site is refused.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=63072000; includeSubDomains
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: frame-ancestors 'self'; object-src 'none'; base-uri 'self'
+  Cross-Origin-Opener-Policy: same-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), bluetooth=(), interest-cohort=()
+
+/sw.js
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/
+  Cache-Control: no-cache
+/fantastical/
+  Cache-Control: no-cache
+/fantastical/index.html
+  Cache-Control: no-cache
+/ninetimesnine/
+  Cache-Control: no-cache
+/ninetimesnine/index.html
+  Cache-Control: no-cache
+/cage-math/
+  Cache-Control: no-cache
+/cage-math/index.html
+  Cache-Control: no-cache
+/sum-cross/
+  Cache-Control: no-cache
+/sum-cross/index.html
+  Cache-Control: no-cache
+/picture-grid/
+  Cache-Control: no-cache
+/picture-grid/index.html
+  Cache-Control: no-cache
+/more-or-less/
+  Cache-Control: no-cache
+/more-or-less/index.html
+  Cache-Control: no-cache
+/skyline/
+  Cache-Control: no-cache
+/skyline/index.html
+  Cache-Control: no-cache
+/star-field/
+  Cache-Control: no-cache
+/star-field/index.html
+  Cache-Control: no-cache
+/loop-line/
+  Cache-Control: no-cache
+/loop-line/index.html
+  Cache-Control: no-cache
+/island-bridges/
+  Cache-Control: no-cache
+/island-bridges/index.html
+  Cache-Control: no-cache
+/crossword/
+  Cache-Control: no-cache
+/crossword/index.html
+  Cache-Control: no-cache
+
+/*.mjs
+  Content-Type: text/javascript
+/*.wasm
+  Content-Type: application/wasm
+/*.webmanifest
+  Content-Type: application/manifest+json
+/*.vtt
+  Content-Type: text/vtt
+/*.bin
+  Content-Type: application/octet-stream

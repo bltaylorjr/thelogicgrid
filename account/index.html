@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en" data-site="info" data-page="account/" data-fx-arrival="none" data-fx-hover="lift" data-fx-art="still" data-fx-backdrop="grid" data-fx-sparkles="off" data-card-order="flg" data-card-layout="side" data-card-bullets="show" data-hero-align="center" data-hero-eyebrow="show" data-theme-picker="show" data-footer-links="show" data-app-section="show" data-np-header="light" data-np-flg="show" data-info-header="light" data-info-nav="show" data-card-style="glass" data-shadows="soft">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob: data: https://flg-api.btay74.workers.dev https://thelogicgrid.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://api.github.com https://api.pwnedpasswords.com ipc: http://ipc.localhost; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your account · The Logic Grid</title>
+<meta name="description" content="Sign in to The Logic Grid, sync your puzzles across devices, choose your screen name and manage your account.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1F5FAD">
+<link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../app.css">
+<link rel="stylesheet" href="account.css">
+<script type="module" src="../js/account-page.js"></script>
+<script type="module" src="../js/page-visit.js"></script>
+<style id="site-design"></style>
+<script type="module" src="../js/design-preview.js"></script>
+</head>
+<body class="ac-page">
+<a class="skip" href="#ac-main">Skip to your account</a>
+<header class="ac-top">
+  <a class="btn quiet" href="../" id="ac-back"><svg class="ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg> The Logic Grid home</a>
+  <span class="ac-brand">The Logic Grid</span>
+</header>
+<main id="ac-main" tabindex="-1">
+  <h1>Your account</h1>
+  <p class="help ac-lead">One free account for every game: your saved puzzles, progress, stats and settings follow you to every device, with unlimited new puzzles. Guests can play one new puzzle a day without an account.</p>
+  <p class="error-box" id="ac-off" role="alert" hidden>Accounts are not switched on in this copy of the game. Open thelogicgrid.com to sign in.</p>
+  <section class="ac-card" id="ac-account" aria-label="Sign in and sync">
+    <!-- The Account and sync window: copied here from index.html when the site is built (scripts/build.mjs), so the game and this page always match. -->
+    <dialog id="dlg-account" aria-labelledby="account-h">
+  <h2 id="account-h">Sign in</h2>
+
+  <form class="acct-view" data-view="signin" novalidate>
+    <p class="acct-done" id="si-idle" role="status"></p>
+    <div class="acct-bio-signin" id="si-bio-box" hidden>
+      <button class="btn primary" type="button" id="si-bio">Sign in with fingerprint or face</button>
+      <p class="help" id="si-bio-who"></p>
+      <div class="bio-error" id="si-bio-error" role="alert" hidden></div>
+    </div>
+    <p class="help">Sign in for unlimited puzzles, and to keep your saved puzzles, progress and settings on every device: the website, the desktop app and your phone. Guests can play one new puzzle a day without an account.</p>
+    <div class="field"><label for="si-email">Email or screen name</label><input type="text" id="si-email" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required aria-describedby="si-email-help"><p class="help" id="si-email-help">A screen name works once you have chosen one for the scoreboard.</p></div>
+    <div class="field"><label for="si-pass">Password</label><input type="password" id="si-pass" name="password" autocomplete="current-password" required></div>
+    <label class="check"><input type="checkbox" data-show-pass> Show password</label>
+    <label class="check"><input type="checkbox" data-remember checked> Keep me signed in on this device</label>
+    <p class="help">Untick this on a shared or public device: you are signed out when you close the game.</p>
+    <div class="error-box" role="alert" hidden></div>
+    <div class="dlg-actions acct-actions">
+      <button class="btn primary" type="submit">Sign in</button>
+      <button class="btn quiet" type="button" data-go="reset">Forgot your password?</button>
+    </div>
+    <p class="acct-switch">New here? <button class="btn small" type="button" data-go="signup">Create an account</button></p>
+    <p class="acct-switch"><button class="btn quiet small" type="button" data-close>Keep playing without an account</button></p>
+  </form>
+
+  <form class="acct-view" data-view="signup" novalidate hidden>
+    <p class="help">An account keeps your puzzles in step on all your devices. Puzzles already on this device are added to it.</p>
+    <div class="field"><label for="su-email">Email</label><input type="email" id="su-email" name="email" autocomplete="username email" inputmode="email" spellcheck="false" required></div>
+    <div class="field"><label for="su-pass">Password</label><input type="password" id="su-pass" name="password" autocomplete="new-password" minlength="8" required aria-describedby="su-pass-help"><p class="help" id="su-pass-help">At least 8 characters. A short phrase is easy to remember.</p></div>
+    <div class="field" id="su-name-box"><label for="su-name">Screen name</label>
+      <div class="name-row"><input type="text" id="su-name" name="nickname" maxlength="20" autocomplete="nickname" spellcheck="false" required aria-describedby="su-name-help"><button class="btn" type="button" id="su-name-suggest">Suggest another</button></div>
+      <p class="help" id="su-name-help">Every account has a screen name: the only name other players see, on the scoreboard and in races, never your email. We made one up for you. Keep it, press Suggest another, or type your own (3 to 20 letters or numbers).</p>
+      <p class="sr-only" id="su-name-said" aria-live="polite"></p></div>
+    <label class="check"><input type="checkbox" data-show-pass> Show password</label>
+    <label class="check"><input type="checkbox" data-remember checked> Keep me signed in on this device</label>
+    <p class="help">We keep only your email and your game data (saved puzzles, progress, used stories and settings, but never your API keys). You can delete your account and all of it at any time from this window.</p>
+    <div class="error-box" role="alert" hidden></div>
+    <div class="dlg-actions acct-actions">
+      <button class="btn primary" type="submit">Create account</button>
+      <button class="btn quiet" type="button" data-go="signin">I already have an account</button>
+    </div>
+  </form>
+
+  <form class="acct-view" data-view="reset" novalidate hidden>
+    <p class="help">Enter the email you signed up with. We'll send a link that lets you choose a new password.</p>
+    <div class="field"><label for="rs-email">Email</label><input type="email" id="rs-email" name="email" autocomplete="username email" inputmode="email" spellcheck="false" required></div>
+    <div class="error-box" role="alert" hidden></div>
+    <p class="acct-done" role="status"></p>
+    <div class="dlg-actions acct-actions">
+      <button class="btn primary" type="submit">Send reset link</button>
+      <button class="btn quiet" type="button" data-go="signin">Back to sign in</button>
+    </div>
+  </form>
+
+  <div class="acct-view" data-view="account" hidden>
+    <p>Signed in as <b id="acct-email"></b></p>
+    <p class="help" id="acct-verify" hidden>Check your inbox for a link to confirm this email. It makes sure a password reset can reach you.</p>
+    <div class="acct-sync">
+      <p id="acct-sync-text" role="status"></p>
+      <button class="btn small" type="button" id="acct-sync-now">Sync now</button>
+    </div>
+    <p class="help">Your puzzles always save on this device first, so you can play offline. They sync the next time you're connected.</p>
+    <div class="acct-bio" id="acct-bio" hidden>
+      <label class="check"><input type="checkbox" id="acct-bio-on"> Sign in with fingerprint or face on this device</label>
+      <p class="help">Uses this device's fingerprint reader, face unlock, Windows Hello or screen-lock PIN instead of typing your password. Your fingerprint or face never leaves this device, and the game never sees it. Your password still works too.</p>
+      <p class="acct-done" id="acct-bio-msg" role="status"></p>
+    </div>
+    <p class="help" id="acct-idle" hidden></p>
+    <div class="dlg-actions acct-actions">
+      <button class="btn" type="button" id="acct-change-pass">Change password</button>
+      <button class="btn" type="button" data-go="signout">Sign out</button>
+    </div>
+    <p class="acct-done" id="acct-msg" role="status"></p>
+    <details class="acct-danger">
+      <summary>Delete my account</summary>
+      <form id="acct-delete-form" novalidate>
+        <p class="help">This permanently deletes your account and every puzzle, setting and used-story list stored in it. Puzzles on this device stay here, so you can keep playing without an account. This cannot be undone.</p>
+        <div class="field"><label for="del-pass">Enter your password to confirm</label><input type="password" id="del-pass" autocomplete="current-password" required></div>
+        <div class="error-box" role="alert" hidden></div>
+        <button class="btn danger" type="submit">Delete account permanently</button>
+      </form>
+    </details>
+  </div>
+
+  <form class="acct-view" data-view="signout" novalidate hidden>
+    <p class="help">Your puzzles stay in your account. Sign in again on any device to get them back.</p>
+    <label class="check"><input type="checkbox" id="so-clear"> Also remove my saved puzzles from this device (for shared computers)</label>
+    <div class="error-box" role="alert" hidden></div>
+    <div class="dlg-actions acct-actions">
+      <button class="btn primary" type="submit">Sign out</button>
+      <button class="btn quiet" type="button" data-go="account">Stay signed in</button>
+    </div>
+  </form>
+
+  <div class="dlg-actions"><button class="btn" type="button" data-close>Close</button></div>
+</dialog>
+<dialog id="dlg-idle" role="alertdialog" aria-labelledby="idle-h" aria-describedby="idle-p">
+  <h2 id="idle-h">Still playing?</h2>
+  <p id="idle-p">To keep your account safe, you will be signed out in <b id="idle-left">2 minutes</b> because nothing has happened for a while. Your progress is saved, and you can pick up where you left off when you sign back in.</p>
+  <div class="dlg-actions">
+    <button class="btn primary" type="button" id="idle-stay">Keep playing</button>
+    <button class="btn" type="button" id="idle-out">Sign out now</button>
+  </div>
+</dialog>
+  </section>
+  <section class="ac-card" id="ac-name" aria-labelledby="ac-name-h" hidden>
+    <h2 id="ac-name-h">Screen name</h2>
+    <p id="ac-name-needed" hidden><b>One more step: every account needs a screen name.</b> We made one up for you. Keep it, press Suggest another, or type your own.</p>
+    <p class="help">The name other players see on the scoreboard and in races. Players who are not signed in show as Guest.</p>
+    <p id="ac-name-now"></p>
+    <form id="ac-name-form" novalidate>
+      <div class="field"><label for="ac-name-input" id="ac-name-label">New screen name</label>
+        <div class="name-row"><input type="text" id="ac-name-input" maxlength="20" autocomplete="nickname" spellcheck="false" aria-describedby="ac-name-rules ac-name-err"><button class="btn" type="button" id="ac-name-suggest">Suggest another</button></div></div>
+      <p class="help" id="ac-name-rules">3 to 20 letters, numbers, spaces, dots, dashes or underscores. A name you type yourself may wait for approval before others see it; a suggested name shows straight away.</p>
+      <p class="sr-only" id="ac-name-said" aria-live="polite"></p>
+      <p class="ac-err" id="ac-name-err" role="alert"></p>
+      <div class="row-inline"><button class="btn primary" type="submit">Save screen name</button></div>
+    </form>
+  </section>
+  <button type="button" data-cmd="account" hidden></button>
+  <div class="sync-line" id="sync-line" hidden><span id="sync-text"></span> <button class="btn small" type="button" id="sync-btn">Sync</button></div>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

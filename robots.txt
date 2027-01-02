@@ -1,0 +1,33 @@
+# The Fantastical Logic Grid: © 2026–2027 Bobby Taylor. All rights reserved.
+# Search engines and AI search assistants may crawl every page.
+# AI training crawlers may not; text and data mining is reserved: https://thelogicgrid.com/terms/
+User-agent: GPTBot
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+User-agent: meta-externalagent
+User-agent: FacebookBot
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: Omgilibot
+User-agent: Timpibot
+User-agent: ImagesiftBot
+User-agent: img2dataset
+User-agent: PanguBot
+User-agent: AI2Bot
+User-agent: Ai2Bot-Dolma
+User-agent: Amazonbot
+User-agent: Kangaroo Bot
+User-agent: webzio-extended
+User-agent: YouBot
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://thelogicgrid.com/sitemap.xml

@@ -1,0 +1,115 @@
+{
+ "date": "2027-01-02",
+ "games": [
+  {
+   "game": "np",
+   "name": "NINETIMESNINE",
+   "date": "2027-01-02",
+   "title": "The Paddock Plan",
+   "level": "Expert",
+   "size": "9×9",
+   "goal": "Fill every empty cell so each row, column and box holds every number once.",
+   "play": "https://thelogicgrid.com/ninetimesnine/?play=daily",
+   "answers": "https://thelogicgrid.com/ninetimesnine/daily/2027-01-02/"
+  },
+  {
+   "game": "cm",
+   "name": "Cage Math",
+   "date": "2027-01-02",
+   "title": "The Cedar Falls Trail",
+   "level": "Expert",
+   "size": "7×7",
+   "goal": "Fill the grid so every row and column holds each number once, and the numbers in each cage make its target.",
+   "play": "https://thelogicgrid.com/cage-math/?play=daily",
+   "answers": "https://thelogicgrid.com/cage-math/daily/2027-01-02/"
+  },
+  {
+   "game": "sc",
+   "name": "Sum Cross",
+   "date": "2027-01-02",
+   "title": "The Bear Creek Lookout",
+   "level": "Expert",
+   "size": "9×9",
+   "goal": "Fill the white cells with 1 to 9 so every run adds up to its clue, with no number twice in a run.",
+   "play": "https://thelogicgrid.com/sum-cross/?play=daily",
+   "answers": "https://thelogicgrid.com/sum-cross/daily/2027-01-02/"
+  },
+  {
+   "game": "pg",
+   "name": "Picture Grid",
+   "date": "2027-01-02",
+   "title": "Picture Grid",
+   "level": "Expert",
+   "size": "15×15",
+   "goal": "Shade the cells each row and column calls for, and a hidden picture appears.",
+   "play": "https://thelogicgrid.com/picture-grid/?play=daily",
+   "answers": "https://thelogicgrid.com/picture-grid/daily/2027-01-02/"
+  },
+  {
+   "game": "ml",
+   "name": "More or Less",
+   "date": "2027-01-02",
+   "title": "The Cedar Falls Trail",
+   "level": "Expert",
+   "size": "8×8",
+   "goal": "Fill the grid so every row and column holds each number once, and every sign between two cells points to the smaller number.",
+   "play": "https://thelogicgrid.com/more-or-less/?play=daily",
+   "answers": "https://thelogicgrid.com/more-or-less/daily/2027-01-02/"
+  },
+  {
+   "game": "sk",
+   "name": "Skyline",
+   "date": "2027-01-02",
+   "title": "The Aspen Meadow",
+   "level": "Expert",
+   "size": "6×6",
+   "goal": "Build one tower of each height in every row and column, so each number around the edge counts the towers you can see from there.",
+   "play": "https://thelogicgrid.com/skyline/?play=daily",
+   "answers": "https://thelogicgrid.com/skyline/daily/2027-01-02/"
+  },
+  {
+   "game": "sf",
+   "name": "Star Field",
+   "date": "2027-01-02",
+   "title": "The Bear Creek Trail",
+   "level": "Expert",
+   "size": "10×10",
+   "goal": "Place stars so every row, column and outlined region holds the same number, and no two stars touch, not even at a corner.",
+   "play": "https://thelogicgrid.com/star-field/?play=daily",
+   "answers": "https://thelogicgrid.com/star-field/daily/2027-01-02/"
+  },
+  {
+   "game": "ll",
+   "name": "Loop Line",
+   "date": "2027-01-02",
+   "title": "The Red Rock Lookout",
+   "level": "Expert",
+   "size": "10×10",
+   "goal": "Draw one closed loop along the dotted lines so every number shows how many of its sides the loop uses.",
+   "play": "https://thelogicgrid.com/loop-line/?play=daily",
+   "answers": "https://thelogicgrid.com/loop-line/daily/2027-01-02/"
+  },
+  {
+   "game": "ib",
+   "name": "Island Bridges",
+   "date": "2027-01-02",
+   "title": "The Aspen Lookout",
+   "level": "Expert",
+   "size": "13×13",
+   "goal": "Join the islands with straight bridges, one or two at a time, so each island has as many as its number and all of them form one group.",
+   "play": "https://thelogicgrid.com/island-bridges/?play=daily",
+   "answers": "https://thelogicgrid.com/island-bridges/daily/2027-01-02/"
+  },
+  {
+   "game": "cw",
+   "name": "Crossword",
+   "date": "2027-01-02",
+   "title": "Colors Up Front",
+   "level": "Hard",
+   "size": "9×9",
+   "goal": "Fill the grid with words that match the clues, Across and Down.",
+   "play": "https://thelogicgrid.com/crossword/?play=daily",
+   "answers": "https://thelogicgrid.com/crossword/daily/2027-01-02/"
+  }
+ ]
+}
